@@ -2,7 +2,6 @@
 /* Start of the site: header, selection strip and change of view. Each view loads on its first visit. */
 import {$,DB,S,h,fmt,load,select,set,clear,onChange,readHash,Route,HUE,toggleGroup,now} from './core.js';
 const views={observatory:()=>import('./observatory.js'),constellation:()=>import('./constellation.js'),almanac:()=>import('./almanac.js'),community:()=>import('./community.js'),dynamics:()=>import('./dynamics.js'),species:()=>import('./species.js'),data:()=>import('./data.js'),about:()=>import('./about.js')};
-const names={observatory:'Observatory',constellation:'Constellation',almanac:'Almanac',community:'Communities',dynamics:'Dynamics',species:'Species',data:'Data',about:'About'};
 const ready={};let current;
 async function show(view,id){
   if(!views[view]){view='observatory';id='';Route.view=view;Route.id='';}
@@ -10,7 +9,7 @@ async function show(view,id){
   const from=current;current=view;
   for(const v of Object.keys(views))$('v-'+v).hidden=v!==view;
   for(const a of $('tabs').children)a.dataset.v===view?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
-  $('tabs').querySelector('[aria-current]')?.scrollIntoView({block:'nearest',inline:'center'});$('strip').hidden=view==='about'||view==='species';document.title=names[view]+' | VerteTIME';
+  $('tabs').querySelector('[aria-current]')?.scrollIntoView({block:'nearest',inline:'center'});$('strip').hidden=view==='about'||view==='species';
   if(!ready[view]){const m=await views[view]();ready[view]=m.start?m.start()||m:m;}
   if(current!==view)return;
   if(from!==view)scrollTo(0,0);

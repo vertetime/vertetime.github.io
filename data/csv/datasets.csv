@@ -1,0 +1,133 @@
+dataset_id,latitude_dd,longitude_dd,coord_precision_km,country_iso3,realm,biome,ecoregion,year_min,year_max,n_years,n_covariates,is_community_metric_eligible,unit_class,taxonomic_focus,notes,n_species
+VT_001,39.1,-96.59,10,USA,Freshwater,"","",1995,2018,24,0,TRUE,count,fishes,Unit: mean number of individuals per survey. Origin: data file of the source.,9
+VT_002,35,-83.5,10,USA,Freshwater,"","",1976,1990,15,0,TRUE,count,amphibians,"Unit: mean number of individuals per class exercise, 1 to 4 exercises per year. The values were read from Fig. 3 of the paper, with an error of about one individual per exercise. Origin: digitised from figures of the source.",4
+VT_003,40.17,-79.26,10,USA,Terrestrial,"","",1980,1998,19,3,TRUE,count,mammals,Unit: mean number of individuals per trapping event. Origin: data file of the source.,9
+VT_004,39.1,-96.6,10,USA,Terrestrial,"","",1981,2013,33,0,TRUE,count,mammals,Unit: mean number of individuals per survey. Origin: data file of the source.,6
+VT_005,32.58,-106.79,10,USA,Terrestrial,"","",1989,2006,18,0,TRUE,count,reptiles,Unit: mean number of individuals per trapping event. Origin: data file of the source.,12
+VT_006,32.55,-106.81,10,USA,Terrestrial,"","",1995,2007,13,0,TRUE,count,mammals,Unit: mean number of individuals per trapping event. Origin: data file of the source.,12
+VT_007,-30.66,-71.66,10,CHL,Terrestrial,"","",1989,2005,17,1,TRUE,count,mammals,Unit: mean number of individuals in the control plots. Origin: data file of the source.,7
+VT_008,35.06,-83.43,10,USA,Freshwater,"","",1984,1995,12,0,TRUE,count,fishes,Unit: mean number of individuals per fishing event. Origin: data file of the source.,8
+VT_009,-28.58,-48.98,10,BRA,Terrestrial,"","",2006,2016,11,0,TRUE,count,mammals,"Unit: individuals per trapping session. The values come from a secondary table; the cited paper of 2009 describes the site, and the original data file of 2006 to 2016 was not located. Origin: secondary table.",6
+VT_010,40.83,-104.76,10,USA,Terrestrial,"","",1994,2006,13,0,TRUE,count,mammals,Unit: mean number of individuals per trapping event. Origin: data file of the source.,6
+VT_011,31.58,-94.82,10,USA,Terrestrial,"","",1978,1992,15,0,TRUE,density,birds,Unit: individuals per km2. Origin: digitised from figures of the source.,8
+VT_012,38.61,-79.85,10,USA,Terrestrial,"","",1962,1983,22,0,TRUE,breeding_pair,birds,Unit: singing males. Origin: transcribed from tables of the source.,9
+VT_013,47.77,-91.66,10,USA,Terrestrial,"","",1955,1967,13,0,TRUE,count,mammals,Unit: individuals. Origin: digitised from figures of the source.,4
+VT_014,49.08,107.03,10,MNG,Terrestrial,"","",2000,2009,10,1,TRUE,cpue,mammals,Unit: individuals per 100 trapping days. Origin: transcribed from tables of the source.,6
+VT_015,61.9,25.7,10,FIN,Terrestrial,"","",1964,1977,14,0,TRUE,count,birds,Unit: mean count of individuals. Origin: not documented.,4
+VT_016,67.75,29.5,10,FIN,Terrestrial,"","",1968,1980,13,0,TRUE,cpue,mammals,Unit: tracks per 100 m in 24 recordings. Origin: digitised from figures of the source.,4
+VT_017,45.55,-73.16,10,CAN,Terrestrial,"","",1966,1976,11,0,TRUE,cpue,mammals,Unit: individuals per 100 trap nights. Origin: transcribed from tables of the source.,4
+VT_018,34.3,-107,10,USA,Terrestrial,"","",1989,2019,31,0,TRUE,cpue,mammals,Unit: individuals per trap night. Origin: data file of the source.,18
+VT_019,31.94,-109.08,10,USA,Terrestrial,"","",1977,2013,37,4,TRUE,count,mammals,Unit: different individuals per year. Origin: data file of the source.,6
+VT_020,-0.422,-90.372,10,ECU,Terrestrial,"","",1976,2012,37,3,TRUE,count,birds,Unit: individuals. Origin: digitised from figures of the source.,2
+VT_021,-54.01,-38.05,10,SGS,Marine,"","",1989,2012,24,0,TRUE,breeding_pair,birds,Unit: breeding pairs. Origin: digitised from figures of the source.,3
+VT_022,37.122,-6.495,10,ESP,Terrestrial,"","",1994,2012,19,0,TRUE,count,birds,Unit: individuals captured with constant effort. Origin: digitised from figures of the source.,6
+VT_023,4.8,-74.1,15,COL,Terrestrial,"","",1989,2014,26,3,TRUE,cpue,birds,Unit: individuals per party hour in the preferred habitat. Origin: digitised from figures of the source.,14
+VT_024,-33.083,17.955,10,ZAF,Marine,"","",1993,2015,23,0,FALSE,breeding_pair,birds,Unit: breeding pairs. Origin: digitised from figures of the source.,1
+VT_025,-10,-78,10,PER,Marine,"","",1966,2008,43,3,TRUE,count,birds,Unit: individuals. The source shows logarithms; the values here are back-transformed. Origin: digitised from figures of the source.,3
+VT_026,49.6,-101.7,10,CAN,Terrestrial,"","",1952,1977,26,0,TRUE,breeding_pair,birds,Unit: breeding pairs. Origin: transcribed from tables of the source.,11
+VT_027,46.9,-63.1,10,CAN,Marine,"","",1971,2012,42,0,TRUE,mixed,fishes,Unit: individuals per tow; thousands of individuals in Halichoerus grypus. Origin: digitised from figures of the source.,7
+VT_028,-31.5,-71.1,10,CHL,Terrestrial,"","",1987,2000,14,0,TRUE,mixed,mixed,Unit: individuals per ha; number of pellets in the two owls. Origin: digitised from figures of the source.,5
+VT_029,38.1,-122,10,USA,Marine,"","",1967,2019,53,0,TRUE,index,fishes,Unit: annual abundance index. Origin: data file of the source.,6
+VT_030,37.93,-122.735,10,USA,Terrestrial,"","",1983,2010,28,2,TRUE,breeding_pair,birds,Unit: territories. The source shows logarithms; the values here are back-transformed. Origin: digitised from figures of the source.,7
+VT_031,50.73,-2.13,10,"",Terrestrial,"","",1995,2009,15,0,TRUE,count,reptiles,Unit: individuals. Origin: digitised from figures of the source.,8
+VT_032,53,9.5,10,DEU,Terrestrial,"","",1952,2014,63,0,TRUE,cpue,mammals,Unit: individuals per 100 trap nights. Origin: digitised from figures of the source.,2
+VT_033,45.43,12.32,10,ITA,Marine,"","",1989,2013,25,0,TRUE,breeding_pair,birds,Unit: breeding pairs. Origin: digitised from figures of the source.,5
+VT_034,42.46,-84.01,10,USA,Freshwater,"","",1975,1986,12,0,TRUE,count,reptiles,Unit: individuals. Origin: digitised from figures of the source.,3
+VT_035,47.14,-99.24,10,USA,Freshwater,"","",1965,1989,25,6,TRUE,breeding_pair,birds,Unit: breeding pairs. Origin: digitised from figures of the source.,11
+VT_036,-32.47,152.4,10,AUS,Terrestrial,"","",1974,1983,10,0,TRUE,count,mammals,Unit: individuals. Origin: digitised from figures of the source.,7
+VT_037,45.593511,-78.524058,10,CAN,Terrestrial,"","",1952,1995,44,0,TRUE,cpue,mammals,Unit: individuals per 1000 trap nights. Origin: digitised from figures of the source.,8
+VT_038,51.04,3.73,10,BEL,Terrestrial,"","",1964,1998,35,0,TRUE,count,birds,Unit: adults. Origin: digitised from figures of the source.,2
+VT_039,51,-98,10,CAN,Freshwater,"","",1955,1992,38,0,TRUE,count,birds,Unit: individuals. Origin: digitised from figures of the source.,4
+VT_040,52.7,23.8,10,"",Terrestrial,"","",1967,1993,27,1,TRUE,count,mammals,Unit: individuals. Origin: transcribed from tables of the source.,5
+VT_041,43.67,-110.39,10,USA,Terrestrial,"","",2002,2015,14,0,TRUE,count,mammals,Unit: individuals. Origin: digitised from figures of the source.,3
+VT_042,51.98,5.71,10,NLD,Terrestrial,"","",1912,1943,32,0,TRUE,breeding_pair,birds,Unit: breeding pairs. Origin: transcribed from tables of the source.,4
+VT_043,49.32,8.33,10,DEU,Terrestrial,"","",1973,2002,30,3,TRUE,breeding_pair,birds,Unit: breeding pairs. Origin: digitised from figures of the source.,6
+VT_044,-66.67,140.02,10,ATA,Marine,"","",1988,2015,28,5,TRUE,breeding_pair,birds,Unit: breeding pairs. Origin: digitised from figures of the source.,2
+VT_045,47.8,16.8,10,AUT,Freshwater,"","",1984,2006,23,2,TRUE,count,birds,Unit: individuals. Origin: transcribed from tables of the source.,3
+VT_046,43,4,10,FRA,Marine,"","",1993,2016,24,0,TRUE,count,fishes,Unit: millions of individuals. Origin: digitised from figures of the source.,3
+VT_047,51.770086,-1.335044,10,GBR,Terrestrial,"","",1949,1980,32,0,TRUE,count,mammals,Unit: individuals per trapping session. Origin: digitised from figures of the source.,2
+VT_048,51.770086,-1.335044,10,GBR,Terrestrial,"","",1963,1983,21,0,TRUE,breeding_pair,birds,Unit: breeding pairs. Origin: transcribed from tables of the source.,2
+VT_049,36.984089,-6.403545,10,ESP,Terrestrial,"","",1976,2000,25,0,TRUE,breeding_pair,birds,Unit: breeding pairs. Origin: digitised from figures of the source.,2
+VT_050,55.334358,50.914188,10,RUS,Terrestrial,"","",1991,2015,25,0,TRUE,density,birds,Unit: individuals per km2. The source shows logarithms; the values here are back-transformed. Origin: digitised from figures of the source.,7
+VT_051,55.334358,50.914188,10,RUS,Terrestrial,"","",1991,2016,26,3,TRUE,density,birds,Unit: individuals per km2. The source shows logarithms; the values here are back-transformed. Origin: digitised from figures of the source.,10
+VT_052,57,25,300,"",Terrestrial,"","",1968,2014,47,0,TRUE,index,mammals,Unit: percentage of the population size of 1990. Origin: digitised from figures of the source.,7
+VT_053,68.81,37.33,10,RUS,Marine,"","",1973,1999,27,3,TRUE,mixed,birds,Unit: individuals; occupied nests in Rissa tridactyla. The source shows logarithms; the values here are back-transformed. Origin: digitised from figures of the source.,3
+VT_054,53,-2,10,GBR,Terrestrial,"","",1970,2005,36,0,TRUE,count,birds,Unit: mean count of individuals. Origin: digitised from figures of the source.,6
+VT_055,-41.084,146.809,10,AUS,Marine,"","",1979,2011,33,0,TRUE,count,birds,Unit: individuals. Origin: digitised from figures of the source.,6
+VT_056,37.94,-2.87,10,ESP,Terrestrial,"","",1978,1990,13,8,TRUE,cpue,birds,Unit: individuals per 100 net hours. Origin: transcribed from tables of the source.,16
+VT_057,43.944,-71.737,10,USA,Terrestrial,"","",1969,1984,16,6,TRUE,density,birds,Unit: individuals per 10 ha. Origin: transcribed from tables of the source.,21
+VT_058,69.15,29.25,10,NOR,Freshwater,"","",1996,2020,25,0,TRUE,count,birds,Unit: individuals. Origin: transcribed from tables of the source.,25
+VT_059,60.79,11.11,10,NOR,Freshwater,"","",1984,2013,30,0,TRUE,count,birds,Unit: individuals. Origin: digitised from figures of the source.,14
+VT_060,5.3,103.1,10,MYS,Marine,"","",1984,2000,17,0,TRUE,count,reptiles,Unit: nests. Origin: digitised from figures of the source.,4
+VT_061,5.9,-55.5,10,SUR,Marine,"","",1967,1989,23,0,TRUE,count,reptiles,Unit: nests. Origin: transcribed from tables of the source.,4
+VT_062,33.3,-81.6,10,USA,Freshwater,"","",1979,1994,16,0,TRUE,count,amphibians,Unit: breeding females. Origin: digitised from figures of the source.,13
+VT_063,68.05,24.15,10,FIN,Terrestrial,"","",1970,1992,23,0,TRUE,index,mammals,Unit: trapping index. Origin: digitised from figures of the source.,5
+VT_064,63.9,28.43,10,FIN,Terrestrial,"","",1966,1992,27,0,TRUE,index,mammals,Unit: trapping index. Origin: digitised from figures of the source.,2
+VT_065,62.85,16.67,10,SWE,Terrestrial,"","",1961,1988,28,0,TRUE,cpue,mammals,Unit: individuals per 100 trap nights. Origin: digitised from figures of the source.,3
+VT_066,63,17,10,SWE,Terrestrial,"","",1960,1979,20,0,TRUE,index,birds,Unit: birds per 1000 birds ringed. Origin: transcribed from tables of the source.,34
+VT_067,-28.6,144.3,10,AUS,Freshwater,"","",1983,2006,24,0,TRUE,count,birds,Unit: individuals. Origin: digitised from figures of the source.,6
+VT_068,-46.41,51.75,10,ATF,Marine,"","",1994,2017,24,0,TRUE,breeding_pair,birds,Unit: breeding pairs. Origin: digitised from figures of the source.,3
+VT_069,72.5,-24,10,GRL,Terrestrial,"","",1988,2007,20,0,TRUE,breeding_pair,birds,Unit: breeding pairs. Origin: transcribed from tables of the source.,9
+VT_070,-19,26.5,10,ZWE,Terrestrial,"","",1984,2005,22,2,TRUE,count,mammals,Unit: individuals. Origin: digitised from figures of the source.,14
+VT_071,-35.05,138.54,10,AUS,Terrestrial,"","",1974,2008,35,0,TRUE,mixed,birds,"Unit: mean, maximum or estimated number of individuals; nests in site 6; nesting pairs in site 9. Origin: digitised from figures of the source.",42
+VT_072,30.25,34.9,10,ISR,Terrestrial,"","",1964,1985,22,0,TRUE,count,mammals,Unit: individuals. Origin: digitised from figures of the source.,2
+VT_073,13.54,144.87,10,GUM,Terrestrial,"","",1976,1998,23,0,TRUE,cpue,birds,Unit: individuals per 100 km. Origin: digitised from figures of the source.,9
+VT_074,41.15,-73.9,10,USA,Marine,"","",1980,2000,21,0,TRUE,cpue,fishes,Unit: individuals per haul. Origin: digitised from figures of the source.,5
+VT_075,61.11,-165.17,10,USA,Marine,"","",1985,2013,29,0,TRUE,breeding_pair,birds,Unit: nests. Origin: transcribed from tables of the source.,14
+VT_076,28.794,-80.735,10,USA,Marine,"","",1985,2003,19,0,TRUE,count,reptiles,Unit: nests. Origin: digitised from figures of the source.,3
+VT_077,44.61,12.18,10,ITA,Marine,"","",1977,2001,25,0,TRUE,breeding_pair,birds,Unit: nests. Origin: transcribed from tables of the source.,8
+VT_078,41.853,-5.593,10,ESP,Freshwater,"","",1981,1992,12,0,TRUE,count,birds,Unit: individuals. Origin: transcribed from tables of the source.,6
+VT_079,45.4,29.7,10,UKR,Freshwater,"","",1983,2002,20,0,TRUE,breeding_pair,birds,Unit: occupied nests or pairs. The cited book is of 2000; the source of the later counts is not known. Origin: transcribed from tables of the source.,24
+VT_080,0.22,37.45,10,KEN,Terrestrial,"","",1990,2022,33,1,TRUE,count,mammals,Unit: individuals. Origin: transcribed from tables of the source.,25
+VT_081,-21.5,-30,10,BRA,Marine,"","",1978,2006,29,0,TRUE,cpue,fishes,Unit: standardised catch per unit of effort. Origin: transcribed from tables of the source.,2
+VT_082,-29.72,31.09,10,ZAF,Marine,"","",1952,1972,21,0,TRUE,cpue,fishes,Unit: individuals per km of net. Origin: digitised from figures of the source.,2
+VT_083,-30.48,136.92,10,AUS,Terrestrial,"","",1991,2005,15,10,TRUE,density,reptiles,Unit: individuals per ha. Origin: digitised from figures of the source.,6
+VT_084,23.869,-166.285,10,USA,Marine,"","",1980,2009,30,0,TRUE,breeding_pair,birds,Unit: occupied nests. Origin: digitised from figures of the source.,8
+VT_085,30.2,-9.6,10,MAR,Freshwater,"","",1983,2000,18,0,TRUE,count,birds,Unit: individuals. Origin: transcribed from tables of the source.,46
+VT_086,43.533,4.644,10,FRA,Freshwater,"","",1985,2013,29,6,TRUE,breeding_pair,birds,Unit: singing males. Origin: transcribed from tables of the source.,11
+VT_087,40.7,0.7,10,ESP,Freshwater,"","",1985,2015,31,0,TRUE,count,birds,Unit: individuals. Origin: transcribed from tables of the source.,46
+VT_088,18.34,-64.74,10,VIR,Marine,"","",1989,2006,18,0,TRUE,count,fishes,Unit: mean number of individuals per census. The source shows logarithms; the values here are back-transformed. Origin: digitised from figures of the source.,5
+VT_089,-33.15,18.07,10,ZAF,Marine,"","",1976,2003,28,0,TRUE,count,birds,Unit: individuals. Origin: digitised from figures of the source.,7
+VT_090,39.8,3.1,10,ESP,Freshwater,"","",2000,2021,22,0,TRUE,count,birds,Unit: individuals. Origin: transcribed from tables of the source.,41
+VT_091,47,19,10,HUN,Terrestrial,"","",1986,2017,32,0,TRUE,count,birds,Unit: maximum number of individuals. Origin: digitised from figures of the source.,4
+VT_092,-38.8,146.3,10,AUS,Marine,"","",1982,2011,30,0,TRUE,count,birds,Unit: individuals. Origin: transcribed from tables of the source.,21
+VT_093,-40.75,147.99,10,AUS,Marine,"","",1981,2011,31,0,TRUE,count,birds,Unit: individuals. Origin: digitised from figures of the source.,5
+VT_094,47.4,14.6,10,AUT,Freshwater,"","",1970,1995,26,0,TRUE,count,birds,Unit: individuals. Origin: digitised from figures of the source.,16
+VT_095,52.2,5.7,10,NLD,Freshwater,"","",1975,2009,35,1,TRUE,count,birds,Unit: individuals. Origin: digitised from figures of the source.,22
+VT_096,-32.71,115.71,10,AUS,Freshwater,"","",1982,2000,19,0,TRUE,count,birds,Unit: individuals. Origin: digitised from figures of the source.,8
+VT_097,55.3,8.6,10,DNK,Marine,"","",1987,2009,23,0,TRUE,count,birds,Unit: individuals. Branta bernicla is the sum of the two subspecies counted. Origin: digitised from figures of the source.,38
+VT_098,56.90409,-111.42216,2,CAN,Freshwater,"","",1996,2014,19,0,TRUE,cpue,fishes,Unit: individuals per 100 seconds of electrofishing. Origin: transcribed from tables of the source.,7
+VT_099,38.36,21.35,10,GRC,Marine,"","",1982,2012,31,0,TRUE,count,birds,Unit: individuals. Origin: digitised from figures of the source.,22
+VT_100,44.06,-76.79,50,CAN,Freshwater,"","",1992,2018,27,0,TRUE,cpue,fishes,Unit: individuals per gill net in sites 1 to 3; individuals per trawl in sites 4 and 5. Origin: digitised from figures of the source.,31
+VT_101,51.2,-115.7,10,CAN,Terrestrial,"","",1986,2005,20,0,TRUE,count,mammals,Unit: individuals. Origin: digitised from figures of the source.,2
+VT_102,-29.3,31.7,10,ZAF,Marine,"","",1978,2003,26,0,TRUE,cpue,fishes,Unit: individuals per net and year. Origin: digitised from figures of the source.,14
+VT_103,37.65,-0.67,10,ESP,Marine,"","",1996,2018,23,0,TRUE,density,fishes,Unit: individuals per 250 m2. Origin: transcribed from tables of the source.,34
+VT_104,50.5,-109.3,10,CAN,Terrestrial,"","",1997,2011,15,0,TRUE,index,mammals,Unit: prey individuals per owl nest. Origin: digitised from figures of the source.,3
+VT_105,55,-97,10,CAN,Terrestrial,"","",2000,2015,16,0,TRUE,cpue,birds,Unit: individuals per km. Origin: digitised from figures of the source.,6
+VT_106,-22.5,-43,10,BRA,Terrestrial,"","",2000,2012,13,0,TRUE,count,mammals,Unit: individuals per grid. Origin: digitised from figures of the source.,5
+VT_107,17.97,-66.86,10,PRI,Terrestrial,"","",1991,2012,22,0,TRUE,count,birds,Unit: individuals captured with constant effort. Origin: transcribed from tables of the source.,7
+VT_108,61.03,-138.41,10,CAN,Terrestrial,"","",1990,2011,22,3,TRUE,mixed,mammals,Unit: individuals per ha; breeding individuals per 100 km2 in Bubo virginianus; tracks per 100 km in Canis latrans and Lynx canadensis. Origin: digitised from figures of the source.,8
+VT_109,-25.4,20.6,10,ZAF,Terrestrial,"","",1973,1986,14,0,TRUE,cpue,birds,Unit: individuals per 100 km. Origin: transcribed from tables of the source.,14
+VT_110,-60.72,-45.63,10,ATA,Marine,"","",1978,2015,38,0,TRUE,breeding_pair,birds,Unit: breeding pairs. Origin: transcribed from tables of the source.,3
+VT_111,24.85,66.9,10,PAK,Marine,"","",1980,1997,18,0,TRUE,count,reptiles,Unit: nests. Origin: transcribed from tables of the source.,2
+VT_112,-3.2,35.6,10,TZA,Terrestrial,"","",1989,2005,17,0,TRUE,count,mammals,Unit: mean number of individuals per complete ground count. Origin: transcribed from tables of the source.,5
+VT_113,19.5,-155.3,10,USA,Terrestrial,"","",1990,2003,14,0,TRUE,density,birds,Unit: individuals per ha. Origin: digitised from figures of the source.,12
+VT_114,20,-102,10,MEX,Freshwater,"","",1961,1985,25,0,TRUE,count,birds,Unit: individuals. Origin: transcribed from tables of the source.,19
+VT_115,64,20,10,SWE,Terrestrial,"","",1972,1988,17,0,TRUE,cpue,mammals,Unit: individuals per 100 trap nights. Origin: digitised from figures of the source.,3
+VT_116,53,3,10,"",Marine,"","",1970,1993,24,0,TRUE,cpue,fishes,Unit: individuals per hour of trawling. Origin: digitised from figures of the source.,33
+VT_117,51.7,-5.275,10,GBR,Terrestrial,"","",1946,1979,34,0,TRUE,breeding_pair,birds,Unit: breeding pairs. Origin: transcribed from tables of the source.,7
+VT_118,65.975,16.05,10,SWE,Terrestrial,"","",1963,1982,20,0,TRUE,density,birds,Unit: territories per km2. Origin: digitised from figures of the source.,16
+VT_119,51.295,-0.383,10,GBR,Terrestrial,"","",1949,1975,27,0,TRUE,breeding_pair,birds,Unit: territories of singing males. Origin: transcribed from tables of the source.,27
+VT_120,34.85,-6.27,5,MAR,Marine,"","",1990,2005,16,0,TRUE,count,birds,Unit: individuals. The cited paper gives the January counts of 1994 to 1996 for five plovers; the source of the other counts is not known. Origin: transcribed from tables of the source.,36
+VT_121,-23.9,31.7,10,ZAF,Terrestrial,"","",1980,1995,16,2,TRUE,count,mammals,Unit: individuals. Origin: data file of the source.,12
+VT_122,46,34,300,UKR,Marine,"","",1952,1985,34,0,TRUE,unknown,birds,Unit: the source states no unit; the values are probably breeding pairs. Origin: transcribed from tables of the source.,3
+VT_123,51.215,-3.125,10,GBR,Marine,"","",1981,2016,36,0,TRUE,count,fishes,Unit: individuals. Origin: data file of the source.,30
+VT_124,55.89,8.22,10,DNK,Freshwater,"","",1928,2014,87,9,TRUE,breeding_pair,birds,Unit: breeding pairs. Origin: data file of the source.,7
+VT_125,46,-178,10,"",Marine,"","",1952,2015,64,0,TRUE,count,fishes,Unit: millions of individuals. Origin: data file of the source.,3
+VT_126,48,-88.8,10,USA,Terrestrial,"","",1959,2019,61,7,TRUE,count,mammals,"Unit: individuals. In 2019, wolves were brought to the island. Origin: data file of the source.",2
+VT_127,39.5019,-0.3229,10,ESP,Freshwater,"","",1984,2022,39,0,TRUE,breeding_pair,birds,Unit: breeding pairs. Origin: data file of the source.,35
+VT_128,74.47,-20.57,10,GRL,Terrestrial,"","",1996,2020,25,0,TRUE,breeding_pair,birds,Unit: breeding pairs. Origin: data file of the source.,7
+VT_129,37,-6.4,10,ESP,Terrestrial,"","",2005,2021,17,0,TRUE,count,reptiles,Unit: individuals. Origin: data file of the source.,4
+VT_130,64.135,-51.385,10,GRL,Terrestrial,"","",2008,2021,14,0,TRUE,count,birds,Unit: mean number of individuals per survey. Origin: data file of the source.,4
+VT_131,35.49,135.37,10,JPN,Marine,"","",2002,2014,13,2,TRUE,count,fishes,Unit: mean number of individuals per survey. Origin: data file of the source.,14
+VT_132,47,8,10,CHE,Terrestrial,"","",1999,2014,16,0,TRUE,breeding_pair,birds,Unit: territories. Origin: data file of the source.,53

@@ -1,0 +1,3647 @@
+dataset_id,site_id,year,covariate_name,value,unit
+VT_003,VT_003,1979,nao,0.1,index
+VT_003,VT_003,1979,rain,58.8,in
+VT_003,VT_003,1979,snowfall,24.1,in
+VT_003,VT_003,1980,nao,-2.5,index
+VT_003,VT_003,1980,rain,45,in
+VT_003,VT_003,1980,snowfall,48,in
+VT_003,VT_003,1981,nao,-2.4,index
+VT_003,VT_003,1981,rain,44.6,in
+VT_003,VT_003,1981,snowfall,45,in
+VT_003,VT_003,1982,nao,0.2,index
+VT_003,VT_003,1982,rain,42.9,in
+VT_003,VT_003,1982,snowfall,30,in
+VT_003,VT_003,1983,nao,7.1,index
+VT_003,VT_003,1983,rain,39.8,in
+VT_003,VT_003,1983,snowfall,49.2,in
+VT_003,VT_003,1984,nao,0.3,index
+VT_003,VT_003,1984,rain,54.2,in
+VT_003,VT_003,1984,snowfall,36,in
+VT_003,VT_003,1985,nao,-1.9,index
+VT_003,VT_003,1985,rain,45.4,in
+VT_003,VT_003,1985,snowfall,46,in
+VT_003,VT_003,1986,nao,-7,index
+VT_003,VT_003,1986,rain,50.4,in
+VT_003,VT_003,1986,snowfall,30,in
+VT_003,VT_003,1987,nao,3.8,index
+VT_003,VT_003,1987,rain,51.6,in
+VT_003,VT_003,1987,snowfall,35,in
+VT_003,VT_003,1988,nao,-5.8,index
+VT_003,VT_003,1988,rain,46.5,in
+VT_003,VT_003,1988,snowfall,22.1,in
+VT_003,VT_003,1989,nao,8.1,index
+VT_003,VT_003,1989,rain,47.9,in
+VT_003,VT_003,1989,snowfall,28,in
+VT_003,VT_003,1990,nao,10.7,index
+VT_003,VT_003,1990,rain,46.8,in
+VT_003,VT_003,1990,snowfall,17.1,in
+VT_003,VT_003,1991,nao,-0.4,index
+VT_003,VT_003,1991,rain,41.3,in
+VT_003,VT_003,1991,snowfall,34.1,in
+VT_003,VT_003,1992,nao,11.6,index
+VT_003,VT_003,1992,rain,42.8,in
+VT_003,VT_003,1992,snowfall,72.1,in
+VT_003,VT_003,1993,nao,2.4,index
+VT_003,VT_003,1993,rain,44.9,in
+VT_003,VT_003,1993,snowfall,77.1,in
+VT_003,VT_003,1994,nao,0.9,index
+VT_003,VT_003,1994,rain,52.4,in
+VT_003,VT_003,1994,snowfall,23.2,in
+VT_003,VT_003,1995,nao,-1.1,index
+VT_003,VT_003,1995,rain,35.1,in
+VT_003,VT_003,1995,snowfall,75.1,in
+VT_003,VT_003,1996,nao,-13.8,index
+VT_003,VT_003,1996,rain,55.9,in
+VT_003,VT_003,1996,snowfall,30,in
+VT_003,VT_003,1997,nao,-5.1,index
+VT_003,VT_003,1997,rain,44.8,in
+VT_003,VT_003,1997,snowfall,24,in
+VT_003,VT_003,1998,nao,-6.3,index
+VT_003,VT_003,1998,rain,47.5,in
+VT_003,VT_003,1998,snowfall,39,in
+VT_003,VT_003,1999,nao,1.7,index
+VT_003,VT_003,1999,rain,44,in
+VT_003,VT_003,1999,snowfall,26.1,in
+VT_007,VT_007,1989,prec,89,mm
+VT_007,VT_007,1990,prec,32,mm
+VT_007,VT_007,1991,prec,233,mm
+VT_007,VT_007,1992,prec,229,mm
+VT_007,VT_007,1993,prec,77,mm
+VT_007,VT_007,1994,prec,35,mm
+VT_007,VT_007,1995,prec,54,mm
+VT_007,VT_007,1996,prec,77,mm
+VT_007,VT_007,1997,prec,330,mm
+VT_007,VT_007,1998,prec,11,mm
+VT_007,VT_007,1999,prec,58,mm
+VT_007,VT_007,2000,prec,209,mm
+VT_007,VT_007,2001,prec,236,mm
+VT_007,VT_007,2002,prec,356,mm
+VT_007,VT_007,2003,prec,84,mm
+VT_007,VT_007,2004,prec,168,mm
+VT_007,VT_007,2005,prec,90,mm
+VT_014,VT_014,2000,winter_index,2,index
+VT_014,VT_014,2001,winter_index,5,index
+VT_014,VT_014,2002,winter_index,6,index
+VT_014,VT_014,2003,winter_index,6,index
+VT_014,VT_014,2004,winter_index,0,index
+VT_014,VT_014,2005,winter_index,1,index
+VT_014,VT_014,2006,winter_index,4,index
+VT_014,VT_014,2007,winter_index,0,index
+VT_014,VT_014,2008,winter_index,8,index
+VT_014,VT_014,2009,winter_index,3,index
+VT_019,VT_019-1,1977,mean_temp,,degC
+VT_019,VT_019-1,1977,max_temp,,degC
+VT_019,VT_019-1,1977,min_temp,,degC
+VT_019,VT_019-1,1977,prec,,mm
+VT_019,VT_019-1,1978,mean_temp,,degC
+VT_019,VT_019-1,1978,max_temp,,degC
+VT_019,VT_019-1,1978,min_temp,,degC
+VT_019,VT_019-1,1978,prec,,mm
+VT_019,VT_019-1,1979,mean_temp,,degC
+VT_019,VT_019-1,1979,max_temp,,degC
+VT_019,VT_019-1,1979,min_temp,,degC
+VT_019,VT_019-1,1979,prec,,mm
+VT_019,VT_019-1,1980,mean_temp,,degC
+VT_019,VT_019-1,1980,max_temp,,degC
+VT_019,VT_019-1,1980,min_temp,,degC
+VT_019,VT_019-1,1980,prec,,mm
+VT_019,VT_019-1,1981,mean_temp,,degC
+VT_019,VT_019-1,1981,max_temp,,degC
+VT_019,VT_019-1,1981,min_temp,,degC
+VT_019,VT_019-1,1981,prec,,mm
+VT_019,VT_019-1,1982,mean_temp,,degC
+VT_019,VT_019-1,1982,max_temp,,degC
+VT_019,VT_019-1,1982,min_temp,,degC
+VT_019,VT_019-1,1982,prec,,mm
+VT_019,VT_019-1,1983,mean_temp,,degC
+VT_019,VT_019-1,1983,max_temp,,degC
+VT_019,VT_019-1,1983,min_temp,,degC
+VT_019,VT_019-1,1983,prec,,mm
+VT_019,VT_019-1,1984,mean_temp,,degC
+VT_019,VT_019-1,1984,max_temp,,degC
+VT_019,VT_019-1,1984,min_temp,,degC
+VT_019,VT_019-1,1984,prec,,mm
+VT_019,VT_019-1,1985,mean_temp,,degC
+VT_019,VT_019-1,1985,max_temp,,degC
+VT_019,VT_019-1,1985,min_temp,,degC
+VT_019,VT_019-1,1985,prec,,mm
+VT_019,VT_019-1,1986,mean_temp,,degC
+VT_019,VT_019-1,1986,max_temp,,degC
+VT_019,VT_019-1,1986,min_temp,,degC
+VT_019,VT_019-1,1986,prec,,mm
+VT_019,VT_019-1,1987,mean_temp,,degC
+VT_019,VT_019-1,1987,max_temp,,degC
+VT_019,VT_019-1,1987,min_temp,,degC
+VT_019,VT_019-1,1987,prec,,mm
+VT_019,VT_019-1,1988,mean_temp,,degC
+VT_019,VT_019-1,1988,max_temp,,degC
+VT_019,VT_019-1,1988,min_temp,,degC
+VT_019,VT_019-1,1988,prec,,mm
+VT_019,VT_019-1,1989,mean_temp,,degC
+VT_019,VT_019-1,1989,max_temp,,degC
+VT_019,VT_019-1,1989,min_temp,,degC
+VT_019,VT_019-1,1989,prec,,mm
+VT_019,VT_019-1,1990,mean_temp,16.9,degC
+VT_019,VT_019-1,1990,max_temp,42.6,degC
+VT_019,VT_019-1,1990,min_temp,-10.2,degC
+VT_019,VT_019-1,1990,prec,342,mm
+VT_019,VT_019-1,1991,mean_temp,,degC
+VT_019,VT_019-1,1991,max_temp,,degC
+VT_019,VT_019-1,1991,min_temp,,degC
+VT_019,VT_019-1,1991,prec,,mm
+VT_019,VT_019-1,1992,mean_temp,15.9,degC
+VT_019,VT_019-1,1992,max_temp,40.1,degC
+VT_019,VT_019-1,1992,min_temp,-7,degC
+VT_019,VT_019-1,1992,prec,335,mm
+VT_019,VT_019-1,1993,mean_temp,17.3,degC
+VT_019,VT_019-1,1993,max_temp,40.2,degC
+VT_019,VT_019-1,1993,min_temp,-5.9,degC
+VT_019,VT_019-1,1993,prec,208,mm
+VT_019,VT_019-1,1994,mean_temp,18.1,degC
+VT_019,VT_019-1,1994,max_temp,43.9,degC
+VT_019,VT_019-1,1994,min_temp,-7,degC
+VT_019,VT_019-1,1994,prec,275,mm
+VT_019,VT_019-1,1995,mean_temp,17.8,degC
+VT_019,VT_019-1,1995,max_temp,42.3,degC
+VT_019,VT_019-1,1995,min_temp,-5.1,degC
+VT_019,VT_019-1,1995,prec,215,mm
+VT_019,VT_019-1,1996,mean_temp,18.2,degC
+VT_019,VT_019-1,1996,max_temp,40.1,degC
+VT_019,VT_019-1,1996,min_temp,-9.1,degC
+VT_019,VT_019-1,1996,prec,266,mm
+VT_019,VT_019-1,1997,mean_temp,17.3,degC
+VT_019,VT_019-1,1997,max_temp,41.1,degC
+VT_019,VT_019-1,1997,min_temp,-9.8,degC
+VT_019,VT_019-1,1997,prec,286,mm
+VT_019,VT_019-1,1998,mean_temp,,degC
+VT_019,VT_019-1,1998,max_temp,,degC
+VT_019,VT_019-1,1998,min_temp,,degC
+VT_019,VT_019-1,1998,prec,,mm
+VT_019,VT_019-1,1999,mean_temp,17.6,degC
+VT_019,VT_019-1,1999,max_temp,40,degC
+VT_019,VT_019-1,1999,min_temp,-6.4,degC
+VT_019,VT_019-1,1999,prec,247,mm
+VT_019,VT_019-1,2000,mean_temp,18.1,degC
+VT_019,VT_019-1,2000,max_temp,39.9,degC
+VT_019,VT_019-1,2000,min_temp,-6.7,degC
+VT_019,VT_019-1,2000,prec,276,mm
+VT_019,VT_019-1,2001,mean_temp,17.6,degC
+VT_019,VT_019-1,2001,max_temp,39.3,degC
+VT_019,VT_019-1,2001,min_temp,-6.5,degC
+VT_019,VT_019-1,2001,prec,208,mm
+VT_019,VT_019-1,2002,mean_temp,,degC
+VT_019,VT_019-1,2002,max_temp,,degC
+VT_019,VT_019-1,2002,min_temp,,degC
+VT_019,VT_019-1,2002,prec,,mm
+VT_019,VT_019-1,2003,mean_temp,18.5,degC
+VT_019,VT_019-1,2003,max_temp,41.4,degC
+VT_019,VT_019-1,2003,min_temp,-9.7,degC
+VT_019,VT_019-1,2003,prec,120,mm
+VT_019,VT_019-1,2004,mean_temp,16.9,degC
+VT_019,VT_019-1,2004,max_temp,38.4,degC
+VT_019,VT_019-1,2004,min_temp,-7.6,degC
+VT_019,VT_019-1,2004,prec,363,mm
+VT_019,VT_019-1,2005,mean_temp,17.9,degC
+VT_019,VT_019-1,2005,max_temp,40.6,degC
+VT_019,VT_019-1,2005,min_temp,-8.5,degC
+VT_019,VT_019-1,2005,prec,244,mm
+VT_019,VT_019-1,2006,mean_temp,17.5,degC
+VT_019,VT_019-1,2006,max_temp,39.3,degC
+VT_019,VT_019-1,2006,min_temp,-9.8,degC
+VT_019,VT_019-1,2006,prec,393,mm
+VT_019,VT_019-1,2007,mean_temp,17.4,degC
+VT_019,VT_019-1,2007,max_temp,41.3,degC
+VT_019,VT_019-1,2007,min_temp,-10,degC
+VT_019,VT_019-1,2007,prec,186,mm
+VT_019,VT_019-1,2008,mean_temp,17.3,degC
+VT_019,VT_019-1,2008,max_temp,39.2,degC
+VT_019,VT_019-1,2008,min_temp,-8.9,degC
+VT_019,VT_019-1,2008,prec,228,mm
+VT_019,VT_019-1,2009,mean_temp,,degC
+VT_019,VT_019-1,2009,max_temp,,degC
+VT_019,VT_019-1,2009,min_temp,,degC
+VT_019,VT_019-1,2009,prec,,mm
+VT_019,VT_019-1,2010,mean_temp,17.3,degC
+VT_019,VT_019-1,2010,max_temp,40.6,degC
+VT_019,VT_019-1,2010,min_temp,-7.7,degC
+VT_019,VT_019-1,2010,prec,217,mm
+VT_019,VT_019-1,2011,mean_temp,17.7,degC
+VT_019,VT_019-1,2011,max_temp,41.3,degC
+VT_019,VT_019-1,2011,min_temp,-16.6,degC
+VT_019,VT_019-1,2011,prec,245,mm
+VT_019,VT_019-1,2012,mean_temp,18.4,degC
+VT_019,VT_019-1,2012,max_temp,40.2,degC
+VT_019,VT_019-1,2012,min_temp,-6.2,degC
+VT_019,VT_019-1,2012,prec,103,mm
+VT_019,VT_019-1,2013,mean_temp,17.3,degC
+VT_019,VT_019-1,2013,max_temp,40,degC
+VT_019,VT_019-1,2013,min_temp,-11.1,degC
+VT_019,VT_019-1,2013,prec,251,mm
+VT_019,VT_019-2,1977,mean_temp,,degC
+VT_019,VT_019-2,1977,max_temp,,degC
+VT_019,VT_019-2,1977,min_temp,,degC
+VT_019,VT_019-2,1977,prec,,mm
+VT_019,VT_019-2,1978,mean_temp,,degC
+VT_019,VT_019-2,1978,max_temp,,degC
+VT_019,VT_019-2,1978,min_temp,,degC
+VT_019,VT_019-2,1978,prec,,mm
+VT_019,VT_019-2,1979,mean_temp,,degC
+VT_019,VT_019-2,1979,max_temp,,degC
+VT_019,VT_019-2,1979,min_temp,,degC
+VT_019,VT_019-2,1979,prec,,mm
+VT_019,VT_019-2,1980,mean_temp,,degC
+VT_019,VT_019-2,1980,max_temp,,degC
+VT_019,VT_019-2,1980,min_temp,,degC
+VT_019,VT_019-2,1980,prec,,mm
+VT_019,VT_019-2,1981,mean_temp,,degC
+VT_019,VT_019-2,1981,max_temp,,degC
+VT_019,VT_019-2,1981,min_temp,,degC
+VT_019,VT_019-2,1981,prec,,mm
+VT_019,VT_019-2,1982,mean_temp,,degC
+VT_019,VT_019-2,1982,max_temp,,degC
+VT_019,VT_019-2,1982,min_temp,,degC
+VT_019,VT_019-2,1982,prec,,mm
+VT_019,VT_019-2,1983,mean_temp,,degC
+VT_019,VT_019-2,1983,max_temp,,degC
+VT_019,VT_019-2,1983,min_temp,,degC
+VT_019,VT_019-2,1983,prec,,mm
+VT_019,VT_019-2,1984,mean_temp,,degC
+VT_019,VT_019-2,1984,max_temp,,degC
+VT_019,VT_019-2,1984,min_temp,,degC
+VT_019,VT_019-2,1984,prec,,mm
+VT_019,VT_019-2,1985,mean_temp,,degC
+VT_019,VT_019-2,1985,max_temp,,degC
+VT_019,VT_019-2,1985,min_temp,,degC
+VT_019,VT_019-2,1985,prec,,mm
+VT_019,VT_019-2,1986,mean_temp,,degC
+VT_019,VT_019-2,1986,max_temp,,degC
+VT_019,VT_019-2,1986,min_temp,,degC
+VT_019,VT_019-2,1986,prec,,mm
+VT_019,VT_019-2,1987,mean_temp,,degC
+VT_019,VT_019-2,1987,max_temp,,degC
+VT_019,VT_019-2,1987,min_temp,,degC
+VT_019,VT_019-2,1987,prec,,mm
+VT_019,VT_019-2,1988,mean_temp,,degC
+VT_019,VT_019-2,1988,max_temp,,degC
+VT_019,VT_019-2,1988,min_temp,,degC
+VT_019,VT_019-2,1988,prec,,mm
+VT_019,VT_019-2,1989,mean_temp,,degC
+VT_019,VT_019-2,1989,max_temp,,degC
+VT_019,VT_019-2,1989,min_temp,,degC
+VT_019,VT_019-2,1989,prec,,mm
+VT_019,VT_019-2,1990,mean_temp,16.9,degC
+VT_019,VT_019-2,1990,max_temp,42.6,degC
+VT_019,VT_019-2,1990,min_temp,-10.2,degC
+VT_019,VT_019-2,1990,prec,342,mm
+VT_019,VT_019-2,1991,mean_temp,,degC
+VT_019,VT_019-2,1991,max_temp,,degC
+VT_019,VT_019-2,1991,min_temp,,degC
+VT_019,VT_019-2,1991,prec,,mm
+VT_019,VT_019-2,1992,mean_temp,15.9,degC
+VT_019,VT_019-2,1992,max_temp,40.1,degC
+VT_019,VT_019-2,1992,min_temp,-7,degC
+VT_019,VT_019-2,1992,prec,335,mm
+VT_019,VT_019-2,1993,mean_temp,17.3,degC
+VT_019,VT_019-2,1993,max_temp,40.2,degC
+VT_019,VT_019-2,1993,min_temp,-5.9,degC
+VT_019,VT_019-2,1993,prec,208,mm
+VT_019,VT_019-2,1994,mean_temp,18.1,degC
+VT_019,VT_019-2,1994,max_temp,43.9,degC
+VT_019,VT_019-2,1994,min_temp,-7,degC
+VT_019,VT_019-2,1994,prec,275,mm
+VT_019,VT_019-2,1995,mean_temp,17.8,degC
+VT_019,VT_019-2,1995,max_temp,42.3,degC
+VT_019,VT_019-2,1995,min_temp,-5.1,degC
+VT_019,VT_019-2,1995,prec,215,mm
+VT_019,VT_019-2,1996,mean_temp,18.2,degC
+VT_019,VT_019-2,1996,max_temp,40.1,degC
+VT_019,VT_019-2,1996,min_temp,-9.1,degC
+VT_019,VT_019-2,1996,prec,266,mm
+VT_019,VT_019-2,1997,mean_temp,17.3,degC
+VT_019,VT_019-2,1997,max_temp,41.1,degC
+VT_019,VT_019-2,1997,min_temp,-9.8,degC
+VT_019,VT_019-2,1997,prec,286,mm
+VT_019,VT_019-2,1998,mean_temp,,degC
+VT_019,VT_019-2,1998,max_temp,,degC
+VT_019,VT_019-2,1998,min_temp,,degC
+VT_019,VT_019-2,1998,prec,,mm
+VT_019,VT_019-2,1999,mean_temp,17.6,degC
+VT_019,VT_019-2,1999,max_temp,40,degC
+VT_019,VT_019-2,1999,min_temp,-6.4,degC
+VT_019,VT_019-2,1999,prec,247,mm
+VT_019,VT_019-2,2000,mean_temp,18.1,degC
+VT_019,VT_019-2,2000,max_temp,39.9,degC
+VT_019,VT_019-2,2000,min_temp,-6.7,degC
+VT_019,VT_019-2,2000,prec,276,mm
+VT_019,VT_019-2,2001,mean_temp,17.6,degC
+VT_019,VT_019-2,2001,max_temp,39.3,degC
+VT_019,VT_019-2,2001,min_temp,-6.5,degC
+VT_019,VT_019-2,2001,prec,208,mm
+VT_019,VT_019-2,2002,mean_temp,,degC
+VT_019,VT_019-2,2002,max_temp,,degC
+VT_019,VT_019-2,2002,min_temp,,degC
+VT_019,VT_019-2,2002,prec,,mm
+VT_019,VT_019-2,2003,mean_temp,18.5,degC
+VT_019,VT_019-2,2003,max_temp,41.4,degC
+VT_019,VT_019-2,2003,min_temp,-9.7,degC
+VT_019,VT_019-2,2003,prec,120,mm
+VT_019,VT_019-2,2004,mean_temp,16.9,degC
+VT_019,VT_019-2,2004,max_temp,38.4,degC
+VT_019,VT_019-2,2004,min_temp,-7.6,degC
+VT_019,VT_019-2,2004,prec,363,mm
+VT_019,VT_019-2,2005,mean_temp,17.9,degC
+VT_019,VT_019-2,2005,max_temp,40.6,degC
+VT_019,VT_019-2,2005,min_temp,-8.5,degC
+VT_019,VT_019-2,2005,prec,244,mm
+VT_019,VT_019-2,2006,mean_temp,17.5,degC
+VT_019,VT_019-2,2006,max_temp,39.3,degC
+VT_019,VT_019-2,2006,min_temp,-9.8,degC
+VT_019,VT_019-2,2006,prec,393,mm
+VT_019,VT_019-2,2007,mean_temp,17.4,degC
+VT_019,VT_019-2,2007,max_temp,41.3,degC
+VT_019,VT_019-2,2007,min_temp,-10,degC
+VT_019,VT_019-2,2007,prec,186,mm
+VT_019,VT_019-2,2008,mean_temp,17.3,degC
+VT_019,VT_019-2,2008,max_temp,39.2,degC
+VT_019,VT_019-2,2008,min_temp,-8.9,degC
+VT_019,VT_019-2,2008,prec,228,mm
+VT_019,VT_019-2,2009,mean_temp,,degC
+VT_019,VT_019-2,2009,max_temp,,degC
+VT_019,VT_019-2,2009,min_temp,,degC
+VT_019,VT_019-2,2009,prec,,mm
+VT_019,VT_019-2,2010,mean_temp,17.3,degC
+VT_019,VT_019-2,2010,max_temp,40.6,degC
+VT_019,VT_019-2,2010,min_temp,-7.7,degC
+VT_019,VT_019-2,2010,prec,217,mm
+VT_019,VT_019-2,2011,mean_temp,17.7,degC
+VT_019,VT_019-2,2011,max_temp,41.3,degC
+VT_019,VT_019-2,2011,min_temp,-16.6,degC
+VT_019,VT_019-2,2011,prec,245,mm
+VT_019,VT_019-2,2012,mean_temp,18.4,degC
+VT_019,VT_019-2,2012,max_temp,40.2,degC
+VT_019,VT_019-2,2012,min_temp,-6.2,degC
+VT_019,VT_019-2,2012,prec,103,mm
+VT_019,VT_019-2,2013,mean_temp,17.3,degC
+VT_019,VT_019-2,2013,max_temp,40,degC
+VT_019,VT_019-2,2013,min_temp,-11.1,degC
+VT_019,VT_019-2,2013,prec,251,mm
+VT_020,VT_020,1976,bursera,15832,fruits
+VT_020,VT_020,1976,opuntia,,fruits
+VT_020,VT_020,1976,rain,142,mm
+VT_020,VT_020,1977,bursera,7585,fruits
+VT_020,VT_020,1977,opuntia,,fruits
+VT_020,VT_020,1977,rain,29,mm
+VT_020,VT_020,1978,bursera,2240,fruits
+VT_020,VT_020,1978,opuntia,,fruits
+VT_020,VT_020,1978,rain,139,mm
+VT_020,VT_020,1979,bursera,45,fruits
+VT_020,VT_020,1979,opuntia,,fruits
+VT_020,VT_020,1979,rain,74,mm
+VT_020,VT_020,1980,bursera,6887,fruits
+VT_020,VT_020,1980,opuntia,,fruits
+VT_020,VT_020,1980,rain,58,mm
+VT_020,VT_020,1981,bursera,475,fruits
+VT_020,VT_020,1981,opuntia,,fruits
+VT_020,VT_020,1981,rain,76,mm
+VT_020,VT_020,1982,bursera,1263,fruits
+VT_020,VT_020,1982,opuntia,951,fruits
+VT_020,VT_020,1982,rain,60,mm
+VT_020,VT_020,1983,bursera,2823,fruits
+VT_020,VT_020,1983,opuntia,53,fruits
+VT_020,VT_020,1983,rain,1358,mm
+VT_020,VT_020,1984,bursera,11966,fruits
+VT_020,VT_020,1984,opuntia,53,fruits
+VT_020,VT_020,1984,rain,58,mm
+VT_020,VT_020,1985,bursera,45,fruits
+VT_020,VT_020,1985,opuntia,796,fruits
+VT_020,VT_020,1985,rain,13,mm
+VT_020,VT_020,1986,bursera,284,fruits
+VT_020,VT_020,1986,opuntia,236,fruits
+VT_020,VT_020,1986,rain,50,mm
+VT_020,VT_020,1987,bursera,2490,fruits
+VT_020,VT_020,1987,opuntia,841,fruits
+VT_020,VT_020,1987,rain,625,mm
+VT_020,VT_020,1988,bursera,72,fruits
+VT_020,VT_020,1988,opuntia,355,fruits
+VT_020,VT_020,1988,rain,0,mm
+VT_020,VT_020,1989,bursera,749,fruits
+VT_020,VT_020,1989,opuntia,305,fruits
+VT_020,VT_020,1989,rain,13,mm
+VT_020,VT_020,1990,bursera,3272,fruits
+VT_020,VT_020,1990,opuntia,4,fruits
+VT_020,VT_020,1990,rain,50,mm
+VT_020,VT_020,1991,bursera,6792,fruits
+VT_020,VT_020,1991,opuntia,557,fruits
+VT_020,VT_020,1991,rain,197,mm
+VT_020,VT_020,1992,bursera,38277,fruits
+VT_020,VT_020,1992,opuntia,1065,fruits
+VT_020,VT_020,1992,rain,215,mm
+VT_020,VT_020,1993,bursera,3088,fruits
+VT_020,VT_020,1993,opuntia,1788,fruits
+VT_020,VT_020,1993,rain,234,mm
+VT_020,VT_020,1994,bursera,45,fruits
+VT_020,VT_020,1994,opuntia,1429,fruits
+VT_020,VT_020,1994,rain,58,mm
+VT_020,VT_020,1995,bursera,7541,fruits
+VT_020,VT_020,1995,opuntia,1099,fruits
+VT_020,VT_020,1995,rain,66,mm
+VT_020,VT_020,1996,bursera,89,fruits
+VT_020,VT_020,1996,opuntia,1283,fruits
+VT_020,VT_020,1996,rain,0,mm
+VT_020,VT_020,1997,bursera,1235,fruits
+VT_020,VT_020,1997,opuntia,2496,fruits
+VT_020,VT_020,1997,rain,370,mm
+VT_020,VT_020,1998,bursera,19536,fruits
+VT_020,VT_020,1998,opuntia,9,fruits
+VT_020,VT_020,1998,rain,919,mm
+VT_020,VT_020,1999,bursera,257,fruits
+VT_020,VT_020,1999,opuntia,88,fruits
+VT_020,VT_020,1999,rain,42,mm
+VT_020,VT_020,2000,bursera,574,fruits
+VT_020,VT_020,2000,opuntia,1148,fruits
+VT_020,VT_020,2000,rain,53,mm
+VT_020,VT_020,2001,bursera,19933,fruits
+VT_020,VT_020,2001,opuntia,1398,fruits
+VT_020,VT_020,2001,rain,95,mm
+VT_020,VT_020,2002,bursera,329,fruits
+VT_020,VT_020,2002,opuntia,2585,fruits
+VT_020,VT_020,2002,rain,186,mm
+VT_020,VT_020,2003,bursera,10132,fruits
+VT_020,VT_020,2003,opuntia,1416,fruits
+VT_020,VT_020,2003,rain,24,mm
+VT_020,VT_020,2004,bursera,144,fruits
+VT_020,VT_020,2004,opuntia,635,fruits
+VT_020,VT_020,2004,rain,29,mm
+VT_020,VT_020,2005,bursera,111,fruits
+VT_020,VT_020,2005,opuntia,11,fruits
+VT_020,VT_020,2005,rain,131,mm
+VT_020,VT_020,2006,bursera,3764,fruits
+VT_020,VT_020,2006,opuntia,1989,fruits
+VT_020,VT_020,2006,rain,32,mm
+VT_020,VT_020,2007,bursera,1368,fruits
+VT_020,VT_020,2007,opuntia,210,fruits
+VT_020,VT_020,2007,rain,134,mm
+VT_020,VT_020,2008,bursera,8864,fruits
+VT_020,VT_020,2008,opuntia,3243,fruits
+VT_020,VT_020,2008,rain,213,mm
+VT_020,VT_020,2009,bursera,17022,fruits
+VT_020,VT_020,2009,opuntia,708,fruits
+VT_020,VT_020,2009,rain,89,mm
+VT_020,VT_020,2010,bursera,45,fruits
+VT_020,VT_020,2010,opuntia,513,fruits
+VT_020,VT_020,2010,rain,176,mm
+VT_020,VT_020,2011,bursera,25959,fruits
+VT_020,VT_020,2011,opuntia,1910,fruits
+VT_020,VT_020,2011,rain,376,mm
+VT_020,VT_020,2012,bursera,,fruits
+VT_020,VT_020,2012,opuntia,,fruits
+VT_020,VT_020,2012,rain,318,mm
+VT_023,VT_023,1989,mean_annual_max,19.03,degC
+VT_023,VT_023,1989,mean_annual,12.86,degC
+VT_023,VT_023,1989,mean_annual_min,7.11,degC
+VT_023,VT_023,1990,mean_annual_max,,degC
+VT_023,VT_023,1990,mean_annual,,degC
+VT_023,VT_023,1990,mean_annual_min,,degC
+VT_023,VT_023,1991,mean_annual_max,,degC
+VT_023,VT_023,1991,mean_annual,,degC
+VT_023,VT_023,1991,mean_annual_min,,degC
+VT_023,VT_023,1992,mean_annual_max,,degC
+VT_023,VT_023,1992,mean_annual,,degC
+VT_023,VT_023,1992,mean_annual_min,,degC
+VT_023,VT_023,1993,mean_annual_max,19.7,degC
+VT_023,VT_023,1993,mean_annual,13.38,degC
+VT_023,VT_023,1993,mean_annual_min,8.09,degC
+VT_023,VT_023,1994,mean_annual_max,19.91,degC
+VT_023,VT_023,1994,mean_annual,13.36,degC
+VT_023,VT_023,1994,mean_annual_min,7.9,degC
+VT_023,VT_023,1995,mean_annual_max,20.3,degC
+VT_023,VT_023,1995,mean_annual,13,degC
+VT_023,VT_023,1995,mean_annual_min,6.9,degC
+VT_023,VT_023,1996,mean_annual_max,20.11,degC
+VT_023,VT_023,1996,mean_annual,12.72,degC
+VT_023,VT_023,1996,mean_annual_min,7.12,degC
+VT_023,VT_023,1997,mean_annual_max,20.61,degC
+VT_023,VT_023,1997,mean_annual,13.46,degC
+VT_023,VT_023,1997,mean_annual_min,7.71,degC
+VT_023,VT_023,1998,mean_annual_max,,degC
+VT_023,VT_023,1998,mean_annual,,degC
+VT_023,VT_023,1998,mean_annual_min,,degC
+VT_023,VT_023,1999,mean_annual_max,19.35,degC
+VT_023,VT_023,1999,mean_annual,13.39,degC
+VT_023,VT_023,1999,mean_annual_min,8.81,degC
+VT_023,VT_023,2000,mean_annual_max,19.04,degC
+VT_023,VT_023,2000,mean_annual,13.01,degC
+VT_023,VT_023,2000,mean_annual_min,8.03,degC
+VT_023,VT_023,2001,mean_annual_max,19.54,degC
+VT_023,VT_023,2001,mean_annual,13.15,degC
+VT_023,VT_023,2001,mean_annual_min,7.91,degC
+VT_023,VT_023,2002,mean_annual_max,,degC
+VT_023,VT_023,2002,mean_annual,,degC
+VT_023,VT_023,2002,mean_annual_min,,degC
+VT_023,VT_023,2003,mean_annual_max,19.61,degC
+VT_023,VT_023,2003,mean_annual,13.46,degC
+VT_023,VT_023,2003,mean_annual_min,8.31,degC
+VT_023,VT_023,2004,mean_annual_max,18.7,degC
+VT_023,VT_023,2004,mean_annual,13.06,degC
+VT_023,VT_023,2004,mean_annual_min,8.29,degC
+VT_023,VT_023,2005,mean_annual_max,,degC
+VT_023,VT_023,2005,mean_annual,,degC
+VT_023,VT_023,2005,mean_annual_min,,degC
+VT_023,VT_023,2006,mean_annual_max,18.87,degC
+VT_023,VT_023,2006,mean_annual,13.18,degC
+VT_023,VT_023,2006,mean_annual_min,8.81,degC
+VT_023,VT_023,2007,mean_annual_max,18.82,degC
+VT_023,VT_023,2007,mean_annual,13.03,degC
+VT_023,VT_023,2007,mean_annual_min,8.2,degC
+VT_023,VT_023,2008,mean_annual_max,17.92,degC
+VT_023,VT_023,2008,mean_annual,12.87,degC
+VT_023,VT_023,2008,mean_annual_min,8.74,degC
+VT_023,VT_023,2009,mean_annual_max,19.16,degC
+VT_023,VT_023,2009,mean_annual,13.61,degC
+VT_023,VT_023,2009,mean_annual_min,8.91,degC
+VT_023,VT_023,2010,mean_annual_max,20.42,degC
+VT_023,VT_023,2010,mean_annual,13.92,degC
+VT_023,VT_023,2010,mean_annual_min,9.13,degC
+VT_023,VT_023,2011,mean_annual_max,19.92,degC
+VT_023,VT_023,2011,mean_annual,13.77,degC
+VT_023,VT_023,2011,mean_annual_min,9.63,degC
+VT_023,VT_023,2012,mean_annual_max,19.52,degC
+VT_023,VT_023,2012,mean_annual,13.46,degC
+VT_023,VT_023,2012,mean_annual_min,8.63,degC
+VT_023,VT_023,2013,mean_annual_max,19.8,degC
+VT_023,VT_023,2013,mean_annual,13.77,degC
+VT_023,VT_023,2013,mean_annual_min,8.6,degC
+VT_023,VT_023,2014,mean_annual_max,19.61,degC
+VT_023,VT_023,2014,mean_annual,13.8,degC
+VT_023,VT_023,2014,mean_annual_min,8.91,degC
+VT_025,VT_025,1966,sea_temperature,17.94,degC
+VT_025,VT_025,1966,ulomz_depth,31.19,m
+VT_025,VT_025,1966,anchovy_fished,0.24,proportion
+VT_025,VT_025,1967,sea_temperature,16.74,degC
+VT_025,VT_025,1967,ulomz_depth,27.17,m
+VT_025,VT_025,1967,anchovy_fished,0.2,proportion
+VT_025,VT_025,1968,sea_temperature,17.07,degC
+VT_025,VT_025,1968,ulomz_depth,29.1,m
+VT_025,VT_025,1968,anchovy_fished,0.27,proportion
+VT_025,VT_025,1969,sea_temperature,18.74,degC
+VT_025,VT_025,1969,ulomz_depth,31.62,m
+VT_025,VT_025,1969,anchovy_fished,0.13,proportion
+VT_025,VT_025,1970,sea_temperature,16.19,degC
+VT_025,VT_025,1970,ulomz_depth,30.31,m
+VT_025,VT_025,1970,anchovy_fished,0.28,proportion
+VT_025,VT_025,1971,sea_temperature,17.21,degC
+VT_025,VT_025,1971,ulomz_depth,32.58,m
+VT_025,VT_025,1971,anchovy_fished,0.28,proportion
+VT_025,VT_025,1972,sea_temperature,20.94,degC
+VT_025,VT_025,1972,ulomz_depth,36.02,m
+VT_025,VT_025,1972,anchovy_fished,0.37,proportion
+VT_025,VT_025,1973,sea_temperature,20.73,degC
+VT_025,VT_025,1973,ulomz_depth,34.32,m
+VT_025,VT_025,1973,anchovy_fished,0.19,proportion
+VT_025,VT_025,1974,sea_temperature,18.45,degC
+VT_025,VT_025,1974,ulomz_depth,32.67,m
+VT_025,VT_025,1974,anchovy_fished,0.31,proportion
+VT_025,VT_025,1975,sea_temperature,16.69,degC
+VT_025,VT_025,1975,ulomz_depth,37.79,m
+VT_025,VT_025,1975,anchovy_fished,0.21,proportion
+VT_025,VT_025,1976,sea_temperature,18.69,degC
+VT_025,VT_025,1976,ulomz_depth,46.3,m
+VT_025,VT_025,1976,anchovy_fished,0.42,proportion
+VT_025,VT_025,1977,sea_temperature,18.76,degC
+VT_025,VT_025,1977,ulomz_depth,34.45,m
+VT_025,VT_025,1977,anchovy_fished,0.17,proportion
+VT_025,VT_025,1978,sea_temperature,18.57,degC
+VT_025,VT_025,1978,ulomz_depth,29.59,m
+VT_025,VT_025,1978,anchovy_fished,0.18,proportion
+VT_025,VT_025,1979,sea_temperature,18.85,degC
+VT_025,VT_025,1979,ulomz_depth,24.28,m
+VT_025,VT_025,1979,anchovy_fished,0.23,proportion
+VT_025,VT_025,1980,sea_temperature,17.63,degC
+VT_025,VT_025,1980,ulomz_depth,33.96,m
+VT_025,VT_025,1980,anchovy_fished,0.21,proportion
+VT_025,VT_025,1981,sea_temperature,17.54,degC
+VT_025,VT_025,1981,ulomz_depth,85.49,m
+VT_025,VT_025,1981,anchovy_fished,0.37,proportion
+VT_025,VT_025,1982,sea_temperature,22.43,degC
+VT_025,VT_025,1982,ulomz_depth,85.25,m
+VT_025,VT_025,1982,anchovy_fished,0.26,proportion
+VT_025,VT_025,1983,sea_temperature,20.41,degC
+VT_025,VT_025,1983,ulomz_depth,47.06,m
+VT_025,VT_025,1983,anchovy_fished,0.03,proportion
+VT_025,VT_025,1984,sea_temperature,18.42,degC
+VT_025,VT_025,1984,ulomz_depth,39.76,m
+VT_025,VT_025,1984,anchovy_fished,0.01,proportion
+VT_025,VT_025,1985,sea_temperature,18.07,degC
+VT_025,VT_025,1985,ulomz_depth,35.88,m
+VT_025,VT_025,1985,anchovy_fished,0.12,proportion
+VT_025,VT_025,1986,sea_temperature,18.53,degC
+VT_025,VT_025,1986,ulomz_depth,37,m
+VT_025,VT_025,1986,anchovy_fished,0.48,proportion
+VT_025,VT_025,1987,sea_temperature,18.46,degC
+VT_025,VT_025,1987,ulomz_depth,52.91,m
+VT_025,VT_025,1987,anchovy_fished,0.16,proportion
+VT_025,VT_025,1988,sea_temperature,18.37,degC
+VT_025,VT_025,1988,ulomz_depth,46.06,m
+VT_025,VT_025,1988,anchovy_fished,0.21,proportion
+VT_025,VT_025,1989,sea_temperature,17.86,degC
+VT_025,VT_025,1989,ulomz_depth,39.81,m
+VT_025,VT_025,1989,anchovy_fished,0.4,proportion
+VT_025,VT_025,1990,sea_temperature,17.52,degC
+VT_025,VT_025,1990,ulomz_depth,39.37,m
+VT_025,VT_025,1990,anchovy_fished,0.38,proportion
+VT_025,VT_025,1991,sea_temperature,18.71,degC
+VT_025,VT_025,1991,ulomz_depth,39.57,m
+VT_025,VT_025,1991,anchovy_fished,0.29,proportion
+VT_025,VT_025,1992,sea_temperature,22.78,degC
+VT_025,VT_025,1992,ulomz_depth,25.64,m
+VT_025,VT_025,1992,anchovy_fished,0.29,proportion
+VT_025,VT_025,1993,sea_temperature,20.36,degC
+VT_025,VT_025,1993,ulomz_depth,30.9,m
+VT_025,VT_025,1993,anchovy_fished,0.37,proportion
+VT_025,VT_025,1994,sea_temperature,17.88,degC
+VT_025,VT_025,1994,ulomz_depth,43.14,m
+VT_025,VT_025,1994,anchovy_fished,0.43,proportion
+VT_025,VT_025,1995,sea_temperature,17.11,degC
+VT_025,VT_025,1995,ulomz_depth,27.35,m
+VT_025,VT_025,1995,anchovy_fished,0.47,proportion
+VT_025,VT_025,1996,sea_temperature,17.36,degC
+VT_025,VT_025,1996,ulomz_depth,31.26,m
+VT_025,VT_025,1996,anchovy_fished,0.39,proportion
+VT_025,VT_025,1997,sea_temperature,21,degC
+VT_025,VT_025,1997,ulomz_depth,56.33,m
+VT_025,VT_025,1997,anchovy_fished,0.74,proportion
+VT_025,VT_025,1998,sea_temperature,19.2,degC
+VT_025,VT_025,1998,ulomz_depth,41.02,m
+VT_025,VT_025,1998,anchovy_fished,0.11,proportion
+VT_025,VT_025,1999,sea_temperature,17.76,degC
+VT_025,VT_025,1999,ulomz_depth,23.72,m
+VT_025,VT_025,1999,anchovy_fished,0.27,proportion
+VT_025,VT_025,2000,sea_temperature,17.74,degC
+VT_025,VT_025,2000,ulomz_depth,31.57,m
+VT_025,VT_025,2000,anchovy_fished,0.36,proportion
+VT_025,VT_025,2001,sea_temperature,17.27,degC
+VT_025,VT_025,2001,ulomz_depth,21.95,m
+VT_025,VT_025,2001,anchovy_fished,0.27,proportion
+VT_025,VT_025,2002,sea_temperature,18.3,degC
+VT_025,VT_025,2002,ulomz_depth,31.68,m
+VT_025,VT_025,2002,anchovy_fished,0.28,proportion
+VT_025,VT_025,2003,sea_temperature,18.01,degC
+VT_025,VT_025,2003,ulomz_depth,37.54,m
+VT_025,VT_025,2003,anchovy_fished,0.19,proportion
+VT_025,VT_025,2004,sea_temperature,17.83,degC
+VT_025,VT_025,2004,ulomz_depth,27.87,m
+VT_025,VT_025,2004,anchovy_fished,0.3,proportion
+VT_025,VT_025,2005,sea_temperature,17.36,degC
+VT_025,VT_025,2005,ulomz_depth,28.27,m
+VT_025,VT_025,2005,anchovy_fished,0.29,proportion
+VT_025,VT_025,2006,sea_temperature,15.89,degC
+VT_025,VT_025,2006,ulomz_depth,32.16,m
+VT_025,VT_025,2006,anchovy_fished,0.23,proportion
+VT_025,VT_025,2007,sea_temperature,17.72,degC
+VT_025,VT_025,2007,ulomz_depth,35.24,m
+VT_025,VT_025,2007,anchovy_fished,0.3,proportion
+VT_025,VT_025,2008,sea_temperature,19.3,degC
+VT_025,VT_025,2008,ulomz_depth,42.72,m
+VT_025,VT_025,2008,anchovy_fished,0.28,proportion
+VT_030,VT_030,1982,rainfall,1.45,standard deviations
+VT_030,VT_030,1982,douglasfir_height,-1.2,standard deviations
+VT_030,VT_030,1983,rainfall,2.01,standard deviations
+VT_030,VT_030,1983,douglasfir_height,-1.17,standard deviations
+VT_030,VT_030,1984,rainfall,-0.14,standard deviations
+VT_030,VT_030,1984,douglasfir_height,-1.2,standard deviations
+VT_030,VT_030,1985,rainfall,-0.41,standard deviations
+VT_030,VT_030,1985,douglasfir_height,-1.09,standard deviations
+VT_030,VT_030,1986,rainfall,0.92,standard deviations
+VT_030,VT_030,1986,douglasfir_height,-0.99,standard deviations
+VT_030,VT_030,1987,rainfall,-0.82,standard deviations
+VT_030,VT_030,1987,douglasfir_height,-0.94,standard deviations
+VT_030,VT_030,1988,rainfall,-0.75,standard deviations
+VT_030,VT_030,1988,douglasfir_height,-0.86,standard deviations
+VT_030,VT_030,1989,rainfall,-0.14,standard deviations
+VT_030,VT_030,1989,douglasfir_height,-0.79,standard deviations
+VT_030,VT_030,1990,rainfall,-1.3,standard deviations
+VT_030,VT_030,1990,douglasfir_height,-0.75,standard deviations
+VT_030,VT_030,1991,rainfall,-1.04,standard deviations
+VT_030,VT_030,1991,douglasfir_height,-0.57,standard deviations
+VT_030,VT_030,1992,rainfall,-0.36,standard deviations
+VT_030,VT_030,1992,douglasfir_height,-0.36,standard deviations
+VT_030,VT_030,1993,rainfall,-0.07,standard deviations
+VT_030,VT_030,1993,douglasfir_height,-0.55,standard deviations
+VT_030,VT_030,1994,rainfall,-0.89,standard deviations
+VT_030,VT_030,1994,douglasfir_height,-0.11,standard deviations
+VT_030,VT_030,1995,rainfall,1.77,standard deviations
+VT_030,VT_030,1995,douglasfir_height,-0.72,standard deviations
+VT_030,VT_030,1996,rainfall,0.67,standard deviations
+VT_030,VT_030,1996,douglasfir_height,-0.64,standard deviations
+VT_030,VT_030,1997,rainfall,-0.46,standard deviations
+VT_030,VT_030,1997,douglasfir_height,-0.42,standard deviations
+VT_030,VT_030,1998,rainfall,2.44,standard deviations
+VT_030,VT_030,1998,douglasfir_height,0.24,standard deviations
+VT_030,VT_030,1999,rainfall,-0.41,standard deviations
+VT_030,VT_030,1999,douglasfir_height,0.2,standard deviations
+VT_030,VT_030,2000,rainfall,-0.52,standard deviations
+VT_030,VT_030,2000,douglasfir_height,0.16,standard deviations
+VT_030,VT_030,2001,rainfall,-1.13,standard deviations
+VT_030,VT_030,2001,douglasfir_height,0.33,standard deviations
+VT_030,VT_030,2002,rainfall,0.29,standard deviations
+VT_030,VT_030,2002,douglasfir_height,0.82,standard deviations
+VT_030,VT_030,2003,rainfall,-0.21,standard deviations
+VT_030,VT_030,2003,douglasfir_height,0.54,standard deviations
+VT_030,VT_030,2004,rainfall,-0.3,standard deviations
+VT_030,VT_030,2004,douglasfir_height,1.39,standard deviations
+VT_030,VT_030,2005,rainfall,0.35,standard deviations
+VT_030,VT_030,2005,douglasfir_height,1.23,standard deviations
+VT_030,VT_030,2006,rainfall,1.29,standard deviations
+VT_030,VT_030,2006,douglasfir_height,0.87,standard deviations
+VT_030,VT_030,2007,rainfall,-1,standard deviations
+VT_030,VT_030,2007,douglasfir_height,2.19,standard deviations
+VT_030,VT_030,2008,rainfall,-0.73,standard deviations
+VT_030,VT_030,2008,douglasfir_height,1.23,standard deviations
+VT_030,VT_030,2009,rainfall,-0.96,standard deviations
+VT_030,VT_030,2009,douglasfir_height,1.68,standard deviations
+VT_030,VT_030,2010,rainfall,0.47,standard deviations
+VT_030,VT_030,2010,douglasfir_height,1.53,standard deviations
+VT_035,VT_035,1965,ponds,142,ponds
+VT_035,VT_035,1965,soil_moisture,,index (0-100)
+VT_035,VT_035,1965,precipitation_april,77.3,mm
+VT_035,VT_035,1965,precipitation_may,85.8,mm
+VT_035,VT_035,1965,avgtemp_april,4.1,degC
+VT_035,VT_035,1965,avgtemp_may,12,degC
+VT_035,VT_035,1966,ponds,174,ponds
+VT_035,VT_035,1966,soil_moisture,,index (0-100)
+VT_035,VT_035,1966,precipitation_april,53.8,mm
+VT_035,VT_035,1966,precipitation_may,22.1,mm
+VT_035,VT_035,1966,avgtemp_april,1.8,degC
+VT_035,VT_035,1966,avgtemp_may,11.2,degC
+VT_035,VT_035,1967,ponds,162,ponds
+VT_035,VT_035,1967,soil_moisture,65.2,index (0-100)
+VT_035,VT_035,1967,precipitation_april,71.1,mm
+VT_035,VT_035,1967,precipitation_may,33.7,mm
+VT_035,VT_035,1967,avgtemp_april,3.8,degC
+VT_035,VT_035,1967,avgtemp_may,9.7,degC
+VT_035,VT_035,1968,ponds,104,ponds
+VT_035,VT_035,1968,soil_moisture,59.52,index (0-100)
+VT_035,VT_035,1968,precipitation_april,68.4,mm
+VT_035,VT_035,1968,precipitation_may,58.6,mm
+VT_035,VT_035,1968,avgtemp_april,5.5,degC
+VT_035,VT_035,1968,avgtemp_may,9.7,degC
+VT_035,VT_035,1969,ponds,138,ponds
+VT_035,VT_035,1969,soil_moisture,71.98,index (0-100)
+VT_035,VT_035,1969,precipitation_april,15.9,mm
+VT_035,VT_035,1969,precipitation_may,63.1,mm
+VT_035,VT_035,1969,avgtemp_april,6.7,degC
+VT_035,VT_035,1969,avgtemp_may,13,degC
+VT_035,VT_035,1970,ponds,122,ponds
+VT_035,VT_035,1970,soil_moisture,76.28,index (0-100)
+VT_035,VT_035,1970,precipitation_april,104.1,mm
+VT_035,VT_035,1970,precipitation_may,51,mm
+VT_035,VT_035,1970,avgtemp_april,2.7,degC
+VT_035,VT_035,1970,avgtemp_may,12.2,degC
+VT_035,VT_035,1971,ponds,68,ponds
+VT_035,VT_035,1971,soil_moisture,62.91,index (0-100)
+VT_035,VT_035,1971,precipitation_april,41.1,mm
+VT_035,VT_035,1971,precipitation_may,44.4,mm
+VT_035,VT_035,1971,avgtemp_april,6.6,degC
+VT_035,VT_035,1971,avgtemp_may,11.7,degC
+VT_035,VT_035,1972,ponds,140,ponds
+VT_035,VT_035,1972,soil_moisture,67.67,index (0-100)
+VT_035,VT_035,1972,precipitation_april,64.3,mm
+VT_035,VT_035,1972,precipitation_may,45.3,mm
+VT_035,VT_035,1972,avgtemp_april,3.9,degC
+VT_035,VT_035,1972,avgtemp_may,13.9,degC
+VT_035,VT_035,1973,ponds,58,ponds
+VT_035,VT_035,1973,soil_moisture,59.89,index (0-100)
+VT_035,VT_035,1973,precipitation_april,26.9,mm
+VT_035,VT_035,1973,precipitation_may,41.9,mm
+VT_035,VT_035,1973,avgtemp_april,5.5,degC
+VT_035,VT_035,1973,avgtemp_may,12.9,degC
+VT_035,VT_035,1974,ponds,134,ponds
+VT_035,VT_035,1974,soil_moisture,56.5,index (0-100)
+VT_035,VT_035,1974,precipitation_april,68.9,mm
+VT_035,VT_035,1974,precipitation_may,98.1,mm
+VT_035,VT_035,1974,avgtemp_april,5.6,degC
+VT_035,VT_035,1974,avgtemp_may,10.5,degC
+VT_035,VT_035,1975,ponds,158,ponds
+VT_035,VT_035,1975,soil_moisture,69.51,index (0-100)
+VT_035,VT_035,1975,precipitation_april,71.5,mm
+VT_035,VT_035,1975,precipitation_may,39.5,mm
+VT_035,VT_035,1975,avgtemp_april,0.8,degC
+VT_035,VT_035,1975,avgtemp_may,12.9,degC
+VT_035,VT_035,1976,ponds,112,ponds
+VT_035,VT_035,1976,soil_moisture,77.01,index (0-100)
+VT_035,VT_035,1976,precipitation_april,137.8,mm
+VT_035,VT_035,1976,precipitation_may,14.9,mm
+VT_035,VT_035,1976,avgtemp_april,7.5,degC
+VT_035,VT_035,1976,avgtemp_may,12.9,degC
+VT_035,VT_035,1977,ponds,16,ponds
+VT_035,VT_035,1977,soil_moisture,57.51,index (0-100)
+VT_035,VT_035,1977,precipitation_april,17.1,mm
+VT_035,VT_035,1977,precipitation_may,33.7,mm
+VT_035,VT_035,1977,avgtemp_april,9.6,degC
+VT_035,VT_035,1977,avgtemp_may,17.4,degC
+VT_035,VT_035,1978,ponds,122,ponds
+VT_035,VT_035,1978,soil_moisture,50.73,index (0-100)
+VT_035,VT_035,1978,precipitation_april,55.4,mm
+VT_035,VT_035,1978,precipitation_may,96.8,mm
+VT_035,VT_035,1978,avgtemp_april,4.8,degC
+VT_035,VT_035,1978,avgtemp_may,13.8,degC
+VT_035,VT_035,1979,ponds,144,ponds
+VT_035,VT_035,1979,soil_moisture,68.5,index (0-100)
+VT_035,VT_035,1979,precipitation_april,41.4,mm
+VT_035,VT_035,1979,precipitation_may,23.8,mm
+VT_035,VT_035,1979,avgtemp_april,1.5,degC
+VT_035,VT_035,1979,avgtemp_may,9.8,degC
+VT_035,VT_035,1980,ponds,50,ponds
+VT_035,VT_035,1980,soil_moisture,42.22,index (0-100)
+VT_035,VT_035,1980,precipitation_april,13.1,mm
+VT_035,VT_035,1980,precipitation_may,20.6,mm
+VT_035,VT_035,1980,avgtemp_april,9,degC
+VT_035,VT_035,1980,avgtemp_may,15.6,degC
+VT_035,VT_035,1981,ponds,48,ponds
+VT_035,VT_035,1981,soil_moisture,35.99,index (0-100)
+VT_035,VT_035,1981,precipitation_april,20.7,mm
+VT_035,VT_035,1981,precipitation_may,32.3,mm
+VT_035,VT_035,1981,avgtemp_april,8.7,degC
+VT_035,VT_035,1981,avgtemp_may,12.8,degC
+VT_035,VT_035,1982,ponds,168,ponds
+VT_035,VT_035,1982,soil_moisture,64.56,index (0-100)
+VT_035,VT_035,1982,precipitation_april,10.3,mm
+VT_035,VT_035,1982,precipitation_may,103.2,mm
+VT_035,VT_035,1982,avgtemp_april,4.1,degC
+VT_035,VT_035,1982,avgtemp_may,12.4,degC
+VT_035,VT_035,1983,ponds,110,ponds
+VT_035,VT_035,1983,soil_moisture,71.34,index (0-100)
+VT_035,VT_035,1983,precipitation_april,19.5,mm
+VT_035,VT_035,1983,precipitation_may,53.4,mm
+VT_035,VT_035,1983,avgtemp_april,3.3,degC
+VT_035,VT_035,1983,avgtemp_may,10.7,degC
+VT_035,VT_035,1984,ponds,168,ponds
+VT_035,VT_035,1984,soil_moisture,73.08,index (0-100)
+VT_035,VT_035,1984,precipitation_april,118.4,mm
+VT_035,VT_035,1984,precipitation_may,5.2,mm
+VT_035,VT_035,1984,avgtemp_april,5.3,degC
+VT_035,VT_035,1984,avgtemp_may,11.6,degC
+VT_035,VT_035,1985,ponds,104,ponds
+VT_035,VT_035,1985,soil_moisture,63.28,index (0-100)
+VT_035,VT_035,1985,precipitation_april,22.2,mm
+VT_035,VT_035,1985,precipitation_may,80.7,mm
+VT_035,VT_035,1985,avgtemp_april,8.4,degC
+VT_035,VT_035,1985,avgtemp_may,15.2,degC
+VT_035,VT_035,1986,ponds,136,ponds
+VT_035,VT_035,1986,soil_moisture,64.56,index (0-100)
+VT_035,VT_035,1986,precipitation_april,137.7,mm
+VT_035,VT_035,1986,precipitation_may,50.6,mm
+VT_035,VT_035,1986,avgtemp_april,5.5,degC
+VT_035,VT_035,1986,avgtemp_may,13.2,degC
+VT_035,VT_035,1987,ponds,140,ponds
+VT_035,VT_035,1987,soil_moisture,79.95,index (0-100)
+VT_035,VT_035,1987,precipitation_april,0.1,mm
+VT_035,VT_035,1987,precipitation_may,77.1,mm
+VT_035,VT_035,1987,avgtemp_april,10.2,degC
+VT_035,VT_035,1987,avgtemp_may,15.8,degC
+VT_035,VT_035,1988,ponds,76,ponds
+VT_035,VT_035,1988,soil_moisture,54.4,index (0-100)
+VT_035,VT_035,1988,precipitation_april,1,mm
+VT_035,VT_035,1988,precipitation_may,27.8,mm
+VT_035,VT_035,1988,avgtemp_april,7.6,degC
+VT_035,VT_035,1988,avgtemp_may,16.6,degC
+VT_035,VT_035,1989,ponds,30,ponds
+VT_035,VT_035,1989,soil_moisture,35.53,index (0-100)
+VT_035,VT_035,1989,precipitation_april,29.1,mm
+VT_035,VT_035,1989,precipitation_may,78.5,mm
+VT_035,VT_035,1989,avgtemp_april,6.2,degC
+VT_035,VT_035,1989,avgtemp_may,13.7,degC
+VT_040,VT_040,1967,snow_cover,15,cm
+VT_040,VT_040,1968,snow_cover,16,cm
+VT_040,VT_040,1969,snow_cover,15,cm
+VT_040,VT_040,1970,snow_cover,43,cm
+VT_040,VT_040,1971,snow_cover,9,cm
+VT_040,VT_040,1972,snow_cover,6,cm
+VT_040,VT_040,1973,snow_cover,2,cm
+VT_040,VT_040,1974,snow_cover,9,cm
+VT_040,VT_040,1975,snow_cover,1,cm
+VT_040,VT_040,1976,snow_cover,13,cm
+VT_040,VT_040,1977,snow_cover,8,cm
+VT_040,VT_040,1978,snow_cover,19,cm
+VT_040,VT_040,1979,snow_cover,31,cm
+VT_040,VT_040,1980,snow_cover,10,cm
+VT_040,VT_040,1981,snow_cover,4,cm
+VT_040,VT_040,1982,snow_cover,11,cm
+VT_040,VT_040,1983,snow_cover,3,cm
+VT_040,VT_040,1984,snow_cover,6,cm
+VT_040,VT_040,1985,snow_cover,10,cm
+VT_040,VT_040,1986,snow_cover,20,cm
+VT_040,VT_040,1987,snow_cover,20,cm
+VT_040,VT_040,1988,snow_cover,8,cm
+VT_040,VT_040,1989,snow_cover,2,cm
+VT_040,VT_040,1990,snow_cover,2,cm
+VT_040,VT_040,1991,snow_cover,4,cm
+VT_040,VT_040,1992,snow_cover,2,cm
+VT_040,VT_040,1993,snow_cover,3,cm
+VT_043,VT_043-1,1975,winter_mintemp,-1,degC
+VT_043,VT_043-1,1975,spring_mintemp,2.4,degC
+VT_043,VT_043-1,1975,mean_precipitation,1.2,mm per day
+VT_043,VT_043-1,1976,winter_mintemp,-1.2,degC
+VT_043,VT_043-1,1976,spring_mintemp,0.4,degC
+VT_043,VT_043-1,1976,mean_precipitation,0.4,mm per day
+VT_043,VT_043-1,1977,winter_mintemp,-1.5,degC
+VT_043,VT_043-1,1977,spring_mintemp,2.7,degC
+VT_043,VT_043-1,1977,mean_precipitation,1.2,mm per day
+VT_043,VT_043-1,1978,winter_mintemp,-3.8,degC
+VT_043,VT_043-1,1978,spring_mintemp,2.5,degC
+VT_043,VT_043-1,1978,mean_precipitation,1.3,mm per day
+VT_043,VT_043-1,1979,winter_mintemp,-0.7,degC
+VT_043,VT_043-1,1979,spring_mintemp,2.8,degC
+VT_043,VT_043-1,1979,mean_precipitation,1.8,mm per day
+VT_043,VT_043-1,1980,winter_mintemp,-3.3,degC
+VT_043,VT_043-1,1980,spring_mintemp,2.3,degC
+VT_043,VT_043-1,1980,mean_precipitation,1.1,mm per day
+VT_043,VT_043-1,1981,winter_mintemp,-4.2,degC
+VT_043,VT_043-1,1981,spring_mintemp,4.4,degC
+VT_043,VT_043-1,1981,mean_precipitation,1.6,mm per day
+VT_043,VT_043-1,1982,winter_mintemp,-0.7,degC
+VT_043,VT_043-1,1982,spring_mintemp,2,degC
+VT_043,VT_043-1,1982,mean_precipitation,1.3,mm per day
+VT_043,VT_043-1,1983,winter_mintemp,-1.9,degC
+VT_043,VT_043-1,1983,spring_mintemp,3.5,degC
+VT_043,VT_043-1,1983,mean_precipitation,2,mm per day
+VT_043,VT_043-1,1984,winter_mintemp,-5.4,degC
+VT_043,VT_043-1,1984,spring_mintemp,0.7,degC
+VT_043,VT_043-1,1984,mean_precipitation,0.6,mm per day
+VT_043,VT_043-1,1985,winter_mintemp,-3.3,degC
+VT_043,VT_043-1,1985,spring_mintemp,2.2,degC
+VT_043,VT_043-1,1985,mean_precipitation,0.9,mm per day
+VT_043,VT_043-1,1986,winter_mintemp,-3.4,degC
+VT_043,VT_043-1,1986,spring_mintemp,2,degC
+VT_043,VT_043-1,1986,mean_precipitation,1.9,mm per day
+VT_043,VT_043-1,1987,winter_mintemp,0.5,degC
+VT_043,VT_043-1,1987,spring_mintemp,1.1,degC
+VT_043,VT_043-1,1987,mean_precipitation,1.1,mm per day
+VT_043,VT_043-1,1988,winter_mintemp,0.8,degC
+VT_043,VT_043-1,1988,spring_mintemp,2.2,degC
+VT_043,VT_043-1,1988,mean_precipitation,3.5,mm per day
+VT_043,VT_043-1,1989,winter_mintemp,0.3,degC
+VT_043,VT_043-1,1989,spring_mintemp,3.7,degC
+VT_043,VT_043-1,1989,mean_precipitation,2.4,mm per day
+VT_043,VT_043-1,1990,winter_mintemp,-2.7,degC
+VT_043,VT_043-1,1990,spring_mintemp,3.6,degC
+VT_043,VT_043-1,1990,mean_precipitation,0.9,mm per day
+VT_043,VT_043-1,1991,winter_mintemp,-1.5,degC
+VT_043,VT_043-1,1991,spring_mintemp,3,degC
+VT_043,VT_043-1,1991,mean_precipitation,0.7,mm per day
+VT_043,VT_043-1,1992,winter_mintemp,-1.4,degC
+VT_043,VT_043-1,1992,spring_mintemp,2.7,degC
+VT_043,VT_043-1,1992,mean_precipitation,1.8,mm per day
+VT_043,VT_043-1,1993,winter_mintemp,0,degC
+VT_043,VT_043-1,1993,spring_mintemp,3.3,degC
+VT_043,VT_043-1,1993,mean_precipitation,0.6,mm per day
+VT_043,VT_043-1,1994,winter_mintemp,0.4,degC
+VT_043,VT_043-1,1994,spring_mintemp,4,degC
+VT_043,VT_043-1,1994,mean_precipitation,1.9,mm per day
+VT_043,VT_043-1,1995,winter_mintemp,-3.6,degC
+VT_043,VT_043-1,1995,spring_mintemp,3.2,degC
+VT_043,VT_043-1,1995,mean_precipitation,1.8,mm per day
+VT_043,VT_043-1,1996,winter_mintemp,-2.9,degC
+VT_043,VT_043-1,1996,spring_mintemp,1.3,degC
+VT_043,VT_043-1,1996,mean_precipitation,0.7,mm per day
+VT_043,VT_043-1,1997,winter_mintemp,-0.2,degC
+VT_043,VT_043-1,1997,spring_mintemp,3.2,degC
+VT_043,VT_043-1,1997,mean_precipitation,0.8,mm per day
+VT_043,VT_043-1,1998,winter_mintemp,-0.9,degC
+VT_043,VT_043-1,1998,spring_mintemp,3.8,degC
+VT_043,VT_043-1,1998,mean_precipitation,1.3,mm per day
+VT_043,VT_043-1,1999,winter_mintemp,-0.1,degC
+VT_043,VT_043-1,1999,spring_mintemp,4,degC
+VT_043,VT_043-1,1999,mean_precipitation,1,mm per day
+VT_043,VT_043-1,2000,winter_mintemp,-0.1,degC
+VT_043,VT_043-1,2000,spring_mintemp,4.7,degC
+VT_043,VT_043-1,2000,mean_precipitation,1.7,mm per day
+VT_043,VT_043-1,2001,winter_mintemp,-1.2,degC
+VT_043,VT_043-1,2001,spring_mintemp,3.4,degC
+VT_043,VT_043-1,2001,mean_precipitation,2.3,mm per day
+VT_043,VT_043-2,1973,winter_mintemp,,degC
+VT_043,VT_043-2,1973,spring_mintemp,,degC
+VT_043,VT_043-2,1973,mean_precipitation,,mm per day
+VT_043,VT_043-2,1974,winter_mintemp,,degC
+VT_043,VT_043-2,1974,spring_mintemp,,degC
+VT_043,VT_043-2,1974,mean_precipitation,,mm per day
+VT_043,VT_043-2,1975,winter_mintemp,-1,degC
+VT_043,VT_043-2,1975,spring_mintemp,2.4,degC
+VT_043,VT_043-2,1975,mean_precipitation,1.2,mm per day
+VT_043,VT_043-2,1976,winter_mintemp,-1.2,degC
+VT_043,VT_043-2,1976,spring_mintemp,0.4,degC
+VT_043,VT_043-2,1976,mean_precipitation,0.4,mm per day
+VT_043,VT_043-2,1977,winter_mintemp,-1.5,degC
+VT_043,VT_043-2,1977,spring_mintemp,2.7,degC
+VT_043,VT_043-2,1977,mean_precipitation,1.2,mm per day
+VT_043,VT_043-2,1978,winter_mintemp,-3.8,degC
+VT_043,VT_043-2,1978,spring_mintemp,2.5,degC
+VT_043,VT_043-2,1978,mean_precipitation,1.3,mm per day
+VT_043,VT_043-2,1979,winter_mintemp,-0.7,degC
+VT_043,VT_043-2,1979,spring_mintemp,2.8,degC
+VT_043,VT_043-2,1979,mean_precipitation,1.8,mm per day
+VT_043,VT_043-2,1980,winter_mintemp,-3.3,degC
+VT_043,VT_043-2,1980,spring_mintemp,2.3,degC
+VT_043,VT_043-2,1980,mean_precipitation,1.1,mm per day
+VT_043,VT_043-2,1981,winter_mintemp,-4.2,degC
+VT_043,VT_043-2,1981,spring_mintemp,4.4,degC
+VT_043,VT_043-2,1981,mean_precipitation,1.6,mm per day
+VT_043,VT_043-2,1982,winter_mintemp,-0.7,degC
+VT_043,VT_043-2,1982,spring_mintemp,2,degC
+VT_043,VT_043-2,1982,mean_precipitation,1.3,mm per day
+VT_043,VT_043-2,1983,winter_mintemp,-1.9,degC
+VT_043,VT_043-2,1983,spring_mintemp,3.5,degC
+VT_043,VT_043-2,1983,mean_precipitation,2,mm per day
+VT_043,VT_043-2,1984,winter_mintemp,-5.4,degC
+VT_043,VT_043-2,1984,spring_mintemp,0.7,degC
+VT_043,VT_043-2,1984,mean_precipitation,0.6,mm per day
+VT_043,VT_043-2,1985,winter_mintemp,-3.3,degC
+VT_043,VT_043-2,1985,spring_mintemp,2.2,degC
+VT_043,VT_043-2,1985,mean_precipitation,0.9,mm per day
+VT_043,VT_043-2,1986,winter_mintemp,-3.4,degC
+VT_043,VT_043-2,1986,spring_mintemp,2,degC
+VT_043,VT_043-2,1986,mean_precipitation,1.9,mm per day
+VT_043,VT_043-2,1987,winter_mintemp,0.5,degC
+VT_043,VT_043-2,1987,spring_mintemp,1.1,degC
+VT_043,VT_043-2,1987,mean_precipitation,1.1,mm per day
+VT_043,VT_043-2,1988,winter_mintemp,0.8,degC
+VT_043,VT_043-2,1988,spring_mintemp,2.2,degC
+VT_043,VT_043-2,1988,mean_precipitation,3.5,mm per day
+VT_043,VT_043-2,1989,winter_mintemp,0.3,degC
+VT_043,VT_043-2,1989,spring_mintemp,3.7,degC
+VT_043,VT_043-2,1989,mean_precipitation,2.4,mm per day
+VT_043,VT_043-2,1990,winter_mintemp,-2.7,degC
+VT_043,VT_043-2,1990,spring_mintemp,3.6,degC
+VT_043,VT_043-2,1990,mean_precipitation,0.9,mm per day
+VT_043,VT_043-2,1991,winter_mintemp,-1.5,degC
+VT_043,VT_043-2,1991,spring_mintemp,3,degC
+VT_043,VT_043-2,1991,mean_precipitation,0.7,mm per day
+VT_043,VT_043-2,1992,winter_mintemp,-1.4,degC
+VT_043,VT_043-2,1992,spring_mintemp,2.7,degC
+VT_043,VT_043-2,1992,mean_precipitation,1.8,mm per day
+VT_043,VT_043-2,1993,winter_mintemp,0,degC
+VT_043,VT_043-2,1993,spring_mintemp,3.3,degC
+VT_043,VT_043-2,1993,mean_precipitation,0.6,mm per day
+VT_043,VT_043-2,1994,winter_mintemp,0.4,degC
+VT_043,VT_043-2,1994,spring_mintemp,4,degC
+VT_043,VT_043-2,1994,mean_precipitation,1.9,mm per day
+VT_043,VT_043-2,1995,winter_mintemp,-3.6,degC
+VT_043,VT_043-2,1995,spring_mintemp,3.2,degC
+VT_043,VT_043-2,1995,mean_precipitation,1.8,mm per day
+VT_043,VT_043-2,1996,winter_mintemp,-2.9,degC
+VT_043,VT_043-2,1996,spring_mintemp,1.3,degC
+VT_043,VT_043-2,1996,mean_precipitation,0.7,mm per day
+VT_043,VT_043-2,1997,winter_mintemp,-0.2,degC
+VT_043,VT_043-2,1997,spring_mintemp,3.2,degC
+VT_043,VT_043-2,1997,mean_precipitation,0.8,mm per day
+VT_043,VT_043-2,1998,winter_mintemp,-0.9,degC
+VT_043,VT_043-2,1998,spring_mintemp,3.8,degC
+VT_043,VT_043-2,1998,mean_precipitation,1.3,mm per day
+VT_043,VT_043-2,1999,winter_mintemp,-0.1,degC
+VT_043,VT_043-2,1999,spring_mintemp,4,degC
+VT_043,VT_043-2,1999,mean_precipitation,1,mm per day
+VT_043,VT_043-2,2000,winter_mintemp,-0.1,degC
+VT_043,VT_043-2,2000,spring_mintemp,4.7,degC
+VT_043,VT_043-2,2000,mean_precipitation,1.7,mm per day
+VT_043,VT_043-2,2001,winter_mintemp,-1.2,degC
+VT_043,VT_043-2,2001,spring_mintemp,3.4,degC
+VT_043,VT_043-2,2001,mean_precipitation,2.3,mm per day
+VT_043,VT_043-2,2002,winter_mintemp,-2.5,degC
+VT_043,VT_043-2,2002,spring_mintemp,3.1,degC
+VT_043,VT_043-2,2002,mean_precipitation,1.5,mm per day
+VT_044,VT_044,1988,winter-spring_temp,-11,degC
+VT_044,VT_044,1988,summer_temp,-4.8,degC
+VT_044,VT_044,1988,winter-spring_ice,80.67,%
+VT_044,VT_044,1988,summer_ice,14.72,%
+VT_044,VT_044,1988,temp_anomaly,0,degC
+VT_044,VT_044,1989,winter-spring_temp,-10.6,degC
+VT_044,VT_044,1989,summer_temp,-3.9,degC
+VT_044,VT_044,1989,winter-spring_ice,85.28,%
+VT_044,VT_044,1989,summer_ice,17.79,%
+VT_044,VT_044,1989,temp_anomaly,-0.5,degC
+VT_044,VT_044,1990,winter-spring_temp,-12.3,degC
+VT_044,VT_044,1990,summer_temp,-2.9,degC
+VT_044,VT_044,1990,winter-spring_ice,91.1,%
+VT_044,VT_044,1990,summer_ice,30.06,%
+VT_044,VT_044,1990,temp_anomaly,0.3,degC
+VT_044,VT_044,1991,winter-spring_temp,-11.5,degC
+VT_044,VT_044,1991,summer_temp,-3,degC
+VT_044,VT_044,1991,winter-spring_ice,87.42,%
+VT_044,VT_044,1991,summer_ice,13.5,%
+VT_044,VT_044,1991,temp_anomaly,0.7,degC
+VT_044,VT_044,1992,winter-spring_temp,-13.3,degC
+VT_044,VT_044,1992,summer_temp,-3.6,degC
+VT_044,VT_044,1992,winter-spring_ice,88.96,%
+VT_044,VT_044,1992,summer_ice,19.94,%
+VT_044,VT_044,1992,temp_anomaly,-0.6,degC
+VT_044,VT_044,1993,winter-spring_temp,-11.9,degC
+VT_044,VT_044,1993,summer_temp,-5.2,degC
+VT_044,VT_044,1993,winter-spring_ice,86.2,%
+VT_044,VT_044,1993,summer_ice,20.25,%
+VT_044,VT_044,1993,temp_anomaly,-1,degC
+VT_044,VT_044,1994,winter-spring_temp,-11,degC
+VT_044,VT_044,1994,summer_temp,-4.8,degC
+VT_044,VT_044,1994,winter-spring_ice,92.64,%
+VT_044,VT_044,1994,summer_ice,46.01,%
+VT_044,VT_044,1994,temp_anomaly,0.7,degC
+VT_044,VT_044,1995,winter-spring_temp,-12.3,degC
+VT_044,VT_044,1995,summer_temp,-3.9,degC
+VT_044,VT_044,1995,winter-spring_ice,85.58,%
+VT_044,VT_044,1995,summer_ice,11.35,%
+VT_044,VT_044,1995,temp_anomaly,0.1,degC
+VT_044,VT_044,1996,winter-spring_temp,-10.7,degC
+VT_044,VT_044,1996,summer_temp,-4,degC
+VT_044,VT_044,1996,winter-spring_ice,94.48,%
+VT_044,VT_044,1996,summer_ice,37.73,%
+VT_044,VT_044,1996,temp_anomaly,-0.6,degC
+VT_044,VT_044,1997,winter-spring_temp,-11.4,degC
+VT_044,VT_044,1997,summer_temp,-4.1,degC
+VT_044,VT_044,1997,winter-spring_ice,86.2,%
+VT_044,VT_044,1997,summer_ice,22.09,%
+VT_044,VT_044,1997,temp_anomaly,-0.1,degC
+VT_044,VT_044,1998,winter-spring_temp,-11.2,degC
+VT_044,VT_044,1998,summer_temp,-5,degC
+VT_044,VT_044,1998,winter-spring_ice,76.38,%
+VT_044,VT_044,1998,summer_ice,12.58,%
+VT_044,VT_044,1998,temp_anomaly,0.8,degC
+VT_044,VT_044,1999,winter-spring_temp,-12.1,degC
+VT_044,VT_044,1999,summer_temp,-5.4,degC
+VT_044,VT_044,1999,winter-spring_ice,80.06,%
+VT_044,VT_044,1999,summer_ice,17.18,%
+VT_044,VT_044,1999,temp_anomaly,1.4,degC
+VT_044,VT_044,2000,winter-spring_temp,-10.2,degC
+VT_044,VT_044,2000,summer_temp,-4,degC
+VT_044,VT_044,2000,winter-spring_ice,79.14,%
+VT_044,VT_044,2000,summer_ice,24.54,%
+VT_044,VT_044,2000,temp_anomaly,1.4,degC
+VT_044,VT_044,2001,winter-spring_temp,-12.2,degC
+VT_044,VT_044,2001,summer_temp,-3.7,degC
+VT_044,VT_044,2001,winter-spring_ice,88.04,%
+VT_044,VT_044,2001,summer_ice,14.72,%
+VT_044,VT_044,2001,temp_anomaly,1,degC
+VT_044,VT_044,2002,winter-spring_temp,-11.8,degC
+VT_044,VT_044,2002,summer_temp,-4.2,degC
+VT_044,VT_044,2002,winter-spring_ice,80.98,%
+VT_044,VT_044,2002,summer_ice,17.48,%
+VT_044,VT_044,2002,temp_anomaly,0.2,degC
+VT_044,VT_044,2003,winter-spring_temp,-12.6,degC
+VT_044,VT_044,2003,summer_temp,-3.3,degC
+VT_044,VT_044,2003,winter-spring_ice,87.42,%
+VT_044,VT_044,2003,summer_ice,25.15,%
+VT_044,VT_044,2003,temp_anomaly,-0.4,degC
+VT_044,VT_044,2004,winter-spring_temp,-12.2,degC
+VT_044,VT_044,2004,summer_temp,-4.3,degC
+VT_044,VT_044,2004,winter-spring_ice,72.09,%
+VT_044,VT_044,2004,summer_ice,21.78,%
+VT_044,VT_044,2004,temp_anomaly,0.4,degC
+VT_044,VT_044,2005,winter-spring_temp,-10.8,degC
+VT_044,VT_044,2005,summer_temp,-3.6,degC
+VT_044,VT_044,2005,winter-spring_ice,79.45,%
+VT_044,VT_044,2005,summer_ice,19.63,%
+VT_044,VT_044,2005,temp_anomaly,0.3,degC
+VT_044,VT_044,2006,winter-spring_temp,-12,degC
+VT_044,VT_044,2006,summer_temp,-3.9,degC
+VT_044,VT_044,2006,winter-spring_ice,72.09,%
+VT_044,VT_044,2006,summer_ice,16.26,%
+VT_044,VT_044,2006,temp_anomaly,0.1,degC
+VT_044,VT_044,2007,winter-spring_temp,-12.6,degC
+VT_044,VT_044,2007,summer_temp,-5.2,degC
+VT_044,VT_044,2007,winter-spring_ice,83.74,%
+VT_044,VT_044,2007,summer_ice,28.83,%
+VT_044,VT_044,2007,temp_anomaly,0.3,degC
+VT_044,VT_044,2008,winter-spring_temp,-11.5,degC
+VT_044,VT_044,2008,summer_temp,-4.1,degC
+VT_044,VT_044,2008,winter-spring_ice,84.97,%
+VT_044,VT_044,2008,summer_ice,22.39,%
+VT_044,VT_044,2008,temp_anomaly,0.5,degC
+VT_044,VT_044,2009,winter-spring_temp,-11.5,degC
+VT_044,VT_044,2009,summer_temp,-3.4,degC
+VT_044,VT_044,2009,winter-spring_ice,94.17,%
+VT_044,VT_044,2009,summer_ice,37.42,%
+VT_044,VT_044,2009,temp_anomaly,0.3,degC
+VT_044,VT_044,2010,winter-spring_temp,-12.5,degC
+VT_044,VT_044,2010,summer_temp,-3.9,degC
+VT_044,VT_044,2010,winter-spring_ice,80.06,%
+VT_044,VT_044,2010,summer_ice,26.38,%
+VT_044,VT_044,2010,temp_anomaly,0.7,degC
+VT_044,VT_044,2011,winter-spring_temp,-11,degC
+VT_044,VT_044,2011,summer_temp,-4.5,degC
+VT_044,VT_044,2011,winter-spring_ice,82.21,%
+VT_044,VT_044,2011,summer_ice,57.06,%
+VT_044,VT_044,2011,temp_anomaly,0,degC
+VT_044,VT_044,2012,winter-spring_temp,-11.9,degC
+VT_044,VT_044,2012,summer_temp,-4.3,degC
+VT_044,VT_044,2012,winter-spring_ice,78.22,%
+VT_044,VT_044,2012,summer_ice,62.58,%
+VT_044,VT_044,2012,temp_anomaly,0.3,degC
+VT_044,VT_044,2013,winter-spring_temp,-10.6,degC
+VT_044,VT_044,2013,summer_temp,-3.8,degC
+VT_044,VT_044,2013,winter-spring_ice,84.36,%
+VT_044,VT_044,2013,summer_ice,71.47,%
+VT_044,VT_044,2013,temp_anomaly,0.5,degC
+VT_044,VT_044,2014,winter-spring_temp,-12.6,degC
+VT_044,VT_044,2014,summer_temp,-4,degC
+VT_044,VT_044,2014,winter-spring_ice,78.53,%
+VT_044,VT_044,2014,summer_ice,50,%
+VT_044,VT_044,2014,temp_anomaly,0.3,degC
+VT_044,VT_044,2015,winter-spring_temp,-13.9,degC
+VT_044,VT_044,2015,summer_temp,-4.3,degC
+VT_044,VT_044,2015,winter-spring_ice,70.86,%
+VT_044,VT_044,2015,summer_ice,22.39,%
+VT_044,VT_044,2015,temp_anomaly,0.5,degC
+VT_045,VT_045,1984,temperature,,degC
+VT_045,VT_045,1984,snow_cover,,cm
+VT_045,VT_045,1985,temperature,-12.7,degC
+VT_045,VT_045,1985,snow_cover,,cm
+VT_045,VT_045,1986,temperature,-2.8,degC
+VT_045,VT_045,1986,snow_cover,,cm
+VT_045,VT_045,1987,temperature,-10.3,degC
+VT_045,VT_045,1987,snow_cover,,cm
+VT_045,VT_045,1988,temperature,-0.5,degC
+VT_045,VT_045,1988,snow_cover,,cm
+VT_045,VT_045,1989,temperature,3.1,degC
+VT_045,VT_045,1989,snow_cover,,cm
+VT_045,VT_045,1990,temperature,-6.2,degC
+VT_045,VT_045,1990,snow_cover,0,cm
+VT_045,VT_045,1991,temperature,4.4,degC
+VT_045,VT_045,1991,snow_cover,0,cm
+VT_045,VT_045,1992,temperature,3.1,degC
+VT_045,VT_045,1992,snow_cover,0,cm
+VT_045,VT_045,1993,temperature,2.9,degC
+VT_045,VT_045,1993,snow_cover,0,cm
+VT_045,VT_045,1994,temperature,7.1,degC
+VT_045,VT_045,1994,snow_cover,0,cm
+VT_045,VT_045,1995,temperature,-0.8,degC
+VT_045,VT_045,1995,snow_cover,4,cm
+VT_045,VT_045,1996,temperature,2.1,degC
+VT_045,VT_045,1996,snow_cover,2,cm
+VT_045,VT_045,1997,temperature,-3,degC
+VT_045,VT_045,1997,snow_cover,7,cm
+VT_045,VT_045,1998,temperature,3.4,degC
+VT_045,VT_045,1998,snow_cover,0,cm
+VT_045,VT_045,1999,temperature,2.4,degC
+VT_045,VT_045,1999,snow_cover,0,cm
+VT_045,VT_045,2000,temperature,-2.4,degC
+VT_045,VT_045,2000,snow_cover,10,cm
+VT_045,VT_045,2001,temperature,2.5,degC
+VT_045,VT_045,2001,snow_cover,0,cm
+VT_045,VT_045,2002,temperature,-1.7,degC
+VT_045,VT_045,2002,snow_cover,0,cm
+VT_045,VT_045,2003,temperature,-4.6,degC
+VT_045,VT_045,2003,snow_cover,5,cm
+VT_045,VT_045,2004,temperature,3.2,degC
+VT_045,VT_045,2004,snow_cover,6,cm
+VT_045,VT_045,2005,temperature,4.3,degC
+VT_045,VT_045,2005,snow_cover,0,cm
+VT_045,VT_045,2006,temperature,-2.6,degC
+VT_045,VT_045,2006,snow_cover,4,cm
+VT_051,VT_051,1987,annual_temp,2.3,degC
+VT_051,VT_051,1987,mintemp_novfeb,,degC
+VT_051,VT_051,1987,mintemp_novdec,,degC
+VT_051,VT_051,1988,annual_temp,4.3,degC
+VT_051,VT_051,1988,mintemp_novfeb,,degC
+VT_051,VT_051,1988,mintemp_novdec,,degC
+VT_051,VT_051,1989,annual_temp,5,degC
+VT_051,VT_051,1989,mintemp_novfeb,,degC
+VT_051,VT_051,1989,mintemp_novdec,,degC
+VT_051,VT_051,1990,annual_temp,4.8,degC
+VT_051,VT_051,1990,mintemp_novfeb,,degC
+VT_051,VT_051,1990,mintemp_novdec,,degC
+VT_051,VT_051,1991,annual_temp,5,degC
+VT_051,VT_051,1991,mintemp_novfeb,-13.4,degC
+VT_051,VT_051,1991,mintemp_novdec,-6.2,degC
+VT_051,VT_051,1992,annual_temp,4.4,degC
+VT_051,VT_051,1992,mintemp_novfeb,-10.2,degC
+VT_051,VT_051,1992,mintemp_novdec,-4.9,degC
+VT_051,VT_051,1993,annual_temp,3.3,degC
+VT_051,VT_051,1993,mintemp_novfeb,-13.6,degC
+VT_051,VT_051,1993,mintemp_novdec,-8.8,degC
+VT_051,VT_051,1994,annual_temp,3.3,degC
+VT_051,VT_051,1994,mintemp_novfeb,-9.9,degC
+VT_051,VT_051,1994,mintemp_novdec,-6.8,degC
+VT_051,VT_051,1995,annual_temp,6.3,degC
+VT_051,VT_051,1995,mintemp_novfeb,-14,degC
+VT_051,VT_051,1995,mintemp_novdec,-7.5,degC
+VT_051,VT_051,1996,annual_temp,3.8,degC
+VT_051,VT_051,1996,mintemp_novfeb,-11.4,degC
+VT_051,VT_051,1996,mintemp_novdec,-5,degC
+VT_051,VT_051,1997,annual_temp,3.7,degC
+VT_051,VT_051,1997,mintemp_novfeb,-13.2,degC
+VT_051,VT_051,1997,mintemp_novdec,-7.6,degC
+VT_051,VT_051,1998,annual_temp,4.1,degC
+VT_051,VT_051,1998,mintemp_novfeb,-11.1,degC
+VT_051,VT_051,1998,mintemp_novdec,-7.4,degC
+VT_051,VT_051,1999,annual_temp,4.8,degC
+VT_051,VT_051,1999,mintemp_novfeb,-10.1,degC
+VT_051,VT_051,1999,mintemp_novdec,-6.5,degC
+VT_051,VT_051,2000,annual_temp,5.3,degC
+VT_051,VT_051,2000,mintemp_novfeb,-9.6,degC
+VT_051,VT_051,2000,mintemp_novdec,-6,degC
+VT_051,VT_051,2001,annual_temp,5.4,degC
+VT_051,VT_051,2001,mintemp_novfeb,-8.6,degC
+VT_051,VT_051,2001,mintemp_novdec,-6.9,degC
+VT_051,VT_051,2002,annual_temp,4.8,degC
+VT_051,VT_051,2002,mintemp_novfeb,-13.5,degC
+VT_051,VT_051,2002,mintemp_novdec,-9.8,degC
+VT_051,VT_051,2003,annual_temp,5.1,degC
+VT_051,VT_051,2003,mintemp_novfeb,-8.4,degC
+VT_051,VT_051,2003,mintemp_novdec,-2.2,degC
+VT_051,VT_051,2004,annual_temp,5.4,degC
+VT_051,VT_051,2004,mintemp_novfeb,-9.5,degC
+VT_051,VT_051,2004,mintemp_novdec,-4,degC
+VT_051,VT_051,2005,annual_temp,5.4,degC
+VT_051,VT_051,2005,mintemp_novfeb,-12,degC
+VT_051,VT_051,2005,mintemp_novdec,-2.5,degC
+VT_051,VT_051,2006,annual_temp,4.5,degC
+VT_051,VT_051,2006,mintemp_novfeb,-9.2,degC
+VT_051,VT_051,2006,mintemp_novdec,-2.7,degC
+VT_051,VT_051,2007,annual_temp,5.3,degC
+VT_051,VT_051,2007,mintemp_novfeb,-11.8,degC
+VT_051,VT_051,2007,mintemp_novdec,-7.7,degC
+VT_051,VT_051,2008,annual_temp,6.1,degC
+VT_051,VT_051,2008,mintemp_novfeb,-8.1,degC
+VT_051,VT_051,2008,mintemp_novdec,-1.8,degC
+VT_051,VT_051,2009,annual_temp,5.2,degC
+VT_051,VT_051,2009,mintemp_novfeb,-12.9,degC
+VT_051,VT_051,2009,mintemp_novdec,-5.9,degC
+VT_051,VT_051,2010,annual_temp,5.7,degC
+VT_051,VT_051,2010,mintemp_novfeb,-11.9,degC
+VT_051,VT_051,2010,mintemp_novdec,-4.1,degC
+VT_051,VT_051,2011,annual_temp,4.3,degC
+VT_051,VT_051,2011,mintemp_novfeb,-10.9,degC
+VT_051,VT_051,2011,mintemp_novdec,-5.3,degC
+VT_051,VT_051,2012,annual_temp,5.5,degC
+VT_051,VT_051,2012,mintemp_novfeb,-9.6,degC
+VT_051,VT_051,2012,mintemp_novdec,-5.4,degC
+VT_051,VT_051,2013,annual_temp,6.2,degC
+VT_051,VT_051,2013,mintemp_novfeb,-7.9,degC
+VT_051,VT_051,2013,mintemp_novdec,-0.9,degC
+VT_051,VT_051,2014,annual_temp,5.2,degC
+VT_051,VT_051,2014,mintemp_novfeb,-9.2,degC
+VT_051,VT_051,2014,mintemp_novdec,-4.8,degC
+VT_051,VT_051,2015,annual_temp,6.1,degC
+VT_051,VT_051,2015,mintemp_novfeb,-7.2,degC
+VT_051,VT_051,2015,mintemp_novdec,-2.3,degC
+VT_051,VT_051,2016,annual_temp,6,degC
+VT_051,VT_051,2016,mintemp_novfeb,-11.1,degC
+VT_051,VT_051,2016,mintemp_novdec,-7.5,degC
+VT_053,VT_053,1973,capelin_biomass,3.94,million tonnes
+VT_053,VT_053,1973,ao,-0.31,index
+VT_053,VT_053,1973,sea_temperature,3.7,degC
+VT_053,VT_053,1974,capelin_biomass,5.14,million tonnes
+VT_053,VT_053,1974,ao,0.67,index
+VT_053,VT_053,1974,sea_temperature,3.1,degC
+VT_053,VT_053,1975,capelin_biomass,5.78,million tonnes
+VT_053,VT_053,1975,ao,0.72,index
+VT_053,VT_053,1975,sea_temperature,3.8,degC
+VT_053,VT_053,1976,capelin_biomass,7.81,million tonnes
+VT_053,VT_053,1976,ao,-1.81,index
+VT_053,VT_053,1976,sea_temperature,3.4,degC
+VT_053,VT_053,1977,capelin_biomass,6.48,million tonnes
+VT_053,VT_053,1977,ao,-0.92,index
+VT_053,VT_053,1977,sea_temperature,2.7,degC
+VT_053,VT_053,1978,capelin_biomass,4.76,million tonnes
+VT_053,VT_053,1978,ao,-1.2,index
+VT_053,VT_053,1978,sea_temperature,2,degC
+VT_053,VT_053,1979,capelin_biomass,4.19,million tonnes
+VT_053,VT_053,1979,ao,-1.49,index
+VT_053,VT_053,1979,sea_temperature,1.9,degC
+VT_053,VT_053,1980,capelin_biomass,4.13,million tonnes
+VT_053,VT_053,1980,ao,-0.74,index
+VT_053,VT_053,1980,sea_temperature,2.8,degC
+VT_053,VT_053,1981,capelin_biomass,6.79,million tonnes
+VT_053,VT_053,1981,ao,0.38,index
+VT_053,VT_053,1981,sea_temperature,2.3,degC
+VT_053,VT_053,1982,capelin_biomass,3.87,million tonnes
+VT_053,VT_053,1982,ao,-0.32,index
+VT_053,VT_053,1982,sea_temperature,2.8,degC
+VT_053,VT_053,1983,capelin_biomass,3.75,million tonnes
+VT_053,VT_053,1983,ao,-0.61,index
+VT_053,VT_053,1983,sea_temperature,3.7,degC
+VT_053,VT_053,1984,capelin_biomass,4.25,million tonnes
+VT_053,VT_053,1984,ao,-1.22,index
+VT_053,VT_053,1984,sea_temperature,3.2,degC
+VT_053,VT_053,1985,capelin_biomass,2.86,million tonnes
+VT_053,VT_053,1985,ao,-0.56,index
+VT_053,VT_053,1985,sea_temperature,3,degC
+VT_053,VT_053,1986,capelin_biomass,0.83,million tonnes
+VT_053,VT_053,1986,ao,-1.41,index
+VT_053,VT_053,1986,sea_temperature,2.5,degC
+VT_053,VT_053,1987,capelin_biomass,0.06,million tonnes
+VT_053,VT_053,1987,ao,-0.33,index
+VT_053,VT_053,1987,sea_temperature,2.7,degC
+VT_053,VT_053,1988,capelin_biomass,0.06,million tonnes
+VT_053,VT_053,1988,ao,2.66,index
+VT_053,VT_053,1988,sea_temperature,3,degC
+VT_053,VT_053,1989,capelin_biomass,0.38,million tonnes
+VT_053,VT_053,1989,ao,2.38,index
+VT_053,VT_053,1989,sea_temperature,3.7,degC
+VT_053,VT_053,1990,capelin_biomass,0.83,million tonnes
+VT_053,VT_053,1990,ao,-0.24,index
+VT_053,VT_053,1990,sea_temperature,3.9,degC
+VT_053,VT_053,1991,capelin_biomass,5.84,million tonnes
+VT_053,VT_053,1991,ao,0.88,index
+VT_053,VT_053,1991,sea_temperature,3.7,degC
+VT_053,VT_053,1992,capelin_biomass,7.3,million tonnes
+VT_053,VT_053,1992,ao,1.39,index
+VT_053,VT_053,1992,sea_temperature,3.9,degC
+VT_053,VT_053,1993,capelin_biomass,5.14,million tonnes
+VT_053,VT_053,1993,ao,0.26,index
+VT_053,VT_053,1993,sea_temperature,3.4,degC
+VT_053,VT_053,1994,capelin_biomass,0.76,million tonnes
+VT_053,VT_053,1994,ao,0.5,index
+VT_053,VT_053,1994,sea_temperature,3.1,degC
+VT_053,VT_053,1995,capelin_biomass,0.13,million tonnes
+VT_053,VT_053,1995,ao,-0.86,index
+VT_053,VT_053,1995,sea_temperature,3.7,degC
+VT_053,VT_053,1996,capelin_biomass,0.13,million tonnes
+VT_053,VT_053,1996,ao,0.77,index
+VT_053,VT_053,1996,sea_temperature,2.8,degC
+VT_053,VT_053,1997,capelin_biomass,0.44,million tonnes
+VT_053,VT_053,1997,ao,-0.87,index
+VT_053,VT_053,1997,sea_temperature,2.6,degC
+VT_053,VT_053,1998,capelin_biomass,0.95,million tonnes
+VT_053,VT_053,1998,ao,-0.35,index
+VT_053,VT_053,1998,sea_temperature,2.7,degC
+VT_053,VT_053,1999,capelin_biomass,1.97,million tonnes
+VT_053,VT_053,1999,ao,0.58,index
+VT_053,VT_053,1999,sea_temperature,3.3,degC
+VT_056,VT_056,1978,fruits,1.61,g per m2
+VT_056,VT_056,1978,oct_temp,12.2,degC
+VT_056,VT_056,1978,nov_temp,7.3,degC
+VT_056,VT_056,1978,dec_temp,6.5,degC
+VT_056,VT_056,1978,prec_1stq,618,mm
+VT_056,VT_056,1978,prec_2ndq,509,mm
+VT_056,VT_056,1978,prec_3rdq,15,mm
+VT_056,VT_056,1978,prec_4thq,349,mm
+VT_056,VT_056,1979,fruits,1.09,g per m2
+VT_056,VT_056,1979,oct_temp,12.4,degC
+VT_056,VT_056,1979,nov_temp,7.1,degC
+VT_056,VT_056,1979,dec_temp,4.5,degC
+VT_056,VT_056,1979,prec_1stq,920,mm
+VT_056,VT_056,1979,prec_2ndq,229,mm
+VT_056,VT_056,1979,prec_3rdq,68,mm
+VT_056,VT_056,1979,prec_4thq,453,mm
+VT_056,VT_056,1980,fruits,2.43,g per m2
+VT_056,VT_056,1980,oct_temp,12.1,degC
+VT_056,VT_056,1980,nov_temp,7,degC
+VT_056,VT_056,1980,dec_temp,3.8,degC
+VT_056,VT_056,1980,prec_1stq,289,mm
+VT_056,VT_056,1980,prec_2ndq,370,mm
+VT_056,VT_056,1980,prec_3rdq,104,mm
+VT_056,VT_056,1980,prec_4thq,467,mm
+VT_056,VT_056,1981,fruits,2.25,g per m2
+VT_056,VT_056,1981,oct_temp,15.4,degC
+VT_056,VT_056,1981,nov_temp,11.3,degC
+VT_056,VT_056,1981,dec_temp,5.6,degC
+VT_056,VT_056,1981,prec_1stq,143,mm
+VT_056,VT_056,1981,prec_2ndq,235,mm
+VT_056,VT_056,1981,prec_3rdq,42,mm
+VT_056,VT_056,1981,prec_4thq,264,mm
+VT_056,VT_056,1982,fruits,2.13,g per m2
+VT_056,VT_056,1982,oct_temp,12.1,degC
+VT_056,VT_056,1982,nov_temp,7.2,degC
+VT_056,VT_056,1982,dec_temp,5.7,degC
+VT_056,VT_056,1982,prec_1stq,284,mm
+VT_056,VT_056,1982,prec_2ndq,108,mm
+VT_056,VT_056,1982,prec_3rdq,26,mm
+VT_056,VT_056,1982,prec_4thq,611,mm
+VT_056,VT_056,1983,fruits,1.58,g per m2
+VT_056,VT_056,1983,oct_temp,14.7,degC
+VT_056,VT_056,1983,nov_temp,9.8,degC
+VT_056,VT_056,1983,dec_temp,4.6,degC
+VT_056,VT_056,1983,prec_1stq,120,mm
+VT_056,VT_056,1983,prec_2ndq,142,mm
+VT_056,VT_056,1983,prec_3rdq,30,mm
+VT_056,VT_056,1983,prec_4thq,336,mm
+VT_056,VT_056,1984,fruits,,g per m2
+VT_056,VT_056,1984,oct_temp,11.7,degC
+VT_056,VT_056,1984,nov_temp,7.3,degC
+VT_056,VT_056,1984,dec_temp,4.8,degC
+VT_056,VT_056,1984,prec_1stq,552,mm
+VT_056,VT_056,1984,prec_2ndq,505,mm
+VT_056,VT_056,1984,prec_3rdq,31,mm
+VT_056,VT_056,1984,prec_4thq,467,mm
+VT_056,VT_056,1985,fruits,1.15,g per m2
+VT_056,VT_056,1985,oct_temp,12.8,degC
+VT_056,VT_056,1985,nov_temp,7.4,degC
+VT_056,VT_056,1985,dec_temp,4.9,degC
+VT_056,VT_056,1985,prec_1stq,536,mm
+VT_056,VT_056,1985,prec_2ndq,223,mm
+VT_056,VT_056,1985,prec_3rdq,2,mm
+VT_056,VT_056,1985,prec_4thq,289,mm
+VT_056,VT_056,1986,fruits,0.21,g per m2
+VT_056,VT_056,1986,oct_temp,13,degC
+VT_056,VT_056,1986,nov_temp,7.8,degC
+VT_056,VT_056,1986,dec_temp,4.8,degC
+VT_056,VT_056,1986,prec_1stq,554,mm
+VT_056,VT_056,1986,prec_2ndq,337,mm
+VT_056,VT_056,1986,prec_3rdq,53,mm
+VT_056,VT_056,1986,prec_4thq,289,mm
+VT_056,VT_056,1987,fruits,1.36,g per m2
+VT_056,VT_056,1987,oct_temp,12.2,degC
+VT_056,VT_056,1987,nov_temp,7.9,degC
+VT_056,VT_056,1987,dec_temp,4.3,degC
+VT_056,VT_056,1987,prec_1stq,438,mm
+VT_056,VT_056,1987,prec_2ndq,86,mm
+VT_056,VT_056,1987,prec_3rdq,45,mm
+VT_056,VT_056,1987,prec_4thq,505,mm
+VT_056,VT_056,1988,fruits,1.64,g per m2
+VT_056,VT_056,1988,oct_temp,13,degC
+VT_056,VT_056,1988,nov_temp,8.1,degC
+VT_056,VT_056,1988,dec_temp,5.2,degC
+VT_056,VT_056,1988,prec_1stq,242,mm
+VT_056,VT_056,1988,prec_2ndq,426,mm
+VT_056,VT_056,1988,prec_3rdq,11,mm
+VT_056,VT_056,1988,prec_4thq,130,mm
+VT_056,VT_056,1989,fruits,6.01,g per m2
+VT_056,VT_056,1989,oct_temp,13.4,degC
+VT_056,VT_056,1989,nov_temp,9.3,degC
+VT_056,VT_056,1989,dec_temp,5,degC
+VT_056,VT_056,1989,prec_1stq,211,mm
+VT_056,VT_056,1989,prec_2ndq,251,mm
+VT_056,VT_056,1989,prec_3rdq,88,mm
+VT_056,VT_056,1989,prec_4thq,348,mm
+VT_056,VT_056,1990,fruits,2.61,g per m2
+VT_056,VT_056,1990,oct_temp,13.2,degC
+VT_056,VT_056,1990,nov_temp,5.9,degC
+VT_056,VT_056,1990,dec_temp,4.9,degC
+VT_056,VT_056,1990,prec_1stq,123,mm
+VT_056,VT_056,1990,prec_2ndq,112,mm
+VT_056,VT_056,1990,prec_3rdq,95,mm
+VT_056,VT_056,1990,prec_4thq,237,mm
+VT_057,VT_057,1969,may_meantemp,7.5,degC
+VT_057,VT_057,1969,june_meantemp,15.8,degC
+VT_057,VT_057,1969,july_meantemp,17.4,degC
+VT_057,VT_057,1969,may_prec,10.4,cm
+VT_057,VT_057,1969,june_prec,9.4,cm
+VT_057,VT_057,1969,july_prec,20.4,cm
+VT_057,VT_057,1970,may_meantemp,9.8,degC
+VT_057,VT_057,1970,june_meantemp,14,degC
+VT_057,VT_057,1970,july_meantemp,20.2,degC
+VT_057,VT_057,1970,may_prec,9.6,cm
+VT_057,VT_057,1970,june_prec,10,cm
+VT_057,VT_057,1970,july_prec,6.8,cm
+VT_057,VT_057,1971,may_meantemp,8.5,degC
+VT_057,VT_057,1971,june_meantemp,15.8,degC
+VT_057,VT_057,1971,july_meantemp,17.5,degC
+VT_057,VT_057,1971,may_prec,12.2,cm
+VT_057,VT_057,1971,june_prec,7,cm
+VT_057,VT_057,1971,july_prec,15.4,cm
+VT_057,VT_057,1972,may_meantemp,9.7,degC
+VT_057,VT_057,1972,june_meantemp,11.9,degC
+VT_057,VT_057,1972,july_meantemp,16.4,degC
+VT_057,VT_057,1972,may_prec,9,cm
+VT_057,VT_057,1972,june_prec,13,cm
+VT_057,VT_057,1972,july_prec,16,cm
+VT_057,VT_057,1973,may_meantemp,7.4,degC
+VT_057,VT_057,1973,june_meantemp,14.6,degC
+VT_057,VT_057,1973,july_meantemp,17.2,degC
+VT_057,VT_057,1973,may_prec,18.3,cm
+VT_057,VT_057,1973,june_prec,37.4,cm
+VT_057,VT_057,1973,july_prec,9,cm
+VT_057,VT_057,1974,may_meantemp,5.2,degC
+VT_057,VT_057,1974,june_meantemp,14.9,degC
+VT_057,VT_057,1974,july_meantemp,17.6,degC
+VT_057,VT_057,1974,may_prec,16.9,cm
+VT_057,VT_057,1974,june_prec,12.2,cm
+VT_057,VT_057,1974,july_prec,11.3,cm
+VT_057,VT_057,1975,may_meantemp,13.2,degC
+VT_057,VT_057,1975,june_meantemp,14.8,degC
+VT_057,VT_057,1975,july_meantemp,18.4,degC
+VT_057,VT_057,1975,may_prec,16.9,cm
+VT_057,VT_057,1975,june_prec,17.3,cm
+VT_057,VT_057,1975,july_prec,18.4,cm
+VT_057,VT_057,1976,may_meantemp,7.4,degC
+VT_057,VT_057,1976,june_meantemp,17,degC
+VT_057,VT_057,1976,july_meantemp,15.8,degC
+VT_057,VT_057,1976,may_prec,19.8,cm
+VT_057,VT_057,1976,june_prec,11.5,cm
+VT_057,VT_057,1976,july_prec,11.3,cm
+VT_057,VT_057,1977,may_meantemp,10.7,degC
+VT_057,VT_057,1977,june_meantemp,12.7,degC
+VT_057,VT_057,1977,july_meantemp,17,degC
+VT_057,VT_057,1977,may_prec,4,cm
+VT_057,VT_057,1977,june_prec,13.2,cm
+VT_057,VT_057,1977,july_prec,7.6,cm
+VT_057,VT_057,1978,may_meantemp,10.7,degC
+VT_057,VT_057,1978,june_meantemp,13.8,degC
+VT_057,VT_057,1978,july_meantemp,18.2,degC
+VT_057,VT_057,1978,may_prec,11.6,cm
+VT_057,VT_057,1978,june_prec,14.9,cm
+VT_057,VT_057,1978,july_prec,5.6,cm
+VT_057,VT_057,1979,may_meantemp,9.7,degC
+VT_057,VT_057,1979,june_meantemp,14.9,degC
+VT_057,VT_057,1979,july_meantemp,19.5,degC
+VT_057,VT_057,1979,may_prec,16.4,cm
+VT_057,VT_057,1979,june_prec,5,cm
+VT_057,VT_057,1979,july_prec,8.4,cm
+VT_057,VT_057,1980,may_meantemp,9,degC
+VT_057,VT_057,1980,june_meantemp,12.1,degC
+VT_057,VT_057,1980,july_meantemp,17.2,degC
+VT_057,VT_057,1980,may_prec,6.1,cm
+VT_057,VT_057,1980,june_prec,8.3,cm
+VT_057,VT_057,1980,july_prec,9.4,cm
+VT_057,VT_057,1981,may_meantemp,9.1,degC
+VT_057,VT_057,1981,june_meantemp,13.7,degC
+VT_057,VT_057,1981,july_meantemp,16.6,degC
+VT_057,VT_057,1981,may_prec,13.6,cm
+VT_057,VT_057,1981,june_prec,15,cm
+VT_057,VT_057,1981,july_prec,23.6,cm
+VT_057,VT_057,1982,may_meantemp,9.7,degC
+VT_057,VT_057,1982,june_meantemp,11.5,degC
+VT_057,VT_057,1982,july_meantemp,16.8,degC
+VT_057,VT_057,1982,may_prec,3.4,cm
+VT_057,VT_057,1982,june_prec,16.3,cm
+VT_057,VT_057,1982,july_prec,7.9,cm
+VT_057,VT_057,1983,may_meantemp,6.8,degC
+VT_057,VT_057,1983,june_meantemp,16.4,degC
+VT_057,VT_057,1983,july_meantemp,18.8,degC
+VT_057,VT_057,1983,may_prec,20.2,cm
+VT_057,VT_057,1983,june_prec,3.7,cm
+VT_057,VT_057,1983,july_prec,7.9,cm
+VT_057,VT_057,1984,may_meantemp,6.4,degC
+VT_057,VT_057,1984,june_meantemp,14.9,degC
+VT_057,VT_057,1984,july_meantemp,17.5,degC
+VT_057,VT_057,1984,may_prec,12.5,cm
+VT_057,VT_057,1984,june_prec,6.7,cm
+VT_057,VT_057,1984,july_prec,5.8,cm
+VT_070,VT_070,1984,annual_rainfall,392.7,mm
+VT_070,VT_070,1984,dry_season_rainfall,9.6,mm
+VT_070,VT_070,1985,annual_rainfall,609.2,mm
+VT_070,VT_070,1985,dry_season_rainfall,4.7,mm
+VT_070,VT_070,1986,annual_rainfall,705.5,mm
+VT_070,VT_070,1986,dry_season_rainfall,3.2,mm
+VT_070,VT_070,1987,annual_rainfall,449.6,mm
+VT_070,VT_070,1987,dry_season_rainfall,1,mm
+VT_070,VT_070,1988,annual_rainfall,794,mm
+VT_070,VT_070,1988,dry_season_rainfall,4,mm
+VT_070,VT_070,1989,annual_rainfall,645.5,mm
+VT_070,VT_070,1989,dry_season_rainfall,0,mm
+VT_070,VT_070,1990,annual_rainfall,541.2,mm
+VT_070,VT_070,1990,dry_season_rainfall,0,mm
+VT_070,VT_070,1991,annual_rainfall,468.6,mm
+VT_070,VT_070,1991,dry_season_rainfall,0,mm
+VT_070,VT_070,1992,annual_rainfall,617.1,mm
+VT_070,VT_070,1992,dry_season_rainfall,0,mm
+VT_070,VT_070,1993,annual_rainfall,497,mm
+VT_070,VT_070,1993,dry_season_rainfall,6.2,mm
+VT_070,VT_070,1994,annual_rainfall,555.5,mm
+VT_070,VT_070,1994,dry_season_rainfall,0,mm
+VT_070,VT_070,1995,annual_rainfall,302.7,mm
+VT_070,VT_070,1995,dry_season_rainfall,25.1,mm
+VT_070,VT_070,1996,annual_rainfall,625,mm
+VT_070,VT_070,1996,dry_season_rainfall,48.3,mm
+VT_070,VT_070,1997,annual_rainfall,708.7,mm
+VT_070,VT_070,1997,dry_season_rainfall,9.3,mm
+VT_070,VT_070,1998,annual_rainfall,391.2,mm
+VT_070,VT_070,1998,dry_season_rainfall,0,mm
+VT_070,VT_070,1999,annual_rainfall,484.4,mm
+VT_070,VT_070,1999,dry_season_rainfall,0.5,mm
+VT_070,VT_070,2000,annual_rainfall,850.9,mm
+VT_070,VT_070,2000,dry_season_rainfall,17.8,mm
+VT_070,VT_070,2001,annual_rainfall,745,mm
+VT_070,VT_070,2001,dry_season_rainfall,0.5,mm
+VT_070,VT_070,2002,annual_rainfall,478,mm
+VT_070,VT_070,2002,dry_season_rainfall,32.5,mm
+VT_070,VT_070,2003,annual_rainfall,316.9,mm
+VT_070,VT_070,2003,dry_season_rainfall,7.2,mm
+VT_070,VT_070,2004,annual_rainfall,696.1,mm
+VT_070,VT_070,2004,dry_season_rainfall,0,mm
+VT_070,VT_070,2005,annual_rainfall,286.9,mm
+VT_070,VT_070,2005,dry_season_rainfall,5.8,mm
+VT_080,VT_080,1990,rain,516,mm
+VT_080,VT_080,1991,rain,451,mm
+VT_080,VT_080,1992,rain,386,mm
+VT_080,VT_080,1993,rain,495,mm
+VT_080,VT_080,1994,rain,667,mm
+VT_080,VT_080,1995,rain,501,mm
+VT_080,VT_080,1996,rain,384,mm
+VT_080,VT_080,1997,rain,1188,mm
+VT_080,VT_080,1998,rain,773,mm
+VT_080,VT_080,1999,rain,331,mm
+VT_080,VT_080,2000,rain,362,mm
+VT_080,VT_080,2001,rain,347,mm
+VT_080,VT_080,2002,rain,614,mm
+VT_080,VT_080,2003,rain,616,mm
+VT_080,VT_080,2004,rain,563,mm
+VT_080,VT_080,2005,rain,318,mm
+VT_080,VT_080,2006,rain,711,mm
+VT_080,VT_080,2007,rain,382,mm
+VT_080,VT_080,2008,rain,375,mm
+VT_080,VT_080,2009,rain,346,mm
+VT_080,VT_080,2010,rain,404,mm
+VT_080,VT_080,2011,rain,513,mm
+VT_080,VT_080,2012,rain,461,mm
+VT_080,VT_080,2013,rain,580,mm
+VT_080,VT_080,2014,rain,410,mm
+VT_080,VT_080,2015,rain,504,mm
+VT_080,VT_080,2016,rain,358,mm
+VT_080,VT_080,2017,rain,456,mm
+VT_080,VT_080,2018,rain,568,mm
+VT_080,VT_080,2019,rain,725,mm
+VT_080,VT_080,2020,rain,,mm
+VT_080,VT_080,2021,rain,,mm
+VT_080,VT_080,2022,rain,,mm
+VT_083,VT_083,1991,rainfall,119,mm
+VT_083,VT_083,1991,veg_condition,3,score (0-7)
+VT_083,VT_083,1991,autumn_min,7.5,degC
+VT_083,VT_083,1991,winter_min,4.6,degC
+VT_083,VT_083,1991,spring_min,9,degC
+VT_083,VT_083,1991,summer_min,15,degC
+VT_083,VT_083,1991,autumn_max,35.8,degC
+VT_083,VT_083,1991,winter_max,23.7,degC
+VT_083,VT_083,1991,spring_max,36.1,degC
+VT_083,VT_083,1991,summer_max,41.9,degC
+VT_083,VT_083,1992,rainfall,311,mm
+VT_083,VT_083,1992,veg_condition,6,score (0-7)
+VT_083,VT_083,1992,autumn_min,7.8,degC
+VT_083,VT_083,1992,winter_min,3.1,degC
+VT_083,VT_083,1992,spring_min,7.2,degC
+VT_083,VT_083,1992,summer_min,13.7,degC
+VT_083,VT_083,1992,autumn_max,35.8,degC
+VT_083,VT_083,1992,winter_max,22.6,degC
+VT_083,VT_083,1992,spring_max,31.6,degC
+VT_083,VT_083,1992,summer_max,39.3,degC
+VT_083,VT_083,1993,rainfall,272,mm
+VT_083,VT_083,1993,veg_condition,6,score (0-7)
+VT_083,VT_083,1993,autumn_min,7.8,degC
+VT_083,VT_083,1993,winter_min,3.1,degC
+VT_083,VT_083,1993,spring_min,7.2,degC
+VT_083,VT_083,1993,summer_min,14,degC
+VT_083,VT_083,1993,autumn_max,33.7,degC
+VT_083,VT_083,1993,winter_max,24.8,degC
+VT_083,VT_083,1993,spring_max,36.1,degC
+VT_083,VT_083,1993,summer_max,40.9,degC
+VT_083,VT_083,1994,rainfall,225,mm
+VT_083,VT_083,1994,veg_condition,3,score (0-7)
+VT_083,VT_083,1994,autumn_min,7.5,degC
+VT_083,VT_083,1994,winter_min,2.9,degC
+VT_083,VT_083,1994,spring_min,7.1,degC
+VT_083,VT_083,1994,summer_min,14.3,degC
+VT_083,VT_083,1994,autumn_max,32.9,degC
+VT_083,VT_083,1994,winter_max,24.1,degC
+VT_083,VT_083,1994,spring_max,36,degC
+VT_083,VT_083,1994,summer_max,40.3,degC
+VT_083,VT_083,1995,rainfall,214,mm
+VT_083,VT_083,1995,veg_condition,3,score (0-7)
+VT_083,VT_083,1995,autumn_min,7.5,degC
+VT_083,VT_083,1995,winter_min,2.9,degC
+VT_083,VT_083,1995,spring_min,7.1,degC
+VT_083,VT_083,1995,summer_min,15,degC
+VT_083,VT_083,1995,autumn_max,32.5,degC
+VT_083,VT_083,1995,winter_max,26.5,degC
+VT_083,VT_083,1995,spring_max,36.4,degC
+VT_083,VT_083,1995,summer_max,40.6,degC
+VT_083,VT_083,1996,rainfall,156,mm
+VT_083,VT_083,1996,veg_condition,2,score (0-7)
+VT_083,VT_083,1996,autumn_min,7,degC
+VT_083,VT_083,1996,winter_min,4.2,degC
+VT_083,VT_083,1996,spring_min,7.6,degC
+VT_083,VT_083,1996,summer_min,13.5,degC
+VT_083,VT_083,1996,autumn_max,36.1,degC
+VT_083,VT_083,1996,winter_max,23,degC
+VT_083,VT_083,1996,spring_max,35.1,degC
+VT_083,VT_083,1996,summer_max,41.2,degC
+VT_083,VT_083,1997,rainfall,252,mm
+VT_083,VT_083,1997,veg_condition,4,score (0-7)
+VT_083,VT_083,1997,autumn_min,7.6,degC
+VT_083,VT_083,1997,winter_min,2.1,degC
+VT_083,VT_083,1997,spring_min,9,degC
+VT_083,VT_083,1997,summer_min,15.6,degC
+VT_083,VT_083,1997,autumn_max,32.1,degC
+VT_083,VT_083,1997,winter_max,21.3,degC
+VT_083,VT_083,1997,spring_max,37.4,degC
+VT_083,VT_083,1997,summer_max,40.5,degC
+VT_083,VT_083,1998,rainfall,153,mm
+VT_083,VT_083,1998,veg_condition,3,score (0-7)
+VT_083,VT_083,1998,autumn_min,7.8,degC
+VT_083,VT_083,1998,winter_min,3.4,degC
+VT_083,VT_083,1998,spring_min,8.4,degC
+VT_083,VT_083,1998,summer_min,15.6,degC
+VT_083,VT_083,1998,autumn_max,35.1,degC
+VT_083,VT_083,1998,winter_max,23.4,degC
+VT_083,VT_083,1998,spring_max,35.6,degC
+VT_083,VT_083,1998,summer_max,41,degC
+VT_083,VT_083,1999,rainfall,132,mm
+VT_083,VT_083,1999,veg_condition,2,score (0-7)
+VT_083,VT_083,1999,autumn_min,7.8,degC
+VT_083,VT_083,1999,winter_min,3.7,degC
+VT_083,VT_083,1999,spring_min,8.8,degC
+VT_083,VT_083,1999,summer_min,15.3,degC
+VT_083,VT_083,1999,autumn_max,35.7,degC
+VT_083,VT_083,1999,winter_max,24.4,degC
+VT_083,VT_083,1999,spring_max,33.9,degC
+VT_083,VT_083,1999,summer_max,41.8,degC
+VT_083,VT_083,2000,rainfall,145,mm
+VT_083,VT_083,2000,veg_condition,2,score (0-7)
+VT_083,VT_083,2000,autumn_min,7.7,degC
+VT_083,VT_083,2000,winter_min,3.7,degC
+VT_083,VT_083,2000,spring_min,8.8,degC
+VT_083,VT_083,2000,summer_min,14.6,degC
+VT_083,VT_083,2000,autumn_max,34.9,degC
+VT_083,VT_083,2000,winter_max,22.4,degC
+VT_083,VT_083,2000,spring_max,35.5,degC
+VT_083,VT_083,2000,summer_max,40.8,degC
+VT_083,VT_083,2001,rainfall,337,mm
+VT_083,VT_083,2001,veg_condition,4,score (0-7)
+VT_083,VT_083,2001,autumn_min,7.5,degC
+VT_083,VT_083,2001,winter_min,4.4,degC
+VT_083,VT_083,2001,spring_min,8,degC
+VT_083,VT_083,2001,summer_min,17.6,degC
+VT_083,VT_083,2001,autumn_max,34.4,degC
+VT_083,VT_083,2001,winter_max,22.6,degC
+VT_083,VT_083,2001,spring_max,32,degC
+VT_083,VT_083,2001,summer_max,43.1,degC
+VT_083,VT_083,2002,rainfall,107,mm
+VT_083,VT_083,2002,veg_condition,3,score (0-7)
+VT_083,VT_083,2002,autumn_min,8.9,degC
+VT_083,VT_083,2002,winter_min,2.8,degC
+VT_083,VT_083,2002,spring_min,7.6,degC
+VT_083,VT_083,2002,summer_min,13.9,degC
+VT_083,VT_083,2002,autumn_max,35.2,degC
+VT_083,VT_083,2002,winter_max,23.9,degC
+VT_083,VT_083,2002,spring_max,36.2,degC
+VT_083,VT_083,2002,summer_max,38.8,degC
+VT_083,VT_083,2003,rainfall,119,mm
+VT_083,VT_083,2003,veg_condition,2,score (0-7)
+VT_083,VT_083,2003,autumn_min,8.9,degC
+VT_083,VT_083,2003,winter_min,3.5,degC
+VT_083,VT_083,2003,spring_min,7.7,degC
+VT_083,VT_083,2003,summer_min,14.5,degC
+VT_083,VT_083,2003,autumn_max,32.5,degC
+VT_083,VT_083,2003,winter_max,23.1,degC
+VT_083,VT_083,2003,spring_max,37.2,degC
+VT_083,VT_083,2003,summer_max,43,degC
+VT_083,VT_083,2004,rainfall,187,mm
+VT_083,VT_083,2004,veg_condition,2,score (0-7)
+VT_083,VT_083,2004,autumn_min,7.2,degC
+VT_083,VT_083,2004,winter_min,3.8,degC
+VT_083,VT_083,2004,spring_min,7.3,degC
+VT_083,VT_083,2004,summer_min,15.5,degC
+VT_083,VT_083,2004,autumn_max,36.5,degC
+VT_083,VT_083,2004,winter_max,23.5,degC
+VT_083,VT_083,2004,spring_max,36.7,degC
+VT_083,VT_083,2004,summer_max,43.9,degC
+VT_083,VT_083,2005,rainfall,204,mm
+VT_083,VT_083,2005,veg_condition,2,score (0-7)
+VT_083,VT_083,2005,autumn_min,9.4,degC
+VT_083,VT_083,2005,winter_min,4.5,degC
+VT_083,VT_083,2005,spring_min,8.2,degC
+VT_083,VT_083,2005,summer_min,14.7,degC
+VT_083,VT_083,2005,autumn_max,36.6,degC
+VT_083,VT_083,2005,winter_max,25.1,degC
+VT_083,VT_083,2005,spring_max,35.8,degC
+VT_083,VT_083,2005,summer_max,40.8,degC
+VT_086,VT_086,1985,rainfall,503,mm
+VT_086,VT_086,1985,temp_devmean,-0.64,degC
+VT_086,VT_086,1985,wintertemp_devmean,-0.89,degC
+VT_086,VT_086,1985,springtemp_devmean,-1.18,degC
+VT_086,VT_086,1985,summertemp_devmean,-0.52,degC
+VT_086,VT_086,1985,autumntemp_devmean,-0.29,degC
+VT_086,VT_086,1986,rainfall,739,mm
+VT_086,VT_086,1986,temp_devmean,-0.17,degC
+VT_086,VT_086,1986,wintertemp_devmean,-0.6,degC
+VT_086,VT_086,1986,springtemp_devmean,-0.4,degC
+VT_086,VT_086,1986,summertemp_devmean,-0.17,degC
+VT_086,VT_086,1986,autumntemp_devmean,0.95,degC
+VT_086,VT_086,1987,rainfall,615,mm
+VT_086,VT_086,1987,temp_devmean,-0.48,degC
+VT_086,VT_086,1987,wintertemp_devmean,-1.23,degC
+VT_086,VT_086,1987,springtemp_devmean,-1.22,degC
+VT_086,VT_086,1987,summertemp_devmean,-0.17,degC
+VT_086,VT_086,1987,autumntemp_devmean,0.75,degC
+VT_086,VT_086,1988,rainfall,609,mm
+VT_086,VT_086,1988,temp_devmean,0.32,degC
+VT_086,VT_086,1988,wintertemp_devmean,1.21,degC
+VT_086,VT_086,1988,springtemp_devmean,0.18,degC
+VT_086,VT_086,1988,summertemp_devmean,0,degC
+VT_086,VT_086,1988,autumntemp_devmean,0.16,degC
+VT_086,VT_086,1989,rainfall,261,mm
+VT_086,VT_086,1989,temp_devmean,0.69,degC
+VT_086,VT_086,1989,wintertemp_devmean,0.8,degC
+VT_086,VT_086,1989,springtemp_devmean,0.6,degC
+VT_086,VT_086,1989,summertemp_devmean,0.87,degC
+VT_086,VT_086,1989,autumntemp_devmean,0.25,degC
+VT_086,VT_086,1990,rainfall,736,mm
+VT_086,VT_086,1990,temp_devmean,0.95,degC
+VT_086,VT_086,1990,wintertemp_devmean,2.02,degC
+VT_086,VT_086,1990,springtemp_devmean,0.91,degC
+VT_086,VT_086,1990,summertemp_devmean,0.13,degC
+VT_086,VT_086,1990,autumntemp_devmean,2.38,degC
+VT_086,VT_086,1991,rainfall,540,mm
+VT_086,VT_086,1991,temp_devmean,-0.26,degC
+VT_086,VT_086,1991,wintertemp_devmean,-1.39,degC
+VT_086,VT_086,1991,springtemp_devmean,-0.29,degC
+VT_086,VT_086,1991,summertemp_devmean,0.29,degC
+VT_086,VT_086,1991,autumntemp_devmean,0.04,degC
+VT_086,VT_086,1992,rainfall,444,mm
+VT_086,VT_086,1992,temp_devmean,0.13,degC
+VT_086,VT_086,1992,wintertemp_devmean,-0.42,degC
+VT_086,VT_086,1992,springtemp_devmean,0.8,degC
+VT_086,VT_086,1992,summertemp_devmean,-0.37,degC
+VT_086,VT_086,1992,autumntemp_devmean,-0.07,degC
+VT_086,VT_086,1993,rainfall,565,mm
+VT_086,VT_086,1993,temp_devmean,-0.15,degC
+VT_086,VT_086,1993,wintertemp_devmean,0.39,degC
+VT_086,VT_086,1993,springtemp_devmean,0.2,degC
+VT_086,VT_086,1993,summertemp_devmean,0.05,degC
+VT_086,VT_086,1993,autumntemp_devmean,-1.05,degC
+VT_086,VT_086,1994,rainfall,717,mm
+VT_086,VT_086,1994,temp_devmean,0.95,degC
+VT_086,VT_086,1994,wintertemp_devmean,1,degC
+VT_086,VT_086,1994,springtemp_devmean,0.8,degC
+VT_086,VT_086,1994,summertemp_devmean,1.27,degC
+VT_086,VT_086,1994,autumntemp_devmean,0.74,degC
+VT_086,VT_086,1995,rainfall,686,mm
+VT_086,VT_086,1995,temp_devmean,0.43,degC
+VT_086,VT_086,1995,wintertemp_devmean,1.48,degC
+VT_086,VT_086,1995,springtemp_devmean,-0.27,degC
+VT_086,VT_086,1995,summertemp_devmean,0.59,degC
+VT_086,VT_086,1995,autumntemp_devmean,0.5,degC
+VT_086,VT_086,1996,rainfall,907,mm
+VT_086,VT_086,1996,temp_devmean,-0.05,degC
+VT_086,VT_086,1996,wintertemp_devmean,0.85,degC
+VT_086,VT_086,1996,springtemp_devmean,-0.04,degC
+VT_086,VT_086,1996,summertemp_devmean,0.03,degC
+VT_086,VT_086,1996,autumntemp_devmean,-1.03,degC
+VT_086,VT_086,1997,rainfall,425,mm
+VT_086,VT_086,1997,temp_devmean,0.82,degC
+VT_086,VT_086,1997,wintertemp_devmean,1.32,degC
+VT_086,VT_086,1997,springtemp_devmean,1.31,degC
+VT_086,VT_086,1997,summertemp_devmean,0.03,degC
+VT_086,VT_086,1997,autumntemp_devmean,0.96,degC
+VT_086,VT_086,1998,rainfall,475,mm
+VT_086,VT_086,1998,temp_devmean,0.12,degC
+VT_086,VT_086,1998,wintertemp_devmean,1.05,degC
+VT_086,VT_086,1998,springtemp_devmean,0.53,degC
+VT_086,VT_086,1998,summertemp_devmean,0.9,degC
+VT_086,VT_086,1998,autumntemp_devmean,-1.33,degC
+VT_086,VT_086,1999,rainfall,627,mm
+VT_086,VT_086,1999,temp_devmean,0.37,degC
+VT_086,VT_086,1999,wintertemp_devmean,-0.15,degC
+VT_086,VT_086,1999,springtemp_devmean,1.13,degC
+VT_086,VT_086,1999,summertemp_devmean,0.4,degC
+VT_086,VT_086,1999,autumntemp_devmean,0.31,degC
+VT_086,VT_086,2000,rainfall,488,mm
+VT_086,VT_086,2000,temp_devmean,0.77,degC
+VT_086,VT_086,2000,wintertemp_devmean,0.42,degC
+VT_086,VT_086,2000,springtemp_devmean,1.09,degC
+VT_086,VT_086,2000,summertemp_devmean,0.12,degC
+VT_086,VT_086,2000,autumntemp_devmean,0.35,degC
+VT_086,VT_086,2001,rainfall,547,mm
+VT_086,VT_086,2001,temp_devmean,0.53,degC
+VT_086,VT_086,2001,wintertemp_devmean,2.22,degC
+VT_086,VT_086,2001,springtemp_devmean,1.47,degC
+VT_086,VT_086,2001,summertemp_devmean,0.71,degC
+VT_086,VT_086,2001,autumntemp_devmean,-0.24,degC
+VT_086,VT_086,2002,rainfall,677,mm
+VT_086,VT_086,2002,temp_devmean,0.71,degC
+VT_086,VT_086,2002,wintertemp_devmean,-0.19,degC
+VT_086,VT_086,2002,springtemp_devmean,1.04,degC
+VT_086,VT_086,2002,summertemp_devmean,0.16,degC
+VT_086,VT_086,2002,autumntemp_devmean,0.57,degC
+VT_086,VT_086,2003,rainfall,689,mm
+VT_086,VT_086,2003,temp_devmean,0.71,degC
+VT_086,VT_086,2003,wintertemp_devmean,-0.42,degC
+VT_086,VT_086,2003,springtemp_devmean,0.8,degC
+VT_086,VT_086,2003,summertemp_devmean,3.07,degC
+VT_086,VT_086,2003,autumntemp_devmean,-0.33,degC
+VT_086,VT_086,2004,rainfall,438,mm
+VT_086,VT_086,2004,temp_devmean,0.21,degC
+VT_086,VT_086,2004,wintertemp_devmean,0.35,degC
+VT_086,VT_086,2004,springtemp_devmean,-0.2,degC
+VT_086,VT_086,2004,summertemp_devmean,0.69,degC
+VT_086,VT_086,2004,autumntemp_devmean,0.49,degC
+VT_086,VT_086,2005,rainfall,758,mm
+VT_086,VT_086,2005,temp_devmean,-0.16,degC
+VT_086,VT_086,2005,wintertemp_devmean,-0.94,degC
+VT_086,VT_086,2005,springtemp_devmean,-0.02,degC
+VT_086,VT_086,2005,summertemp_devmean,1.02,degC
+VT_086,VT_086,2005,autumntemp_devmean,0.14,degC
+VT_086,VT_086,2006,rainfall,419,mm
+VT_086,VT_086,2006,temp_devmean,0.82,degC
+VT_086,VT_086,2006,wintertemp_devmean,-1.5,degC
+VT_086,VT_086,2006,springtemp_devmean,0.89,degC
+VT_086,VT_086,2006,summertemp_devmean,1.35,degC
+VT_086,VT_086,2006,autumntemp_devmean,1.84,degC
+VT_086,VT_086,2007,rainfall,360,mm
+VT_086,VT_086,2007,temp_devmean,0.48,degC
+VT_086,VT_086,2007,wintertemp_devmean,1.48,degC
+VT_086,VT_086,2007,springtemp_devmean,1.58,degC
+VT_086,VT_086,2007,summertemp_devmean,0.02,degC
+VT_086,VT_086,2007,autumntemp_devmean,-0.69,degC
+VT_086,VT_086,2008,rainfall,658,mm
+VT_086,VT_086,2008,temp_devmean,0.34,degC
+VT_086,VT_086,2008,wintertemp_devmean,1.05,degC
+VT_086,VT_086,2008,springtemp_devmean,0.4,degC
+VT_086,VT_086,2008,summertemp_devmean,0.48,degC
+VT_086,VT_086,2008,autumntemp_devmean,-0.48,degC
+VT_086,VT_086,2009,rainfall,733,mm
+VT_086,VT_086,2009,temp_devmean,0.93,degC
+VT_086,VT_086,2009,wintertemp_devmean,-0.6,degC
+VT_086,VT_086,2009,springtemp_devmean,1.51,degC
+VT_086,VT_086,2009,summertemp_devmean,1.56,degC
+VT_086,VT_086,2009,autumntemp_devmean,1.14,degC
+VT_086,VT_086,2010,rainfall,661,mm
+VT_086,VT_086,2010,temp_devmean,-0.35,degC
+VT_086,VT_086,2010,wintertemp_devmean,-1,degC
+VT_086,VT_086,2010,springtemp_devmean,-0.04,degC
+VT_086,VT_086,2010,summertemp_devmean,0.98,degC
+VT_086,VT_086,2010,autumntemp_devmean,-0.67,degC
+VT_086,VT_086,2011,rainfall,677,mm
+VT_086,VT_086,2011,temp_devmean,1.13,degC
+VT_086,VT_086,2011,wintertemp_devmean,-0.06,degC
+VT_086,VT_086,2011,springtemp_devmean,1.98,degC
+VT_086,VT_086,2011,summertemp_devmean,-0.02,degC
+VT_086,VT_086,2011,autumntemp_devmean,1.87,degC
+VT_086,VT_086,2012,rainfall,307,mm
+VT_086,VT_086,2012,temp_devmean,0.6,degC
+VT_086,VT_086,2012,wintertemp_devmean,-0.21,degC
+VT_086,VT_086,2012,springtemp_devmean,1.18,degC
+VT_086,VT_086,2012,summertemp_devmean,1.22,degC
+VT_086,VT_086,2012,autumntemp_devmean,0.88,degC
+VT_086,VT_086,2013,rainfall,578,mm
+VT_086,VT_086,2013,temp_devmean,0.09,degC
+VT_086,VT_086,2013,wintertemp_devmean,-0.71,degC
+VT_086,VT_086,2013,springtemp_devmean,-0.6,degC
+VT_086,VT_086,2013,summertemp_devmean,0.76,degC
+VT_086,VT_086,2013,autumntemp_devmean,0.73,degC
+VT_095,VT_095,1975,winter_severity,14,index
+VT_095,VT_095,1976,winter_severity,8,index
+VT_095,VT_095,1977,winter_severity,10,index
+VT_095,VT_095,1978,winter_severity,52,index
+VT_095,VT_095,1979,winter_severity,15,index
+VT_095,VT_095,1980,winter_severity,16,index
+VT_095,VT_095,1981,winter_severity,36,index
+VT_095,VT_095,1982,winter_severity,8,index
+VT_095,VT_095,1983,winter_severity,14,index
+VT_095,VT_095,1984,winter_severity,46,index
+VT_095,VT_095,1985,winter_severity,40,index
+VT_095,VT_095,1986,winter_severity,34,index
+VT_095,VT_095,1987,winter_severity,5,index
+VT_095,VT_095,1988,winter_severity,2,index
+VT_095,VT_095,1989,winter_severity,3,index
+VT_095,VT_095,1990,winter_severity,22,index
+VT_095,VT_095,1991,winter_severity,10,index
+VT_095,VT_095,1992,winter_severity,8,index
+VT_095,VT_095,1993,winter_severity,14,index
+VT_095,VT_095,1994,winter_severity,8,index
+VT_095,VT_095,1995,winter_severity,48,index
+VT_095,VT_095,1996,winter_severity,31,index
+VT_095,VT_095,1997,winter_severity,4,index
+VT_095,VT_095,1998,winter_severity,11,index
+VT_095,VT_095,1999,winter_severity,4,index
+VT_095,VT_095,2000,winter_severity,9,index
+VT_095,VT_095,2001,winter_severity,9,index
+VT_095,VT_095,2002,winter_severity,17,index
+VT_095,VT_095,2003,winter_severity,8,index
+VT_095,VT_095,2004,winter_severity,13,index
+VT_095,VT_095,2005,winter_severity,14,index
+VT_095,VT_095,2006,winter_severity,1,index
+VT_095,VT_095,2007,winter_severity,6,index
+VT_095,VT_095,2008,winter_severity,16,index
+VT_095,VT_095,2009,winter_severity,29,index
+VT_108,VT_108,1990,cones,86.9,cones per tree
+VT_108,VT_108,1990,birch_growth,14.65,% per year
+VT_108,VT_108,1990,willow_growth,17.14,% per year
+VT_108,VT_108,1991,cones,0,cones per tree
+VT_108,VT_108,1991,birch_growth,16.84,% per year
+VT_108,VT_108,1991,willow_growth,15.99,% per year
+VT_108,VT_108,1992,cones,207.81,cones per tree
+VT_108,VT_108,1992,birch_growth,25.59,% per year
+VT_108,VT_108,1992,willow_growth,14.74,% per year
+VT_108,VT_108,1993,cones,570.53,cones per tree
+VT_108,VT_108,1993,birch_growth,20.16,% per year
+VT_108,VT_108,1993,willow_growth,12.37,% per year
+VT_108,VT_108,1994,cones,0,cones per tree
+VT_108,VT_108,1994,birch_growth,20.21,% per year
+VT_108,VT_108,1994,willow_growth,12.59,% per year
+VT_108,VT_108,1995,cones,324.94,cones per tree
+VT_108,VT_108,1995,birch_growth,14.96,% per year
+VT_108,VT_108,1995,willow_growth,12.33,% per year
+VT_108,VT_108,1996,cones,151.13,cones per tree
+VT_108,VT_108,1996,birch_growth,11.57,% per year
+VT_108,VT_108,1996,willow_growth,12.18,% per year
+VT_108,VT_108,1997,cones,109.57,cones per tree
+VT_108,VT_108,1997,birch_growth,12.52,% per year
+VT_108,VT_108,1997,willow_growth,11.57,% per year
+VT_108,VT_108,1998,cones,1496.22,cones per tree
+VT_108,VT_108,1998,birch_growth,8.69,% per year
+VT_108,VT_108,1998,willow_growth,12.55,% per year
+VT_108,VT_108,1999,cones,71.79,cones per tree
+VT_108,VT_108,1999,birch_growth,12.4,% per year
+VT_108,VT_108,1999,willow_growth,15.92,% per year
+VT_108,VT_108,2000,cones,34.01,cones per tree
+VT_108,VT_108,2000,birch_growth,17.48,% per year
+VT_108,VT_108,2000,willow_growth,12.52,% per year
+VT_108,VT_108,2001,cones,34.01,cones per tree
+VT_108,VT_108,2001,birch_growth,17.97,% per year
+VT_108,VT_108,2001,willow_growth,12.72,% per year
+VT_108,VT_108,2002,cones,260.71,cones per tree
+VT_108,VT_108,2002,birch_growth,15.82,% per year
+VT_108,VT_108,2002,willow_growth,15.33,% per year
+VT_108,VT_108,2003,cones,56.68,cones per tree
+VT_108,VT_108,2003,birch_growth,13.08,% per year
+VT_108,VT_108,2003,willow_growth,16.09,% per year
+VT_108,VT_108,2004,cones,60.45,cones per tree
+VT_108,VT_108,2004,birch_growth,11.28,% per year
+VT_108,VT_108,2004,willow_growth,16.5,% per year
+VT_108,VT_108,2005,cones,710.33,cones per tree
+VT_108,VT_108,2005,birch_growth,18.41,% per year
+VT_108,VT_108,2005,willow_growth,14.82,% per year
+VT_108,VT_108,2006,cones,11.34,cones per tree
+VT_108,VT_108,2006,birch_growth,14.96,% per year
+VT_108,VT_108,2006,willow_growth,18.75,% per year
+VT_108,VT_108,2007,cones,170.03,cones per tree
+VT_108,VT_108,2007,birch_growth,21.68,% per year
+VT_108,VT_108,2007,willow_growth,16.48,% per year
+VT_108,VT_108,2008,cones,37.78,cones per tree
+VT_108,VT_108,2008,birch_growth,20.65,% per year
+VT_108,VT_108,2008,willow_growth,15.31,% per year
+VT_108,VT_108,2009,cones,86.9,cones per tree
+VT_108,VT_108,2009,birch_growth,,% per year
+VT_108,VT_108,2009,willow_growth,,% per year
+VT_108,VT_108,2010,cones,2648.61,cones per tree
+VT_108,VT_108,2010,birch_growth,,% per year
+VT_108,VT_108,2010,willow_growth,,% per year
+VT_108,VT_108,2011,cones,0,cones per tree
+VT_108,VT_108,2011,birch_growth,,% per year
+VT_108,VT_108,2011,willow_growth,,% per year
+VT_121,VT_121,1980,wet_rain,491,mm
+VT_121,VT_121,1980,dry_rain,117,mm
+VT_121,VT_121,1981,wet_rain,653,mm
+VT_121,VT_121,1981,dry_rain,96,mm
+VT_121,VT_121,1982,wet_rain,305,mm
+VT_121,VT_121,1982,dry_rain,81,mm
+VT_121,VT_121,1983,wet_rain,211,mm
+VT_121,VT_121,1983,dry_rain,69,mm
+VT_121,VT_121,1984,wet_rain,427,mm
+VT_121,VT_121,1984,dry_rain,145,mm
+VT_121,VT_121,1985,wet_rain,586,mm
+VT_121,VT_121,1985,dry_rain,81,mm
+VT_121,VT_121,1986,wet_rain,303,mm
+VT_121,VT_121,1986,dry_rain,117,mm
+VT_121,VT_121,1987,wet_rain,316,mm
+VT_121,VT_121,1987,dry_rain,131,mm
+VT_121,VT_121,1988,wet_rain,454,mm
+VT_121,VT_121,1988,dry_rain,56,mm
+VT_121,VT_121,1989,wet_rain,345,mm
+VT_121,VT_121,1989,dry_rain,35,mm
+VT_121,VT_121,1990,wet_rain,503,mm
+VT_121,VT_121,1990,dry_rain,37,mm
+VT_121,VT_121,1991,wet_rain,449,mm
+VT_121,VT_121,1991,dry_rain,40,mm
+VT_121,VT_121,1992,wet_rain,193,mm
+VT_121,VT_121,1992,dry_rain,29,mm
+VT_121,VT_121,1993,wet_rain,500,mm
+VT_121,VT_121,1993,dry_rain,46,mm
+VT_121,VT_121,1994,wet_rain,306,mm
+VT_121,VT_121,1994,dry_rain,42,mm
+VT_121,VT_121,1995,wet_rain,421,mm
+VT_121,VT_121,1995,dry_rain,100,mm
+VT_124,VT_124-1,1928,temp,10.4,degC
+VT_124,VT_124-1,1928,rain_feb,59,mm
+VT_124,VT_124-1,1928,rain_mar,25,mm
+VT_124,VT_124-1,1928,rain_apr,12,mm
+VT_124,VT_124-1,1928,rain_may,37,mm
+VT_124,VT_124-1,1928,cattle,,individuals
+VT_124,VT_124-1,1928,area_gra,,ha
+VT_124,VT_124-1,1928,fox,,individuals shot in Denmark
+VT_124,VT_124-1,1929,temp,6.9,degC
+VT_124,VT_124-1,1929,rain_feb,13,mm
+VT_124,VT_124-1,1929,rain_mar,4,mm
+VT_124,VT_124-1,1929,rain_apr,29,mm
+VT_124,VT_124-1,1929,rain_may,50,mm
+VT_124,VT_124-1,1929,cattle,,individuals
+VT_124,VT_124-1,1929,area_gra,,ha
+VT_124,VT_124-1,1929,fox,,individuals shot in Denmark
+VT_124,VT_124-1,1930,temp,10.2,degC
+VT_124,VT_124-1,1930,rain_feb,13,mm
+VT_124,VT_124-1,1930,rain_mar,55,mm
+VT_124,VT_124-1,1930,rain_apr,29,mm
+VT_124,VT_124-1,1930,rain_may,39,mm
+VT_124,VT_124-1,1930,cattle,,individuals
+VT_124,VT_124-1,1930,area_gra,,ha
+VT_124,VT_124-1,1930,fox,,individuals shot in Denmark
+VT_124,VT_124-1,1931,temp,8.3,degC
+VT_124,VT_124-1,1931,rain_feb,36,mm
+VT_124,VT_124-1,1931,rain_mar,20,mm
+VT_124,VT_124-1,1931,rain_apr,61,mm
+VT_124,VT_124-1,1931,rain_may,43,mm
+VT_124,VT_124-1,1931,cattle,370,individuals
+VT_124,VT_124-1,1931,area_gra,495,ha
+VT_124,VT_124-1,1931,fox,,individuals shot in Denmark
+VT_124,VT_124-1,1932,temp,9.1,degC
+VT_124,VT_124-1,1932,rain_feb,1,mm
+VT_124,VT_124-1,1932,rain_mar,13,mm
+VT_124,VT_124-1,1932,rain_apr,56,mm
+VT_124,VT_124-1,1932,rain_may,53,mm
+VT_124,VT_124-1,1932,cattle,370,individuals
+VT_124,VT_124-1,1932,area_gra,495,ha
+VT_124,VT_124-1,1932,fox,,individuals shot in Denmark
+VT_124,VT_124-1,1933,temp,9.9,degC
+VT_124,VT_124-1,1933,rain_feb,52,mm
+VT_124,VT_124-1,1933,rain_mar,46,mm
+VT_124,VT_124-1,1933,rain_apr,7,mm
+VT_124,VT_124-1,1933,rain_may,42,mm
+VT_124,VT_124-1,1933,cattle,370,individuals
+VT_124,VT_124-1,1933,area_gra,495,ha
+VT_124,VT_124-1,1933,fox,,individuals shot in Denmark
+VT_124,VT_124-1,1934,temp,9.8,degC
+VT_124,VT_124-1,1934,rain_feb,22,mm
+VT_124,VT_124-1,1934,rain_mar,56,mm
+VT_124,VT_124-1,1934,rain_apr,49,mm
+VT_124,VT_124-1,1934,rain_may,32,mm
+VT_124,VT_124-1,1934,cattle,370,individuals
+VT_124,VT_124-1,1934,area_gra,495,ha
+VT_124,VT_124-1,1934,fox,,individuals shot in Denmark
+VT_124,VT_124-1,1935,temp,9.5,degC
+VT_124,VT_124-1,1935,rain_feb,72,mm
+VT_124,VT_124-1,1935,rain_mar,3,mm
+VT_124,VT_124-1,1935,rain_apr,61,mm
+VT_124,VT_124-1,1935,rain_may,16,mm
+VT_124,VT_124-1,1935,cattle,370,individuals
+VT_124,VT_124-1,1935,area_gra,495,ha
+VT_124,VT_124-1,1935,fox,,individuals shot in Denmark
+VT_124,VT_124-1,1936,temp,6.4,degC
+VT_124,VT_124-1,1936,rain_feb,38,mm
+VT_124,VT_124-1,1936,rain_mar,20,mm
+VT_124,VT_124-1,1936,rain_apr,90,mm
+VT_124,VT_124-1,1936,rain_may,17,mm
+VT_124,VT_124-1,1936,cattle,370,individuals
+VT_124,VT_124-1,1936,area_gra,495,ha
+VT_124,VT_124-1,1936,fox,,individuals shot in Denmark
+VT_124,VT_124-1,1937,temp,9.5,degC
+VT_124,VT_124-1,1937,rain_feb,97,mm
+VT_124,VT_124-1,1937,rain_mar,48,mm
+VT_124,VT_124-1,1937,rain_apr,58,mm
+VT_124,VT_124-1,1937,rain_may,71,mm
+VT_124,VT_124-1,1937,cattle,370,individuals
+VT_124,VT_124-1,1937,area_gra,495,ha
+VT_124,VT_124-1,1937,fox,,individuals shot in Denmark
+VT_124,VT_124-1,1938,temp,9.6,degC
+VT_124,VT_124-1,1938,rain_feb,38,mm
+VT_124,VT_124-1,1938,rain_mar,15,mm
+VT_124,VT_124-1,1938,rain_apr,10,mm
+VT_124,VT_124-1,1938,rain_may,27,mm
+VT_124,VT_124-1,1938,cattle,370,individuals
+VT_124,VT_124-1,1938,area_gra,495,ha
+VT_124,VT_124-1,1938,fox,,individuals shot in Denmark
+VT_124,VT_124-1,1939,temp,9.4,degC
+VT_124,VT_124-1,1939,rain_feb,32,mm
+VT_124,VT_124-1,1939,rain_mar,23,mm
+VT_124,VT_124-1,1939,rain_apr,20,mm
+VT_124,VT_124-1,1939,rain_may,19,mm
+VT_124,VT_124-1,1939,cattle,370,individuals
+VT_124,VT_124-1,1939,area_gra,495,ha
+VT_124,VT_124-1,1939,fox,,individuals shot in Denmark
+VT_124,VT_124-1,1940,temp,7.5,degC
+VT_124,VT_124-1,1940,rain_feb,15,mm
+VT_124,VT_124-1,1940,rain_mar,99,mm
+VT_124,VT_124-1,1940,rain_apr,52,mm
+VT_124,VT_124-1,1940,rain_may,29,mm
+VT_124,VT_124-1,1940,cattle,370,individuals
+VT_124,VT_124-1,1940,area_gra,495,ha
+VT_124,VT_124-1,1940,fox,,individuals shot in Denmark
+VT_124,VT_124-1,1941,temp,6.5,degC
+VT_124,VT_124-1,1941,rain_feb,52,mm
+VT_124,VT_124-1,1941,rain_mar,44,mm
+VT_124,VT_124-1,1941,rain_apr,18,mm
+VT_124,VT_124-1,1941,rain_may,16,mm
+VT_124,VT_124-1,1941,cattle,370,individuals
+VT_124,VT_124-1,1941,area_gra,495,ha
+VT_124,VT_124-1,1941,fox,1389.936086,individuals shot in Denmark
+VT_124,VT_124-1,1942,temp,9.2,degC
+VT_124,VT_124-1,1942,rain_feb,19,mm
+VT_124,VT_124-1,1942,rain_mar,33,mm
+VT_124,VT_124-1,1942,rain_apr,27,mm
+VT_124,VT_124-1,1942,rain_may,32,mm
+VT_124,VT_124-1,1942,cattle,370,individuals
+VT_124,VT_124-1,1942,area_gra,495,ha
+VT_124,VT_124-1,1942,fox,1020.538451,individuals shot in Denmark
+VT_124,VT_124-1,1943,temp,9.8,degC
+VT_124,VT_124-1,1943,rain_feb,83,mm
+VT_124,VT_124-1,1943,rain_mar,32,mm
+VT_124,VT_124-1,1943,rain_apr,42,mm
+VT_124,VT_124-1,1943,rain_may,35,mm
+VT_124,VT_124-1,1943,cattle,370,individuals
+VT_124,VT_124-1,1943,area_gra,495,ha
+VT_124,VT_124-1,1943,fox,916.5377493,individuals shot in Denmark
+VT_124,VT_124-1,1944,temp,8.9,degC
+VT_124,VT_124-1,1944,rain_feb,20,mm
+VT_124,VT_124-1,1944,rain_mar,32,mm
+VT_124,VT_124-1,1944,rain_apr,28,mm
+VT_124,VT_124-1,1944,rain_may,70,mm
+VT_124,VT_124-1,1944,cattle,370,individuals
+VT_124,VT_124-1,1944,area_gra,495,ha
+VT_124,VT_124-1,1944,fox,925.7669506,individuals shot in Denmark
+VT_124,VT_124-1,1945,temp,10,degC
+VT_124,VT_124-1,1945,rain_feb,91,mm
+VT_124,VT_124-1,1945,rain_mar,27,mm
+VT_124,VT_124-1,1945,rain_apr,25,mm
+VT_124,VT_124-1,1945,rain_may,88,mm
+VT_124,VT_124-1,1945,cattle,370,individuals
+VT_124,VT_124-1,1945,area_gra,495,ha
+VT_124,VT_124-1,1945,fox,1035.415372,individuals shot in Denmark
+VT_124,VT_124-1,1946,temp,10.8,degC
+VT_124,VT_124-1,1946,rain_feb,54,mm
+VT_124,VT_124-1,1946,rain_mar,72,mm
+VT_124,VT_124-1,1946,rain_apr,21,mm
+VT_124,VT_124-1,1946,rain_may,47,mm
+VT_124,VT_124-1,1946,cattle,370,individuals
+VT_124,VT_124-1,1946,area_gra,495,ha
+VT_124,VT_124-1,1946,fox,1044.874156,individuals shot in Denmark
+VT_124,VT_124-1,1947,temp,7.2,degC
+VT_124,VT_124-1,1947,rain_feb,15,mm
+VT_124,VT_124-1,1947,rain_mar,87,mm
+VT_124,VT_124-1,1947,rain_apr,34,mm
+VT_124,VT_124-1,1947,rain_may,5,mm
+VT_124,VT_124-1,1947,cattle,345,individuals
+VT_124,VT_124-1,1947,area_gra,460,ha
+VT_124,VT_124-1,1947,fox,1321.474697,individuals shot in Denmark
+VT_124,VT_124-1,1948,temp,12.6,degC
+VT_124,VT_124-1,1948,rain_feb,49,mm
+VT_124,VT_124-1,1948,rain_mar,15,mm
+VT_124,VT_124-1,1948,rain_apr,52,mm
+VT_124,VT_124-1,1948,rain_may,28,mm
+VT_124,VT_124-1,1948,cattle,320,individuals
+VT_124,VT_124-1,1948,area_gra,425,ha
+VT_124,VT_124-1,1948,fox,1122.748412,individuals shot in Denmark
+VT_124,VT_124-1,1949,temp,10.1,degC
+VT_124,VT_124-1,1949,rain_feb,39,mm
+VT_124,VT_124-1,1949,rain_mar,30,mm
+VT_124,VT_124-1,1949,rain_apr,51,mm
+VT_124,VT_124-1,1949,rain_may,37,mm
+VT_124,VT_124-1,1949,cattle,295,individuals
+VT_124,VT_124-1,1949,area_gra,390,ha
+VT_124,VT_124-1,1949,fox,1309.811925,individuals shot in Denmark
+VT_124,VT_124-1,1950,temp,9.8,degC
+VT_124,VT_124-1,1950,rain_feb,56,mm
+VT_124,VT_124-1,1950,rain_mar,34,mm
+VT_124,VT_124-1,1950,rain_apr,67,mm
+VT_124,VT_124-1,1950,rain_may,26,mm
+VT_124,VT_124-1,1950,cattle,275,individuals
+VT_124,VT_124-1,1950,area_gra,355,ha
+VT_124,VT_124-1,1950,fox,1515.563423,individuals shot in Denmark
+VT_124,VT_124-1,1951,temp,8.3,degC
+VT_124,VT_124-1,1951,rain_feb,75,mm
+VT_124,VT_124-1,1951,rain_mar,70,mm
+VT_124,VT_124-1,1951,rain_apr,65,mm
+VT_124,VT_124-1,1951,rain_may,31,mm
+VT_124,VT_124-1,1951,cattle,250,individuals
+VT_124,VT_124-1,1951,area_gra,320,ha
+VT_124,VT_124-1,1951,fox,1756.946067,individuals shot in Denmark
+VT_124,VT_124-1,1952,temp,11.9,degC
+VT_124,VT_124-1,1952,rain_feb,47,mm
+VT_124,VT_124-1,1952,rain_mar,52,mm
+VT_124,VT_124-1,1952,rain_apr,30,mm
+VT_124,VT_124-1,1952,rain_may,20,mm
+VT_124,VT_124-1,1952,cattle,225,individuals
+VT_124,VT_124-1,1952,area_gra,285,ha
+VT_124,VT_124-1,1952,fox,1665.113218,individuals shot in Denmark
+VT_124,VT_124-1,1953,temp,9.7,degC
+VT_124,VT_124-1,1953,rain_feb,29,mm
+VT_124,VT_124-1,1953,rain_mar,13,mm
+VT_124,VT_124-1,1953,rain_apr,42,mm
+VT_124,VT_124-1,1953,rain_may,51,mm
+VT_124,VT_124-1,1953,cattle,200,individuals
+VT_124,VT_124-1,1953,area_gra,250,ha
+VT_124,VT_124-1,1953,fox,1887.394629,individuals shot in Denmark
+VT_124,VT_124-1,1954,temp,9.1,degC
+VT_124,VT_124-1,1954,rain_feb,45,mm
+VT_124,VT_124-1,1954,rain_mar,54,mm
+VT_124,VT_124-1,1954,rain_apr,27,mm
+VT_124,VT_124-1,1954,rain_may,47,mm
+VT_124,VT_124-1,1954,cattle,175,individuals
+VT_124,VT_124-1,1954,area_gra,215,ha
+VT_124,VT_124-1,1954,fox,1971.743101,individuals shot in Denmark
+VT_124,VT_124-1,1955,temp,7.4,degC
+VT_124,VT_124-1,1955,rain_feb,25,mm
+VT_124,VT_124-1,1955,rain_mar,30,mm
+VT_124,VT_124-1,1955,rain_apr,27,mm
+VT_124,VT_124-1,1955,rain_may,65,mm
+VT_124,VT_124-1,1955,cattle,150,individuals
+VT_124,VT_124-1,1955,area_gra,180,ha
+VT_124,VT_124-1,1955,fox,1973.212426,individuals shot in Denmark
+VT_124,VT_124-1,1956,temp,8.4,degC
+VT_124,VT_124-1,1956,rain_feb,26,mm
+VT_124,VT_124-1,1956,rain_mar,33,mm
+VT_124,VT_124-1,1956,rain_apr,15,mm
+VT_124,VT_124-1,1956,rain_may,39,mm
+VT_124,VT_124-1,1956,cattle,125,individuals
+VT_124,VT_124-1,1956,area_gra,145,ha
+VT_124,VT_124-1,1956,fox,1886.017136,individuals shot in Denmark
+VT_124,VT_124-1,1957,temp,10.6,degC
+VT_124,VT_124-1,1957,rain_feb,76,mm
+VT_124,VT_124-1,1957,rain_mar,70,mm
+VT_124,VT_124-1,1957,rain_apr,31,mm
+VT_124,VT_124-1,1957,rain_may,17,mm
+VT_124,VT_124-1,1957,cattle,100,individuals
+VT_124,VT_124-1,1957,area_gra,110,ha
+VT_124,VT_124-1,1957,fox,2072.208237,individuals shot in Denmark
+VT_124,VT_124-1,1958,temp,7.1,degC
+VT_124,VT_124-1,1958,rain_feb,115,mm
+VT_124,VT_124-1,1958,rain_mar,13,mm
+VT_124,VT_124-1,1958,rain_apr,27,mm
+VT_124,VT_124-1,1958,rain_may,77,mm
+VT_124,VT_124-1,1958,cattle,75,individuals
+VT_124,VT_124-1,1958,area_gra,75,ha
+VT_124,VT_124-1,1958,fox,2061.142379,individuals shot in Denmark
+VT_124,VT_124-1,1959,temp,11.5,degC
+VT_124,VT_124-1,1959,rain_feb,6,mm
+VT_124,VT_124-1,1959,rain_mar,50,mm
+VT_124,VT_124-1,1959,rain_apr,52,mm
+VT_124,VT_124-1,1959,rain_may,7,mm
+VT_124,VT_124-1,1959,cattle,50,individuals
+VT_124,VT_124-1,1959,area_gra,50,ha
+VT_124,VT_124-1,1959,fox,2103.660988,individuals shot in Denmark
+VT_124,VT_124-1,1960,temp,10.1,degC
+VT_124,VT_124-1,1960,rain_feb,36,mm
+VT_124,VT_124-1,1960,rain_mar,15,mm
+VT_124,VT_124-1,1960,rain_apr,28,mm
+VT_124,VT_124-1,1960,rain_may,27,mm
+VT_124,VT_124-1,1960,cattle,25,individuals
+VT_124,VT_124-1,1960,area_gra,25,ha
+VT_124,VT_124-1,1960,fox,2034.373104,individuals shot in Denmark
+VT_124,VT_124-1,1961,temp,12.5,degC
+VT_124,VT_124-1,1961,rain_feb,53,mm
+VT_124,VT_124-1,1961,rain_mar,30,mm
+VT_124,VT_124-1,1961,rain_apr,45,mm
+VT_124,VT_124-1,1961,rain_may,30,mm
+VT_124,VT_124-1,1961,cattle,0,individuals
+VT_124,VT_124-1,1961,area_gra,0,ha
+VT_124,VT_124-1,1961,fox,2399.77601,individuals shot in Denmark
+VT_124,VT_124-1,1962,temp,9.5,degC
+VT_124,VT_124-1,1962,rain_feb,60,mm
+VT_124,VT_124-1,1962,rain_mar,34,mm
+VT_124,VT_124-1,1962,rain_apr,44,mm
+VT_124,VT_124-1,1962,rain_may,63,mm
+VT_124,VT_124-1,1962,cattle,0,individuals
+VT_124,VT_124-1,1962,area_gra,0,ha
+VT_124,VT_124-1,1962,fox,2509.332598,individuals shot in Denmark
+VT_124,VT_124-1,1963,temp,8.4,degC
+VT_124,VT_124-1,1963,rain_feb,17,mm
+VT_124,VT_124-1,1963,rain_mar,62,mm
+VT_124,VT_124-1,1963,rain_apr,51,mm
+VT_124,VT_124-1,1963,rain_may,83,mm
+VT_124,VT_124-1,1963,cattle,0,individuals
+VT_124,VT_124-1,1963,area_gra,0,ha
+VT_124,VT_124-1,1963,fox,2663.060788,individuals shot in Denmark
+VT_124,VT_124-1,1964,temp,11.2,degC
+VT_124,VT_124-1,1964,rain_feb,18,mm
+VT_124,VT_124-1,1964,rain_mar,14,mm
+VT_124,VT_124-1,1964,rain_apr,24,mm
+VT_124,VT_124-1,1964,rain_may,27,mm
+VT_124,VT_124-1,1964,cattle,0,individuals
+VT_124,VT_124-1,1964,area_gra,0,ha
+VT_124,VT_124-1,1964,fox,2720.594068,individuals shot in Denmark
+VT_124,VT_124-1,1965,temp,9,degC
+VT_124,VT_124-1,1965,rain_feb,17,mm
+VT_124,VT_124-1,1965,rain_mar,21,mm
+VT_124,VT_124-1,1965,rain_apr,62,mm
+VT_124,VT_124-1,1965,rain_may,47,mm
+VT_124,VT_124-1,1965,cattle,0,individuals
+VT_124,VT_124-1,1965,area_gra,0,ha
+VT_124,VT_124-1,1965,fox,2593.313739,individuals shot in Denmark
+VT_124,VT_124-1,1966,temp,6.7,degC
+VT_124,VT_124-1,1966,rain_feb,85,mm
+VT_124,VT_124-1,1966,rain_mar,62,mm
+VT_124,VT_124-1,1966,rain_apr,29,mm
+VT_124,VT_124-1,1966,rain_may,33,mm
+VT_124,VT_124-1,1966,cattle,0,individuals
+VT_124,VT_124-1,1966,area_gra,0,ha
+VT_124,VT_124-1,1966,fox,2586.74769,individuals shot in Denmark
+VT_124,VT_124-1,1967,temp,8.1,degC
+VT_124,VT_124-1,1967,rain_feb,56,mm
+VT_124,VT_124-1,1967,rain_mar,55,mm
+VT_124,VT_124-1,1967,rain_apr,52,mm
+VT_124,VT_124-1,1967,rain_may,71,mm
+VT_124,VT_124-1,1967,cattle,0,individuals
+VT_124,VT_124-1,1967,area_gra,0,ha
+VT_124,VT_124-1,1967,fox,2552.953202,individuals shot in Denmark
+VT_124,VT_124-1,1968,temp,11.5,degC
+VT_124,VT_124-1,1968,rain_feb,20,mm
+VT_124,VT_124-1,1968,rain_mar,46,mm
+VT_124,VT_124-1,1968,rain_apr,50,mm
+VT_124,VT_124-1,1968,rain_may,68,mm
+VT_124,VT_124-1,1968,cattle,0,individuals
+VT_124,VT_124-1,1968,area_gra,0,ha
+VT_124,VT_124-1,1968,fox,2830.426155,individuals shot in Denmark
+VT_124,VT_124-1,1969,temp,9.3,degC
+VT_124,VT_124-1,1969,rain_feb,46,mm
+VT_124,VT_124-1,1969,rain_mar,7,mm
+VT_124,VT_124-1,1969,rain_apr,51,mm
+VT_124,VT_124-1,1969,rain_may,110,mm
+VT_124,VT_124-1,1969,cattle,0,individuals
+VT_124,VT_124-1,1969,area_gra,0,ha
+VT_124,VT_124-1,1969,fox,2691.896302,individuals shot in Denmark
+VT_124,VT_124-1,1970,temp,6.1,degC
+VT_124,VT_124-1,1970,rain_feb,64,mm
+VT_124,VT_124-1,1970,rain_mar,91,mm
+VT_124,VT_124-1,1970,rain_apr,84,mm
+VT_124,VT_124-1,1970,rain_may,18,mm
+VT_124,VT_124-1,1970,cattle,0,individuals
+VT_124,VT_124-1,1970,area_gra,0,ha
+VT_124,VT_124-1,1970,fox,2467.227237,individuals shot in Denmark
+VT_124,VT_124-1,1971,temp,8.3,degC
+VT_124,VT_124-1,1971,rain_feb,39,mm
+VT_124,VT_124-1,1971,rain_mar,39,mm
+VT_124,VT_124-1,1971,rain_apr,17,mm
+VT_124,VT_124-1,1971,rain_may,54,mm
+VT_124,VT_124-1,1971,cattle,0,individuals
+VT_124,VT_124-1,1971,area_gra,0,ha
+VT_124,VT_124-1,1971,fox,2579.125564,individuals shot in Denmark
+VT_124,VT_124-1,1972,temp,8.7,degC
+VT_124,VT_124-1,1972,rain_feb,15,mm
+VT_124,VT_124-1,1972,rain_mar,45,mm
+VT_124,VT_124-1,1972,rain_apr,71,mm
+VT_124,VT_124-1,1972,rain_may,54,mm
+VT_124,VT_124-1,1972,cattle,40,individuals
+VT_124,VT_124-1,1972,area_gra,92,ha
+VT_124,VT_124-1,1972,fox,2450.972823,individuals shot in Denmark
+VT_124,VT_124-1,1973,temp,8.5,degC
+VT_124,VT_124-1,1973,rain_feb,45,mm
+VT_124,VT_124-1,1973,rain_mar,27,mm
+VT_124,VT_124-1,1973,rain_apr,35,mm
+VT_124,VT_124-1,1973,rain_may,44,mm
+VT_124,VT_124-1,1973,cattle,75,individuals
+VT_124,VT_124-1,1973,area_gra,100,ha
+VT_124,VT_124-1,1973,fox,2291,individuals shot in Denmark
+VT_124,VT_124-1,1974,temp,12.8,degC
+VT_124,VT_124-1,1974,rain_feb,45,mm
+VT_124,VT_124-1,1974,rain_mar,10,mm
+VT_124,VT_124-1,1974,rain_apr,0,mm
+VT_124,VT_124-1,1974,rain_may,22,mm
+VT_124,VT_124-1,1974,cattle,110,individuals
+VT_124,VT_124-1,1974,area_gra,100,ha
+VT_124,VT_124-1,1974,fox,2271,individuals shot in Denmark
+VT_124,VT_124-1,1975,temp,7.9,degC
+VT_124,VT_124-1,1975,rain_feb,12,mm
+VT_124,VT_124-1,1975,rain_mar,43,mm
+VT_124,VT_124-1,1975,rain_apr,70,mm
+VT_124,VT_124-1,1975,rain_may,33,mm
+VT_124,VT_124-1,1975,cattle,160,individuals
+VT_124,VT_124-1,1975,area_gra,115,ha
+VT_124,VT_124-1,1975,fox,2597,individuals shot in Denmark
+VT_124,VT_124-1,1976,temp,8.3,degC
+VT_124,VT_124-1,1976,rain_feb,19,mm
+VT_124,VT_124-1,1976,rain_mar,20,mm
+VT_124,VT_124-1,1976,rain_apr,28,mm
+VT_124,VT_124-1,1976,rain_may,45,mm
+VT_124,VT_124-1,1976,cattle,306,individuals
+VT_124,VT_124-1,1976,area_gra,500,ha
+VT_124,VT_124-1,1976,fox,2298,individuals shot in Denmark
+VT_124,VT_124-1,1977,temp,6.9,degC
+VT_124,VT_124-1,1977,rain_feb,122,mm
+VT_124,VT_124-1,1977,rain_mar,78,mm
+VT_124,VT_124-1,1977,rain_apr,86,mm
+VT_124,VT_124-1,1977,rain_may,24,mm
+VT_124,VT_124-1,1977,cattle,498,individuals
+VT_124,VT_124-1,1977,area_gra,515,ha
+VT_124,VT_124-1,1977,fox,2400,individuals shot in Denmark
+VT_124,VT_124-1,1978,temp,8.9,degC
+VT_124,VT_124-1,1978,rain_feb,56,mm
+VT_124,VT_124-1,1978,rain_mar,130,mm
+VT_124,VT_124-1,1978,rain_apr,29,mm
+VT_124,VT_124-1,1978,rain_may,29,mm
+VT_124,VT_124-1,1978,cattle,500,individuals
+VT_124,VT_124-1,1978,area_gra,515,ha
+VT_124,VT_124-1,1978,fox,2360,individuals shot in Denmark
+VT_124,VT_124-1,1979,temp,7.6,degC
+VT_124,VT_124-1,1979,rain_feb,15,mm
+VT_124,VT_124-1,1979,rain_mar,82,mm
+VT_124,VT_124-1,1979,rain_apr,81,mm
+VT_124,VT_124-1,1979,rain_may,70,mm
+VT_124,VT_124-1,1979,cattle,537,individuals
+VT_124,VT_124-1,1979,area_gra,515,ha
+VT_124,VT_124-1,1979,fox,2489,individuals shot in Denmark
+VT_124,VT_124-1,1980,temp,10.2,degC
+VT_124,VT_124-1,1980,rain_feb,48,mm
+VT_124,VT_124-1,1980,rain_mar,35,mm
+VT_124,VT_124-1,1980,rain_apr,34,mm
+VT_124,VT_124-1,1980,rain_may,13,mm
+VT_124,VT_124-1,1980,cattle,503,individuals
+VT_124,VT_124-1,1980,area_gra,515,ha
+VT_124,VT_124-1,1980,fox,2362,individuals shot in Denmark
+VT_124,VT_124-1,1981,temp,9,degC
+VT_124,VT_124-1,1981,rain_feb,35,mm
+VT_124,VT_124-1,1981,rain_mar,108,mm
+VT_124,VT_124-1,1981,rain_apr,13,mm
+VT_124,VT_124-1,1981,rain_may,81,mm
+VT_124,VT_124-1,1981,cattle,569,individuals
+VT_124,VT_124-1,1981,area_gra,515,ha
+VT_124,VT_124-1,1981,fox,2173,individuals shot in Denmark
+VT_124,VT_124-1,1982,temp,9.3,degC
+VT_124,VT_124-1,1982,rain_feb,30,mm
+VT_124,VT_124-1,1982,rain_mar,66,mm
+VT_124,VT_124-1,1982,rain_apr,17,mm
+VT_124,VT_124-1,1982,rain_may,48,mm
+VT_124,VT_124-1,1982,cattle,593,individuals
+VT_124,VT_124-1,1982,area_gra,515,ha
+VT_124,VT_124-1,1982,fox,2229,individuals shot in Denmark
+VT_124,VT_124-1,1983,temp,9.2,degC
+VT_124,VT_124-1,1983,rain_feb,29,mm
+VT_124,VT_124-1,1983,rain_mar,88,mm
+VT_124,VT_124-1,1983,rain_apr,63,mm
+VT_124,VT_124-1,1983,rain_may,230,mm
+VT_124,VT_124-1,1983,cattle,640,individuals
+VT_124,VT_124-1,1983,area_gra,515,ha
+VT_124,VT_124-1,1983,fox,2281,individuals shot in Denmark
+VT_124,VT_124-1,1984,temp,8.4,degC
+VT_124,VT_124-1,1984,rain_feb,36,mm
+VT_124,VT_124-1,1984,rain_mar,54,mm
+VT_124,VT_124-1,1984,rain_apr,22,mm
+VT_124,VT_124-1,1984,rain_may,31,mm
+VT_124,VT_124-1,1984,cattle,242,individuals
+VT_124,VT_124-1,1984,area_gra,515,ha
+VT_124,VT_124-1,1984,fox,2307,individuals shot in Denmark
+VT_124,VT_124-1,1985,temp,7.4,degC
+VT_124,VT_124-1,1985,rain_feb,28,mm
+VT_124,VT_124-1,1985,rain_mar,44,mm
+VT_124,VT_124-1,1985,rain_apr,61,mm
+VT_124,VT_124-1,1985,rain_may,8,mm
+VT_124,VT_124-1,1985,cattle,440,individuals
+VT_124,VT_124-1,1985,area_gra,515,ha
+VT_124,VT_124-1,1985,fox,2127,individuals shot in Denmark
+VT_124,VT_124-1,1986,temp,7.9,degC
+VT_124,VT_124-1,1986,rain_feb,5,mm
+VT_124,VT_124-1,1986,rain_mar,64,mm
+VT_124,VT_124-1,1986,rain_apr,26,mm
+VT_124,VT_124-1,1986,rain_may,44,mm
+VT_124,VT_124-1,1986,cattle,299,individuals
+VT_124,VT_124-1,1986,area_gra,515,ha
+VT_124,VT_124-1,1986,fox,2226,individuals shot in Denmark
+VT_124,VT_124-1,1987,temp,9,degC
+VT_124,VT_124-1,1987,rain_feb,40,mm
+VT_124,VT_124-1,1987,rain_mar,59,mm
+VT_124,VT_124-1,1987,rain_apr,27,mm
+VT_124,VT_124-1,1987,rain_may,24,mm
+VT_124,VT_124-1,1987,cattle,437,individuals
+VT_124,VT_124-1,1987,area_gra,515,ha
+VT_124,VT_124-1,1987,fox,2206,individuals shot in Denmark
+VT_124,VT_124-1,1988,temp,7.8,degC
+VT_124,VT_124-1,1988,rain_feb,77,mm
+VT_124,VT_124-1,1988,rain_mar,89,mm
+VT_124,VT_124-1,1988,rain_apr,27,mm
+VT_124,VT_124-1,1988,rain_may,19,mm
+VT_124,VT_124-1,1988,cattle,408,individuals
+VT_124,VT_124-1,1988,area_gra,515,ha
+VT_124,VT_124-1,1988,fox,2245,individuals shot in Denmark
+VT_124,VT_124-1,1989,temp,9,degC
+VT_124,VT_124-1,1989,rain_feb,67,mm
+VT_124,VT_124-1,1989,rain_mar,88,mm
+VT_124,VT_124-1,1989,rain_apr,41,mm
+VT_124,VT_124-1,1989,rain_may,38,mm
+VT_124,VT_124-1,1989,cattle,413,individuals
+VT_124,VT_124-1,1989,area_gra,515,ha
+VT_124,VT_124-1,1989,fox,2209,individuals shot in Denmark
+VT_124,VT_124-1,1990,temp,11.4,degC
+VT_124,VT_124-1,1990,rain_feb,123,mm
+VT_124,VT_124-1,1990,rain_mar,23,mm
+VT_124,VT_124-1,1990,rain_apr,31,mm
+VT_124,VT_124-1,1990,rain_may,15,mm
+VT_124,VT_124-1,1990,cattle,486,individuals
+VT_124,VT_124-1,1990,area_gra,515,ha
+VT_124,VT_124-1,1990,fox,1636,individuals shot in Denmark
+VT_124,VT_124-1,1991,temp,10.2,degC
+VT_124,VT_124-1,1991,rain_feb,34,mm
+VT_124,VT_124-1,1991,rain_mar,45,mm
+VT_124,VT_124-1,1991,rain_apr,42,mm
+VT_124,VT_124-1,1991,rain_may,5,mm
+VT_124,VT_124-1,1991,cattle,503,individuals
+VT_124,VT_124-1,1991,area_gra,515,ha
+VT_124,VT_124-1,1991,fox,907,individuals shot in Denmark
+VT_124,VT_124-1,1992,temp,8.4,degC
+VT_124,VT_124-1,1992,rain_feb,42,mm
+VT_124,VT_124-1,1992,rain_mar,84,mm
+VT_124,VT_124-1,1992,rain_apr,61,mm
+VT_124,VT_124-1,1992,rain_may,40,mm
+VT_124,VT_124-1,1992,cattle,480,individuals
+VT_124,VT_124-1,1992,area_gra,515,ha
+VT_124,VT_124-1,1992,fox,847,individuals shot in Denmark
+VT_124,VT_124-1,1993,temp,11.3,degC
+VT_124,VT_124-1,1993,rain_feb,29,mm
+VT_124,VT_124-1,1993,rain_mar,23,mm
+VT_124,VT_124-1,1993,rain_apr,33,mm
+VT_124,VT_124-1,1993,rain_may,29,mm
+VT_124,VT_124-1,1993,cattle,420,individuals
+VT_124,VT_124-1,1993,area_gra,515,ha
+VT_124,VT_124-1,1993,fox,924,individuals shot in Denmark
+VT_124,VT_124-1,1994,temp,10.7,degC
+VT_124,VT_124-1,1994,rain_feb,45,mm
+VT_124,VT_124-1,1994,rain_mar,92,mm
+VT_124,VT_124-1,1994,rain_apr,38,mm
+VT_124,VT_124-1,1994,rain_may,20,mm
+VT_124,VT_124-1,1994,cattle,484,individuals
+VT_124,VT_124-1,1994,area_gra,515,ha
+VT_124,VT_124-1,1994,fox,1155,individuals shot in Denmark
+VT_124,VT_124-1,1995,temp,9.1,degC
+VT_124,VT_124-1,1995,rain_feb,99,mm
+VT_124,VT_124-1,1995,rain_mar,68,mm
+VT_124,VT_124-1,1995,rain_apr,31,mm
+VT_124,VT_124-1,1995,rain_may,39,mm
+VT_124,VT_124-1,1995,cattle,369,individuals
+VT_124,VT_124-1,1995,area_gra,515,ha
+VT_124,VT_124-1,1995,fox,1451,individuals shot in Denmark
+VT_124,VT_124-1,1996,temp,10.5,degC
+VT_124,VT_124-1,1996,rain_feb,36,mm
+VT_124,VT_124-1,1996,rain_mar,5,mm
+VT_124,VT_124-1,1996,rain_apr,12,mm
+VT_124,VT_124-1,1996,rain_may,55,mm
+VT_124,VT_124-1,1996,cattle,515,individuals
+VT_124,VT_124-1,1996,area_gra,515,ha
+VT_124,VT_124-1,1996,fox,1741,individuals shot in Denmark
+VT_124,VT_124-1,1997,temp,8.7,degC
+VT_124,VT_124-1,1997,rain_feb,106,mm
+VT_124,VT_124-1,1997,rain_mar,39,mm
+VT_124,VT_124-1,1997,rain_apr,49,mm
+VT_124,VT_124-1,1997,rain_may,36,mm
+VT_124,VT_124-1,1997,cattle,500,individuals
+VT_124,VT_124-1,1997,area_gra,515,ha
+VT_124,VT_124-1,1997,fox,1742,individuals shot in Denmark
+VT_124,VT_124-1,1998,temp,9.5,degC
+VT_124,VT_124-1,1998,rain_feb,57,mm
+VT_124,VT_124-1,1998,rain_mar,65,mm
+VT_124,VT_124-1,1998,rain_apr,56,mm
+VT_124,VT_124-1,1998,rain_may,30,mm
+VT_124,VT_124-1,1998,cattle,521,individuals
+VT_124,VT_124-1,1998,area_gra,515,ha
+VT_124,VT_124-1,1998,fox,1918,individuals shot in Denmark
+VT_124,VT_124-1,1999,temp,11.3,degC
+VT_124,VT_124-1,1999,rain_feb,49,mm
+VT_124,VT_124-1,1999,rain_mar,104,mm
+VT_124,VT_124-1,1999,rain_apr,59,mm
+VT_124,VT_124-1,1999,rain_may,52,mm
+VT_124,VT_124-1,1999,cattle,407,individuals
+VT_124,VT_124-1,1999,area_gra,515,ha
+VT_124,VT_124-1,1999,fox,1804,individuals shot in Denmark
+VT_124,VT_124-1,2000,temp,11.5,degC
+VT_124,VT_124-1,2000,rain_feb,80,mm
+VT_124,VT_124-1,2000,rain_mar,60,mm
+VT_124,VT_124-1,2000,rain_apr,43,mm
+VT_124,VT_124-1,2000,rain_may,65,mm
+VT_124,VT_124-1,2000,cattle,500,individuals
+VT_124,VT_124-1,2000,area_gra,515,ha
+VT_124,VT_124-1,2000,fox,1798,individuals shot in Denmark
+VT_124,VT_124-1,2001,temp,9.1,degC
+VT_124,VT_124-1,2001,rain_feb,30,mm
+VT_124,VT_124-1,2001,rain_mar,46,mm
+VT_124,VT_124-1,2001,rain_apr,84,mm
+VT_124,VT_124-1,2001,rain_may,43,mm
+VT_124,VT_124-1,2001,cattle,516,individuals
+VT_124,VT_124-1,2001,area_gra,515,ha
+VT_124,VT_124-1,2001,fox,1693,individuals shot in Denmark
+VT_124,VT_124-1,2002,temp,11.4,degC
+VT_124,VT_124-1,2002,rain_feb,116,mm
+VT_124,VT_124-1,2002,rain_mar,35,mm
+VT_124,VT_124-1,2002,rain_apr,16,mm
+VT_124,VT_124-1,2002,rain_may,62,mm
+VT_124,VT_124-1,2002,cattle,458,individuals
+VT_124,VT_124-1,2002,area_gra,515,ha
+VT_124,VT_124-1,2002,fox,1619,individuals shot in Denmark
+VT_124,VT_124-1,2003,temp,12.3,degC
+VT_124,VT_124-1,2003,rain_feb,27,mm
+VT_124,VT_124-1,2003,rain_mar,21,mm
+VT_124,VT_124-1,2003,rain_apr,53,mm
+VT_124,VT_124-1,2003,rain_may,105,mm
+VT_124,VT_124-1,2003,cattle,504,individuals
+VT_124,VT_124-1,2003,area_gra,515,ha
+VT_124,VT_124-1,2003,fox,1670,individuals shot in Denmark
+VT_124,VT_124-1,2004,temp,11.1,degC
+VT_124,VT_124-1,2004,rain_feb,51,mm
+VT_124,VT_124-1,2004,rain_mar,63,mm
+VT_124,VT_124-1,2004,rain_apr,58,mm
+VT_124,VT_124-1,2004,rain_may,9,mm
+VT_124,VT_124-1,2004,cattle,492,individuals
+VT_124,VT_124-1,2004,area_gra,471,ha
+VT_124,VT_124-1,2004,fox,1437,individuals shot in Denmark
+VT_124,VT_124-1,2005,temp,12.1,degC
+VT_124,VT_124-1,2005,rain_feb,37,mm
+VT_124,VT_124-1,2005,rain_mar,39,mm
+VT_124,VT_124-1,2005,rain_apr,17,mm
+VT_124,VT_124-1,2005,rain_may,61,mm
+VT_124,VT_124-1,2005,cattle,498,individuals
+VT_124,VT_124-1,2005,area_gra,512,ha
+VT_124,VT_124-1,2005,fox,1143,individuals shot in Denmark
+VT_124,VT_124-1,2006,temp,14.8,degC
+VT_124,VT_124-1,2006,rain_feb,59,mm
+VT_124,VT_124-1,2006,rain_mar,47,mm
+VT_124,VT_124-1,2006,rain_apr,53,mm
+VT_124,VT_124-1,2006,rain_may,66,mm
+VT_124,VT_124-1,2006,cattle,561,individuals
+VT_124,VT_124-1,2006,area_gra,512,ha
+VT_124,VT_124-1,2006,fox,2599,individuals shot in Denmark
+VT_124,VT_124-1,2007,temp,13.2,degC
+VT_124,VT_124-1,2007,rain_feb,91,mm
+VT_124,VT_124-1,2007,rain_mar,38,mm
+VT_124,VT_124-1,2007,rain_apr,17,mm
+VT_124,VT_124-1,2007,rain_may,72,mm
+VT_124,VT_124-1,2007,cattle,504,individuals
+VT_124,VT_124-1,2007,area_gra,551,ha
+VT_124,VT_124-1,2007,fox,2612,individuals shot in Denmark
+VT_124,VT_124-1,2008,temp,11.7,degC
+VT_124,VT_124-1,2008,rain_feb,40,mm
+VT_124,VT_124-1,2008,rain_mar,98,mm
+VT_124,VT_124-1,2008,rain_apr,34,mm
+VT_124,VT_124-1,2008,rain_may,5,mm
+VT_124,VT_124-1,2008,cattle,508,individuals
+VT_124,VT_124-1,2008,area_gra,551,ha
+VT_124,VT_124-1,2008,fox,2901,individuals shot in Denmark
+VT_124,VT_124-1,2009,temp,14.4,degC
+VT_124,VT_124-1,2009,rain_feb,34,mm
+VT_124,VT_124-1,2009,rain_mar,57,mm
+VT_124,VT_124-1,2009,rain_apr,11,mm
+VT_124,VT_124-1,2009,rain_may,40,mm
+VT_124,VT_124-1,2009,cattle,544,individuals
+VT_124,VT_124-1,2009,area_gra,551,ha
+VT_124,VT_124-1,2009,fox,2902,individuals shot in Denmark
+VT_124,VT_124-1,2010,temp,9.2,degC
+VT_124,VT_124-1,2010,rain_feb,41,mm
+VT_124,VT_124-1,2010,rain_mar,33,mm
+VT_124,VT_124-1,2010,rain_apr,27,mm
+VT_124,VT_124-1,2010,rain_may,64,mm
+VT_124,VT_124-1,2010,cattle,449,individuals
+VT_124,VT_124-1,2010,area_gra,551,ha
+VT_124,VT_124-1,2010,fox,2600,individuals shot in Denmark
+VT_124,VT_124-1,2011,temp,13.3,degC
+VT_124,VT_124-1,2011,rain_feb,71,mm
+VT_124,VT_124-1,2011,rain_mar,30,mm
+VT_124,VT_124-1,2011,rain_apr,28,mm
+VT_124,VT_124-1,2011,rain_may,46,mm
+VT_124,VT_124-1,2011,cattle,460,individuals
+VT_124,VT_124-1,2011,area_gra,551,ha
+VT_124,VT_124-1,2011,fox,2574,individuals shot in Denmark
+VT_124,VT_124-1,2012,temp,9.6,degC
+VT_124,VT_124-1,2012,rain_feb,32,mm
+VT_124,VT_124-1,2012,rain_mar,18,mm
+VT_124,VT_124-1,2012,rain_apr,72,mm
+VT_124,VT_124-1,2012,rain_may,66,mm
+VT_124,VT_124-1,2012,cattle,489,individuals
+VT_124,VT_124-1,2012,area_gra,551,ha
+VT_124,VT_124-1,2012,fox,1553,individuals shot in Denmark
+VT_124,VT_124-1,2013,temp,9.3,degC
+VT_124,VT_124-1,2013,rain_feb,21,mm
+VT_124,VT_124-1,2013,rain_mar,5,mm
+VT_124,VT_124-1,2013,rain_apr,27,mm
+VT_124,VT_124-1,2013,rain_may,51,mm
+VT_124,VT_124-1,2013,cattle,521,individuals
+VT_124,VT_124-1,2013,area_gra,551,ha
+VT_124,VT_124-1,2013,fox,1517,individuals shot in Denmark
+VT_124,VT_124-1,2014,temp,12.9,degC
+VT_124,VT_124-1,2014,rain_feb,76,mm
+VT_124,VT_124-1,2014,rain_mar,28,mm
+VT_124,VT_124-1,2014,rain_apr,43,mm
+VT_124,VT_124-1,2014,rain_may,36,mm
+VT_124,VT_124-1,2014,cattle,511,individuals
+VT_124,VT_124-1,2014,area_gra,551,ha
+VT_124,VT_124-1,2014,fox,2085,individuals shot in Denmark
+VT_124,VT_124-2,1978,rain_feb,55.7,mm
+VT_124,VT_124-2,1978,rain_mar,129.7,mm
+VT_124,VT_124-2,1978,rain_apr,28.6,mm
+VT_124,VT_124-2,1978,rain_may,29.3,mm
+VT_124,VT_124-2,1978,rain_feb_may,243.3,mm
+VT_124,VT_124-2,1978,cattle,500,individuals
+VT_124,VT_124-2,1978,area_gra,833.3333333,ha
+VT_124,VT_124-2,1978,fox,1092,individuals shot in Denmark
+VT_124,VT_124-2,1979,rain_feb,14.8,mm
+VT_124,VT_124-2,1979,rain_mar,82.4,mm
+VT_124,VT_124-2,1979,rain_apr,81.4,mm
+VT_124,VT_124-2,1979,rain_may,69.7,mm
+VT_124,VT_124-2,1979,rain_feb_may,248.3,mm
+VT_124,VT_124-2,1979,cattle,416,individuals
+VT_124,VT_124-2,1979,area_gra,832,ha
+VT_124,VT_124-2,1979,fox,1206,individuals shot in Denmark
+VT_124,VT_124-2,1980,rain_feb,47.9,mm
+VT_124,VT_124-2,1980,rain_mar,35,mm
+VT_124,VT_124-2,1980,rain_apr,33.9,mm
+VT_124,VT_124-2,1980,rain_may,12.9,mm
+VT_124,VT_124-2,1980,rain_feb_may,129.7,mm
+VT_124,VT_124-2,1980,cattle,600,individuals
+VT_124,VT_124-2,1980,area_gra,857.1428571,ha
+VT_124,VT_124-2,1980,fox,1017,individuals shot in Denmark
+VT_124,VT_124-2,1981,rain_feb,35.1,mm
+VT_124,VT_124-2,1981,rain_mar,107.9,mm
+VT_124,VT_124-2,1981,rain_apr,12.6,mm
+VT_124,VT_124-2,1981,rain_may,81.3,mm
+VT_124,VT_124-2,1981,rain_feb_may,236.9,mm
+VT_124,VT_124-2,1981,cattle,500,individuals
+VT_124,VT_124-2,1981,area_gra,833.3333333,ha
+VT_124,VT_124-2,1981,fox,995,individuals shot in Denmark
+VT_124,VT_124-2,1982,rain_feb,30.3,mm
+VT_124,VT_124-2,1982,rain_mar,66,mm
+VT_124,VT_124-2,1982,rain_apr,17.1,mm
+VT_124,VT_124-2,1982,rain_may,48.2,mm
+VT_124,VT_124-2,1982,rain_feb_may,161.6,mm
+VT_124,VT_124-2,1982,cattle,375,individuals
+VT_124,VT_124-2,1982,area_gra,750,ha
+VT_124,VT_124-2,1982,fox,943,individuals shot in Denmark
+VT_124,VT_124-2,1983,rain_feb,28.9,mm
+VT_124,VT_124-2,1983,rain_mar,88.4,mm
+VT_124,VT_124-2,1983,rain_apr,62.6,mm
+VT_124,VT_124-2,1983,rain_may,230,mm
+VT_124,VT_124-2,1983,rain_feb_may,409.9,mm
+VT_124,VT_124-2,1983,cattle,222,individuals
+VT_124,VT_124-2,1983,area_gra,740,ha
+VT_124,VT_124-2,1983,fox,1027,individuals shot in Denmark
+VT_124,VT_124-2,1984,rain_feb,35.6,mm
+VT_124,VT_124-2,1984,rain_mar,54.1,mm
+VT_124,VT_124-2,1984,rain_apr,21.9,mm
+VT_124,VT_124-2,1984,rain_may,31.2,mm
+VT_124,VT_124-2,1984,rain_feb_may,142.8,mm
+VT_124,VT_124-2,1984,cattle,353,individuals
+VT_124,VT_124-2,1984,area_gra,882.5,ha
+VT_124,VT_124-2,1984,fox,1003,individuals shot in Denmark
+VT_124,VT_124-2,1985,rain_feb,27.6,mm
+VT_124,VT_124-2,1985,rain_mar,43.7,mm
+VT_124,VT_124-2,1985,rain_apr,60.9,mm
+VT_124,VT_124-2,1985,rain_may,8.4,mm
+VT_124,VT_124-2,1985,rain_feb_may,140.6,mm
+VT_124,VT_124-2,1985,cattle,380,individuals
+VT_124,VT_124-2,1985,area_gra,760,ha
+VT_124,VT_124-2,1985,fox,997,individuals shot in Denmark
+VT_124,VT_124-2,1986,rain_feb,4.6,mm
+VT_124,VT_124-2,1986,rain_mar,63.9,mm
+VT_124,VT_124-2,1986,rain_apr,26,mm
+VT_124,VT_124-2,1986,rain_may,43.7,mm
+VT_124,VT_124-2,1986,rain_feb_may,138.2,mm
+VT_124,VT_124-2,1986,cattle,300,individuals
+VT_124,VT_124-2,1986,area_gra,750,ha
+VT_124,VT_124-2,1986,fox,1052,individuals shot in Denmark
+VT_124,VT_124-2,1987,rain_feb,39.7,mm
+VT_124,VT_124-2,1987,rain_mar,59.2,mm
+VT_124,VT_124-2,1987,rain_apr,26.9,mm
+VT_124,VT_124-2,1987,rain_may,24.1,mm
+VT_124,VT_124-2,1987,rain_feb_may,149.9,mm
+VT_124,VT_124-2,1987,cattle,254,individuals
+VT_124,VT_124-2,1987,area_gra,846.6666667,ha
+VT_124,VT_124-2,1987,fox,984,individuals shot in Denmark
+VT_124,VT_124-2,1988,rain_feb,76.5,mm
+VT_124,VT_124-2,1988,rain_mar,88.5,mm
+VT_124,VT_124-2,1988,rain_apr,27.1,mm
+VT_124,VT_124-2,1988,rain_may,19,mm
+VT_124,VT_124-2,1988,rain_feb_may,211.1,mm
+VT_124,VT_124-2,1988,cattle,700,individuals
+VT_124,VT_124-2,1988,area_gra,875,ha
+VT_124,VT_124-2,1988,fox,958,individuals shot in Denmark
+VT_124,VT_124-2,1989,rain_feb,67.1,mm
+VT_124,VT_124-2,1989,rain_mar,87.7,mm
+VT_124,VT_124-2,1989,rain_apr,41.1,mm
+VT_124,VT_124-2,1989,rain_may,37.8,mm
+VT_124,VT_124-2,1989,rain_feb_may,233.7,mm
+VT_124,VT_124-2,1989,cattle,170,individuals
+VT_124,VT_124-2,1989,area_gra,850,ha
+VT_124,VT_124-2,1989,fox,1134,individuals shot in Denmark
+VT_124,VT_124-2,1990,rain_feb,122.8,mm
+VT_124,VT_124-2,1990,rain_mar,23.4,mm
+VT_124,VT_124-2,1990,rain_apr,30.8,mm
+VT_124,VT_124-2,1990,rain_may,14.5,mm
+VT_124,VT_124-2,1990,rain_feb_may,191.5,mm
+VT_124,VT_124-2,1990,cattle,160,individuals
+VT_124,VT_124-2,1990,area_gra,800,ha
+VT_124,VT_124-2,1990,fox,1087,individuals shot in Denmark
+VT_124,VT_124-2,1991,rain_feb,34.1,mm
+VT_124,VT_124-2,1991,rain_mar,45.3,mm
+VT_124,VT_124-2,1991,rain_apr,42.3,mm
+VT_124,VT_124-2,1991,rain_may,5.3,mm
+VT_124,VT_124-2,1991,rain_feb_may,127,mm
+VT_124,VT_124-2,1991,cattle,351,individuals
+VT_124,VT_124-2,1991,area_gra,877.5,ha
+VT_124,VT_124-2,1991,fox,1010,individuals shot in Denmark
+VT_124,VT_124-2,1992,rain_feb,42.4,mm
+VT_124,VT_124-2,1992,rain_mar,83.9,mm
+VT_124,VT_124-2,1992,rain_apr,61,mm
+VT_124,VT_124-2,1992,rain_may,40.2,mm
+VT_124,VT_124-2,1992,rain_feb_may,227.5,mm
+VT_124,VT_124-2,1992,cattle,385,individuals
+VT_124,VT_124-2,1992,area_gra,770,ha
+VT_124,VT_124-2,1992,fox,1150,individuals shot in Denmark
+VT_124,VT_124-2,1993,rain_feb,29.3,mm
+VT_124,VT_124-2,1993,rain_mar,23.3,mm
+VT_124,VT_124-2,1993,rain_apr,33.3,mm
+VT_124,VT_124-2,1993,rain_may,29.3,mm
+VT_124,VT_124-2,1993,rain_feb_may,115.2,mm
+VT_124,VT_124-2,1993,cattle,340,individuals
+VT_124,VT_124-2,1993,area_gra,850,ha
+VT_124,VT_124-2,1993,fox,1251,individuals shot in Denmark
+VT_124,VT_124-2,1994,rain_feb,44.6,mm
+VT_124,VT_124-2,1994,rain_mar,92.1,mm
+VT_124,VT_124-2,1994,rain_apr,37.5,mm
+VT_124,VT_124-2,1994,rain_may,19.7,mm
+VT_124,VT_124-2,1994,rain_feb_may,193.9,mm
+VT_124,VT_124-2,1994,cattle,470,individuals
+VT_124,VT_124-2,1994,area_gra,783.3333333,ha
+VT_124,VT_124-2,1994,fox,1176,individuals shot in Denmark
+VT_124,VT_124-2,1995,rain_feb,98.9,mm
+VT_124,VT_124-2,1995,rain_mar,68.1,mm
+VT_124,VT_124-2,1995,rain_apr,31,mm
+VT_124,VT_124-2,1995,rain_may,39.1,mm
+VT_124,VT_124-2,1995,rain_feb_may,237.1,mm
+VT_124,VT_124-2,1995,cattle,467,individuals
+VT_124,VT_124-2,1995,area_gra,778.3333333,ha
+VT_124,VT_124-2,1995,fox,1164,individuals shot in Denmark
+VT_124,VT_124-2,1996,rain_feb,35.7,mm
+VT_124,VT_124-2,1996,rain_mar,4.5,mm
+VT_124,VT_124-2,1996,rain_apr,12,mm
+VT_124,VT_124-2,1996,rain_may,55.1,mm
+VT_124,VT_124-2,1996,rain_feb_may,107.3,mm
+VT_124,VT_124-2,1996,cattle,570,individuals
+VT_124,VT_124-2,1996,area_gra,712.5,ha
+VT_124,VT_124-2,1996,fox,1184,individuals shot in Denmark
+VT_124,VT_124-2,1997,rain_feb,106.2,mm
+VT_124,VT_124-2,1997,rain_mar,39.1,mm
+VT_124,VT_124-2,1997,rain_apr,48.5,mm
+VT_124,VT_124-2,1997,rain_may,36,mm
+VT_124,VT_124-2,1997,rain_feb_may,229.8,mm
+VT_124,VT_124-2,1997,cattle,585,individuals
+VT_124,VT_124-2,1997,area_gra,835.7142857,ha
+VT_124,VT_124-2,1997,fox,966,individuals shot in Denmark
+VT_124,VT_124-2,1998,rain_feb,56.6,mm
+VT_124,VT_124-2,1998,rain_mar,65.3,mm
+VT_124,VT_124-2,1998,rain_apr,55.8,mm
+VT_124,VT_124-2,1998,rain_may,30.4,mm
+VT_124,VT_124-2,1998,rain_feb_may,208.1,mm
+VT_124,VT_124-2,1998,cattle,475,individuals
+VT_124,VT_124-2,1998,area_gra,791.6666667,ha
+VT_124,VT_124-2,1998,fox,687,individuals shot in Denmark
+VT_124,VT_124-2,1999,rain_feb,48.9,mm
+VT_124,VT_124-2,1999,rain_mar,103.9,mm
+VT_124,VT_124-2,1999,rain_apr,59.4,mm
+VT_124,VT_124-2,1999,rain_may,51.8,mm
+VT_124,VT_124-2,1999,rain_feb_may,264,mm
+VT_124,VT_124-2,1999,cattle,427,individuals
+VT_124,VT_124-2,1999,area_gra,854,ha
+VT_124,VT_124-2,1999,fox,368,individuals shot in Denmark
+VT_124,VT_124-2,2000,rain_feb,79.9,mm
+VT_124,VT_124-2,2000,rain_mar,59.8,mm
+VT_124,VT_124-2,2000,rain_apr,43.4,mm
+VT_124,VT_124-2,2000,rain_may,64.7,mm
+VT_124,VT_124-2,2000,rain_feb_may,247.8,mm
+VT_124,VT_124-2,2000,cattle,478,individuals
+VT_124,VT_124-2,2000,area_gra,796.6666667,ha
+VT_124,VT_124-2,2000,fox,293,individuals shot in Denmark
+VT_124,VT_124-2,2001,rain_feb,29.6,mm
+VT_124,VT_124-2,2001,rain_mar,45.5,mm
+VT_124,VT_124-2,2001,rain_apr,84.4,mm
+VT_124,VT_124-2,2001,rain_may,43.1,mm
+VT_124,VT_124-2,2001,rain_feb_may,202.6,mm
+VT_124,VT_124-2,2001,cattle,512,individuals
+VT_124,VT_124-2,2001,area_gra,853.3333333,ha
+VT_124,VT_124-2,2001,fox,290,individuals shot in Denmark
+VT_124,VT_124-2,2002,rain_feb,115.7,mm
+VT_124,VT_124-2,2002,rain_mar,34.8,mm
+VT_124,VT_124-2,2002,rain_apr,16.3,mm
+VT_124,VT_124-2,2002,rain_may,62,mm
+VT_124,VT_124-2,2002,rain_feb_may,228.8,mm
+VT_124,VT_124-2,2002,cattle,460,individuals
+VT_124,VT_124-2,2002,area_gra,766.6666667,ha
+VT_124,VT_124-2,2002,fox,311,individuals shot in Denmark
+VT_124,VT_124-2,2003,rain_feb,27.1,mm
+VT_124,VT_124-2,2003,rain_mar,20.5,mm
+VT_124,VT_124-2,2003,rain_apr,52.9,mm
+VT_124,VT_124-2,2003,rain_may,105.2,mm
+VT_124,VT_124-2,2003,rain_feb_may,205.7,mm
+VT_124,VT_124-2,2003,cattle,445,individuals
+VT_124,VT_124-2,2003,area_gra,890,ha
+VT_124,VT_124-2,2003,fox,333,individuals shot in Denmark
+VT_124,VT_124-2,2004,rain_feb,51,mm
+VT_124,VT_124-2,2004,rain_mar,63.3,mm
+VT_124,VT_124-2,2004,rain_apr,57.5,mm
+VT_124,VT_124-2,2004,rain_may,8.5,mm
+VT_124,VT_124-2,2004,rain_feb_may,180.3,mm
+VT_124,VT_124-2,2004,cattle,,individuals
+VT_124,VT_124-2,2004,area_gra,,ha
+VT_124,VT_124-2,2004,fox,323,individuals shot in Denmark
+VT_124,VT_124-2,2005,rain_feb,36.6,mm
+VT_124,VT_124-2,2005,rain_mar,39,mm
+VT_124,VT_124-2,2005,rain_apr,17.4,mm
+VT_124,VT_124-2,2005,rain_may,60.6,mm
+VT_124,VT_124-2,2005,rain_feb_may,153.6,mm
+VT_124,VT_124-2,2005,cattle,,individuals
+VT_124,VT_124-2,2005,area_gra,,ha
+VT_124,VT_124-2,2005,fox,221,individuals shot in Denmark
+VT_124,VT_124-2,2006,rain_feb,58.6,mm
+VT_124,VT_124-2,2006,rain_mar,47.3,mm
+VT_124,VT_124-2,2006,rain_apr,52.9,mm
+VT_124,VT_124-2,2006,rain_may,65.6,mm
+VT_124,VT_124-2,2006,rain_feb_may,224.4,mm
+VT_124,VT_124-2,2006,cattle,,individuals
+VT_124,VT_124-2,2006,area_gra,,ha
+VT_124,VT_124-2,2006,fox,780,individuals shot in Denmark
+VT_124,VT_124-2,2007,rain_feb,91.4,mm
+VT_124,VT_124-2,2007,rain_mar,37.7,mm
+VT_124,VT_124-2,2007,rain_apr,16.5,mm
+VT_124,VT_124-2,2007,rain_may,71.9,mm
+VT_124,VT_124-2,2007,rain_feb_may,217.5,mm
+VT_124,VT_124-2,2007,cattle,298,individuals
+VT_124,VT_124-2,2007,area_gra,745,ha
+VT_124,VT_124-2,2007,fox,909,individuals shot in Denmark
+VT_124,VT_124-2,2008,rain_feb,40.2,mm
+VT_124,VT_124-2,2008,rain_mar,98.4,mm
+VT_124,VT_124-2,2008,rain_apr,33.7,mm
+VT_124,VT_124-2,2008,rain_may,5.4,mm
+VT_124,VT_124-2,2008,rain_feb_may,177.7,mm
+VT_124,VT_124-2,2008,cattle,304,individuals
+VT_124,VT_124-2,2008,area_gra,760,ha
+VT_124,VT_124-2,2008,fox,886,individuals shot in Denmark
+VT_124,VT_124-2,2009,rain_feb,34,mm
+VT_124,VT_124-2,2009,rain_mar,56.8,mm
+VT_124,VT_124-2,2009,rain_apr,10.7,mm
+VT_124,VT_124-2,2009,rain_may,39.8,mm
+VT_124,VT_124-2,2009,rain_feb_may,141.3,mm
+VT_124,VT_124-2,2009,cattle,344,individuals
+VT_124,VT_124-2,2009,area_gra,688,ha
+VT_124,VT_124-2,2009,fox,939,individuals shot in Denmark
+VT_124,VT_124-2,2010,rain_feb,41,mm
+VT_124,VT_124-2,2010,rain_mar,33,mm
+VT_124,VT_124-2,2010,rain_apr,27,mm
+VT_124,VT_124-2,2010,rain_may,64,mm
+VT_124,VT_124-2,2010,rain_feb_may,165,mm
+VT_124,VT_124-2,2010,cattle,451,individuals
+VT_124,VT_124-2,2010,area_gra,751.6666667,ha
+VT_124,VT_124-2,2010,fox,962,individuals shot in Denmark
+VT_124,VT_124-2,2011,rain_feb,70.9,mm
+VT_124,VT_124-2,2011,rain_mar,30.2,mm
+VT_124,VT_124-2,2011,rain_apr,28,mm
+VT_124,VT_124-2,2011,rain_may,46.1,mm
+VT_124,VT_124-2,2011,rain_feb_may,175.2,mm
+VT_124,VT_124-2,2011,cattle,340,individuals
+VT_124,VT_124-2,2011,area_gra,680,ha
+VT_124,VT_124-2,2011,fox,1042,individuals shot in Denmark
+VT_124,VT_124-2,2012,rain_feb,32,mm
+VT_124,VT_124-2,2012,rain_mar,18.3,mm
+VT_124,VT_124-2,2012,rain_apr,72.1,mm
+VT_124,VT_124-2,2012,rain_may,65.5,mm
+VT_124,VT_124-2,2012,rain_feb_may,187.9,mm
+VT_124,VT_124-2,2012,cattle,175,individuals
+VT_124,VT_124-2,2012,area_gra,875,ha
+VT_124,VT_124-2,2012,fox,1077,individuals shot in Denmark
+VT_124,VT_124-2,2013,rain_feb,20.9,mm
+VT_124,VT_124-2,2013,rain_mar,4.9,mm
+VT_124,VT_124-2,2013,rain_apr,26.7,mm
+VT_124,VT_124-2,2013,rain_may,51,mm
+VT_124,VT_124-2,2013,rain_feb_may,103.5,mm
+VT_124,VT_124-2,2013,cattle,320,individuals
+VT_124,VT_124-2,2013,area_gra,640,ha
+VT_124,VT_124-2,2013,fox,882,individuals shot in Denmark
+VT_124,VT_124-2,2014,rain_feb,75.8,mm
+VT_124,VT_124-2,2014,rain_mar,28,mm
+VT_124,VT_124-2,2014,rain_apr,43.1,mm
+VT_124,VT_124-2,2014,rain_may,36.4,mm
+VT_124,VT_124-2,2014,rain_feb_may,183.3,mm
+VT_124,VT_124-2,2014,cattle,370,individuals
+VT_124,VT_124-2,2014,area_gra,740,ha
+VT_124,VT_124-2,2014,fox,1024,individuals shot in Denmark
+VT_126,VT_126,1959,summer_temp,61.2,degF
+VT_126,VT_126,1959,spring_temp,43.9,degF
+VT_126,VT_126,1959,winter_temp,1.4,degF
+VT_126,VT_126,1959,may-august_prec,16.8,in
+VT_126,VT_126,1959,nao_station,-0.37,index
+VT_126,VT_126,1959,nao_annual,1.83,index
+VT_126,VT_126,1959,snow,,cm
+VT_126,VT_126,1960,summer_temp,60.7,degF
+VT_126,VT_126,1960,spring_temp,43.4,degF
+VT_126,VT_126,1960,winter_temp,8.5,degF
+VT_126,VT_126,1960,may-august_prec,12.1,in
+VT_126,VT_126,1960,nao_station,-1.54,index
+VT_126,VT_126,1960,nao_annual,-1.88,index
+VT_126,VT_126,1960,snow,,cm
+VT_126,VT_126,1961,summer_temp,61,degF
+VT_126,VT_126,1961,spring_temp,41.4,degF
+VT_126,VT_126,1961,winter_temp,9.8,degF
+VT_126,VT_126,1961,may-august_prec,8.9,in
+VT_126,VT_126,1961,nao_station,1.8,index
+VT_126,VT_126,1961,nao_annual,0.47,index
+VT_126,VT_126,1961,snow,,cm
+VT_126,VT_126,1962,summer_temp,57.9,degF
+VT_126,VT_126,1962,spring_temp,42.6,degF
+VT_126,VT_126,1962,winter_temp,2.2,degF
+VT_126,VT_126,1962,may-august_prec,16,in
+VT_126,VT_126,1962,nao_station,-2.38,index
+VT_126,VT_126,1962,nao_annual,-1.05,index
+VT_126,VT_126,1962,snow,,cm
+VT_126,VT_126,1963,summer_temp,60.7,degF
+VT_126,VT_126,1963,spring_temp,43.5,degF
+VT_126,VT_126,1963,winter_temp,-0.4,degF
+VT_126,VT_126,1963,may-august_prec,14.1,in
+VT_126,VT_126,1963,nao_station,-3.6,index
+VT_126,VT_126,1963,nao_annual,-2.16,index
+VT_126,VT_126,1963,snow,,cm
+VT_126,VT_126,1964,summer_temp,58.3,degF
+VT_126,VT_126,1964,spring_temp,45.8,degF
+VT_126,VT_126,1964,winter_temp,12.4,degF
+VT_126,VT_126,1964,may-august_prec,17.4,in
+VT_126,VT_126,1964,nao_station,-2.86,index
+VT_126,VT_126,1964,nao_annual,-1.04,index
+VT_126,VT_126,1964,snow,,cm
+VT_126,VT_126,1965,summer_temp,55.6,degF
+VT_126,VT_126,1965,spring_temp,43.7,degF
+VT_126,VT_126,1965,winter_temp,1.3,degF
+VT_126,VT_126,1965,may-august_prec,13.7,in
+VT_126,VT_126,1965,nao_station,-2.88,index
+VT_126,VT_126,1965,nao_annual,-1.77,index
+VT_126,VT_126,1965,snow,,cm
+VT_126,VT_126,1966,summer_temp,60.4,degF
+VT_126,VT_126,1966,spring_temp,39.2,degF
+VT_126,VT_126,1966,winter_temp,1.7,degF
+VT_126,VT_126,1966,may-august_prec,13.1,in
+VT_126,VT_126,1966,nao_station,-1.69,index
+VT_126,VT_126,1966,nao_annual,-2.54,index
+VT_126,VT_126,1966,snow,,cm
+VT_126,VT_126,1967,summer_temp,58.8,degF
+VT_126,VT_126,1967,spring_temp,39.9,degF
+VT_126,VT_126,1967,winter_temp,2.8,degF
+VT_126,VT_126,1967,may-august_prec,12.5,in
+VT_126,VT_126,1967,nao_station,1.28,index
+VT_126,VT_126,1967,nao_annual,1.67,index
+VT_126,VT_126,1967,snow,,cm
+VT_126,VT_126,1968,summer_temp,59.1,degF
+VT_126,VT_126,1968,spring_temp,43,degF
+VT_126,VT_126,1968,winter_temp,5.9,degF
+VT_126,VT_126,1968,may-august_prec,18.2,in
+VT_126,VT_126,1968,nao_station,-1.04,index
+VT_126,VT_126,1968,nao_annual,-2.97,index
+VT_126,VT_126,1968,snow,,cm
+VT_126,VT_126,1969,summer_temp,60.7,degF
+VT_126,VT_126,1969,spring_temp,45,degF
+VT_126,VT_126,1969,winter_temp,7.8,degF
+VT_126,VT_126,1969,may-august_prec,14.4,in
+VT_126,VT_126,1969,nao_station,-4.89,index
+VT_126,VT_126,1969,nao_annual,-2.58,index
+VT_126,VT_126,1969,snow,,cm
+VT_126,VT_126,1970,summer_temp,61.7,degF
+VT_126,VT_126,1970,spring_temp,41.2,degF
+VT_126,VT_126,1970,winter_temp,3.4,degF
+VT_126,VT_126,1970,may-august_prec,11.5,in
+VT_126,VT_126,1970,nao_station,-1.89,index
+VT_126,VT_126,1970,nao_annual,-1.08,index
+VT_126,VT_126,1970,snow,,cm
+VT_126,VT_126,1971,summer_temp,58.7,degF
+VT_126,VT_126,1971,spring_temp,42.5,degF
+VT_126,VT_126,1971,winter_temp,3.2,degF
+VT_126,VT_126,1971,may-august_prec,13.5,in
+VT_126,VT_126,1971,nao_station,-0.96,index
+VT_126,VT_126,1971,nao_annual,-0.08,index
+VT_126,VT_126,1971,snow,,cm
+VT_126,VT_126,1972,summer_temp,57.4,degF
+VT_126,VT_126,1972,spring_temp,44.1,degF
+VT_126,VT_126,1972,winter_temp,-0.1,degF
+VT_126,VT_126,1972,may-august_prec,16.1,in
+VT_126,VT_126,1972,nao_station,0.34,index
+VT_126,VT_126,1972,nao_annual,2.05,index
+VT_126,VT_126,1972,snow,,cm
+VT_126,VT_126,1973,summer_temp,60.2,degF
+VT_126,VT_126,1973,spring_temp,42.7,degF
+VT_126,VT_126,1973,winter_temp,10.9,degF
+VT_126,VT_126,1973,may-august_prec,17.2,in
+VT_126,VT_126,1973,nao_station,2.52,index
+VT_126,VT_126,1973,nao_annual,0.27,index
+VT_126,VT_126,1973,snow,,cm
+VT_126,VT_126,1974,summer_temp,58.1,degF
+VT_126,VT_126,1974,spring_temp,41.6,degF
+VT_126,VT_126,1974,winter_temp,5.7,degF
+VT_126,VT_126,1974,may-august_prec,15.9,in
+VT_126,VT_126,1974,nao_station,1.23,index
+VT_126,VT_126,1974,nao_annual,2.18,index
+VT_126,VT_126,1974,snow,19.7,cm
+VT_126,VT_126,1975,summer_temp,59.7,degF
+VT_126,VT_126,1975,spring_temp,42.8,degF
+VT_126,VT_126,1975,winter_temp,9.1,degF
+VT_126,VT_126,1975,may-august_prec,13.5,in
+VT_126,VT_126,1975,nao_station,1.63,index
+VT_126,VT_126,1975,nao_annual,0.01,index
+VT_126,VT_126,1975,snow,18.4,cm
+VT_126,VT_126,1976,summer_temp,60.9,degF
+VT_126,VT_126,1976,spring_temp,46,degF
+VT_126,VT_126,1976,winter_temp,10.5,degF
+VT_126,VT_126,1976,may-august_prec,10.9,in
+VT_126,VT_126,1976,nao_station,1.37,index
+VT_126,VT_126,1976,nao_annual,0.59,index
+VT_126,VT_126,1976,snow,21.1,cm
+VT_126,VT_126,1977,summer_temp,57.8,degF
+VT_126,VT_126,1977,spring_temp,50.6,degF
+VT_126,VT_126,1977,winter_temp,4.7,degF
+VT_126,VT_126,1977,may-august_prec,17.7,in
+VT_126,VT_126,1977,nao_station,-2.14,index
+VT_126,VT_126,1977,nao_annual,-2.08,index
+VT_126,VT_126,1977,snow,15.1,cm
+VT_126,VT_126,1978,summer_temp,60.3,degF
+VT_126,VT_126,1978,spring_temp,44.9,degF
+VT_126,VT_126,1978,winter_temp,3.3,degF
+VT_126,VT_126,1978,may-august_prec,18.4,in
+VT_126,VT_126,1978,nao_station,0.17,index
+VT_126,VT_126,1978,nao_annual,-0.42,index
+VT_126,VT_126,1978,snow,17.1,cm
+VT_126,VT_126,1979,summer_temp,59.5,degF
+VT_126,VT_126,1979,spring_temp,39.5,degF
+VT_126,VT_126,1979,winter_temp,-1.2,degF
+VT_126,VT_126,1979,may-august_prec,13.9,in
+VT_126,VT_126,1979,nao_station,-2.25,index
+VT_126,VT_126,1979,nao_annual,-0.23,index
+VT_126,VT_126,1979,snow,25.7,cm
+VT_126,VT_126,1980,summer_temp,60.1,degF
+VT_126,VT_126,1980,spring_temp,48,degF
+VT_126,VT_126,1980,winter_temp,7.2,degF
+VT_126,VT_126,1980,may-august_prec,12.9,in
+VT_126,VT_126,1980,nao_station,0.56,index
+VT_126,VT_126,1980,nao_annual,-1.58,index
+VT_126,VT_126,1980,snow,14.1,cm
+VT_126,VT_126,1981,summer_temp,60.3,degF
+VT_126,VT_126,1981,spring_temp,44.5,degF
+VT_126,VT_126,1981,winter_temp,11.7,degF
+VT_126,VT_126,1981,may-august_prec,13.3,in
+VT_126,VT_126,1981,nao_station,2.05,index
+VT_126,VT_126,1981,nao_annual,-0.55,index
+VT_126,VT_126,1981,snow,11.2,cm
+VT_126,VT_126,1982,summer_temp,59,degF
+VT_126,VT_126,1982,spring_temp,43.8,degF
+VT_126,VT_126,1982,winter_temp,0.4,degF
+VT_126,VT_126,1982,may-august_prec,16.1,in
+VT_126,VT_126,1982,nao_station,0.8,index
+VT_126,VT_126,1982,nao_annual,2.63,index
+VT_126,VT_126,1982,snow,21.2,cm
+VT_126,VT_126,1983,summer_temp,63.6,degF
+VT_126,VT_126,1983,spring_temp,41.1,degF
+VT_126,VT_126,1983,winter_temp,14.5,degF
+VT_126,VT_126,1983,may-august_prec,13.9,in
+VT_126,VT_126,1983,nao_station,3.42,index
+VT_126,VT_126,1983,nao_annual,0.38,index
+VT_126,VT_126,1983,snow,16.2,cm
+VT_126,VT_126,1984,summer_temp,60.1,degF
+VT_126,VT_126,1984,spring_temp,44.9,degF
+VT_126,VT_126,1984,winter_temp,12.5,degF
+VT_126,VT_126,1984,may-august_prec,13.5,in
+VT_126,VT_126,1984,nao_station,1.6,index
+VT_126,VT_126,1984,nao_annual,2.17,index
+VT_126,VT_126,1984,snow,12.8,cm
+VT_126,VT_126,1985,summer_temp,57.9,degF
+VT_126,VT_126,1985,spring_temp,47.1,degF
+VT_126,VT_126,1985,winter_temp,5.5,degF
+VT_126,VT_126,1985,may-august_prec,17.2,in
+VT_126,VT_126,1985,nao_station,-0.63,index
+VT_126,VT_126,1985,nao_annual,-3.09,index
+VT_126,VT_126,1985,snow,13.5,cm
+VT_126,VT_126,1986,summer_temp,58.4,degF
+VT_126,VT_126,1986,spring_temp,47.5,degF
+VT_126,VT_126,1986,winter_temp,9.8,degF
+VT_126,VT_126,1986,may-august_prec,16.1,in
+VT_126,VT_126,1986,nao_station,0.5,index
+VT_126,VT_126,1986,nao_annual,3.14,index
+VT_126,VT_126,1986,snow,23.1,cm
+VT_126,VT_126,1987,summer_temp,61.5,degF
+VT_126,VT_126,1987,spring_temp,49.2,degF
+VT_126,VT_126,1987,winter_temp,18,degF
+VT_126,VT_126,1987,may-august_prec,17.3,in
+VT_126,VT_126,1987,nao_station,-0.75,index
+VT_126,VT_126,1987,nao_annual,-3.01,index
+VT_126,VT_126,1987,snow,14.1,cm
+VT_126,VT_126,1988,summer_temp,62.1,degF
+VT_126,VT_126,1988,spring_temp,47.3,degF
+VT_126,VT_126,1988,winter_temp,3.1,degF
+VT_126,VT_126,1988,may-august_prec,19,in
+VT_126,VT_126,1988,nao_station,0.72,index
+VT_126,VT_126,1988,nao_annual,-0.13,index
+VT_126,VT_126,1988,snow,17.4,cm
+VT_126,VT_126,1989,summer_temp,61.4,degF
+VT_126,VT_126,1989,spring_temp,43.4,degF
+VT_126,VT_126,1989,winter_temp,6.6,degF
+VT_126,VT_126,1989,may-august_prec,13.6,in
+VT_126,VT_126,1989,nao_station,5.08,index
+VT_126,VT_126,1989,nao_annual,2.38,index
+VT_126,VT_126,1989,snow,23.3,cm
+VT_126,VT_126,1990,summer_temp,61,degF
+VT_126,VT_126,1990,spring_temp,43.2,degF
+VT_126,VT_126,1990,winter_temp,13.1,degF
+VT_126,VT_126,1990,may-august_prec,11.5,in
+VT_126,VT_126,1990,nao_station,3.96,index
+VT_126,VT_126,1990,nao_annual,3.88,index
+VT_126,VT_126,1990,snow,20.3,cm
+VT_126,VT_126,1991,summer_temp,60.4,degF
+VT_126,VT_126,1991,spring_temp,48.4,degF
+VT_126,VT_126,1991,winter_temp,9.1,degF
+VT_126,VT_126,1991,may-august_prec,13.6,in
+VT_126,VT_126,1991,nao_station,1.03,index
+VT_126,VT_126,1991,nao_annual,1.14,index
+VT_126,VT_126,1991,snow,15.2,cm
+VT_126,VT_126,1992,summer_temp,56.4,degF
+VT_126,VT_126,1992,spring_temp,44.2,degF
+VT_126,VT_126,1992,winter_temp,15.2,degF
+VT_126,VT_126,1992,may-august_prec,15.2,in
+VT_126,VT_126,1992,nao_station,3.28,index
+VT_126,VT_126,1992,nao_annual,2.54,index
+VT_126,VT_126,1992,snow,18.1,cm
+VT_126,VT_126,1993,summer_temp,57.9,degF
+VT_126,VT_126,1993,spring_temp,42.6,degF
+VT_126,VT_126,1993,winter_temp,9.1,degF
+VT_126,VT_126,1993,may-august_prec,18.3,in
+VT_126,VT_126,1993,nao_station,2.67,index
+VT_126,VT_126,1993,nao_annual,1.71,index
+VT_126,VT_126,1993,snow,15.2,cm
+VT_126,VT_126,1994,summer_temp,59.7,degF
+VT_126,VT_126,1994,spring_temp,44.6,degF
+VT_126,VT_126,1994,winter_temp,-0.4,degF
+VT_126,VT_126,1994,may-august_prec,15.4,in
+VT_126,VT_126,1994,nao_station,3.03,index
+VT_126,VT_126,1994,nao_annual,2.86,index
+VT_126,VT_126,1994,snow,18.6,cm
+VT_126,VT_126,1995,summer_temp,60.6,degF
+VT_126,VT_126,1995,spring_temp,41.7,degF
+VT_126,VT_126,1995,winter_temp,9.5,degF
+VT_126,VT_126,1995,may-august_prec,14.9,in
+VT_126,VT_126,1995,nao_station,3.96,index
+VT_126,VT_126,1995,nao_annual,-1.11,index
+VT_126,VT_126,1995,snow,10.3,cm
+VT_126,VT_126,1996,summer_temp,60.6,degF
+VT_126,VT_126,1996,spring_temp,40.3,degF
+VT_126,VT_126,1996,winter_temp,2.8,degF
+VT_126,VT_126,1996,may-august_prec,14.6,in
+VT_126,VT_126,1996,nao_station,-3.78,index
+VT_126,VT_126,1996,nao_annual,-1.98,index
+VT_126,VT_126,1996,snow,33.2,cm
+VT_126,VT_126,1997,summer_temp,60.3,degF
+VT_126,VT_126,1997,spring_temp,40.7,degF
+VT_126,VT_126,1997,winter_temp,8.4,degF
+VT_126,VT_126,1997,may-august_prec,11.3,in
+VT_126,VT_126,1997,nao_station,-0.17,index
+VT_126,VT_126,1997,nao_annual,-0.93,index
+VT_126,VT_126,1997,snow,25.5,cm
+VT_126,VT_126,1998,summer_temp,63,degF
+VT_126,VT_126,1998,spring_temp,49.4,degF
+VT_126,VT_126,1998,winter_temp,20.8,degF
+VT_126,VT_126,1998,may-august_prec,12.2,in
+VT_126,VT_126,1998,nao_station,0.72,index
+VT_126,VT_126,1998,nao_annual,1.03,index
+VT_126,VT_126,1998,snow,16.9,cm
+VT_126,VT_126,1999,summer_temp,61,degF
+VT_126,VT_126,1999,spring_temp,47.4,degF
+VT_126,VT_126,1999,winter_temp,12.4,degF
+VT_126,VT_126,1999,may-august_prec,20.5,in
+VT_126,VT_126,1999,nao_station,1.7,index
+VT_126,VT_126,1999,nao_annual,2.25,index
+VT_126,VT_126,1999,snow,15.4,cm
+VT_126,VT_126,2000,summer_temp,60.1,degF
+VT_126,VT_126,2000,spring_temp,45.1,degF
+VT_126,VT_126,2000,winter_temp,12.6,degF
+VT_126,VT_126,2000,may-august_prec,15.1,in
+VT_126,VT_126,2000,nao_station,2.8,index
+VT_126,VT_126,2000,nao_annual,1.18,index
+VT_126,VT_126,2000,snow,11.8,cm
+VT_126,VT_126,2001,summer_temp,61.8,degF
+VT_126,VT_126,2001,spring_temp,46,degF
+VT_126,VT_126,2001,winter_temp,10.1,degF
+VT_126,VT_126,2001,may-august_prec,16.2,in
+VT_126,VT_126,2001,nao_station,-1.9,index
+VT_126,VT_126,2001,nao_annual,-1.91,index
+VT_126,VT_126,2001,snow,23.1,cm
+VT_126,VT_126,2002,summer_temp,63,degF
+VT_126,VT_126,2002,spring_temp,41,degF
+VT_126,VT_126,2002,winter_temp,16.7,degF
+VT_126,VT_126,2002,may-august_prec,15.5,in
+VT_126,VT_126,2002,nao_station,0.76,index
+VT_126,VT_126,2002,nao_annual,1,index
+VT_126,VT_126,2002,snow,8.2,cm
+VT_126,VT_126,2003,summer_temp,62.4,degF
+VT_126,VT_126,2003,spring_temp,44.2,degF
+VT_126,VT_126,2003,winter_temp,5.8,degF
+VT_126,VT_126,2003,may-august_prec,12.6,in
+VT_126,VT_126,2003,nao_station,0.2,index
+VT_126,VT_126,2003,nao_annual,-0.09,index
+VT_126,VT_126,2003,snow,6.8,cm
+VT_126,VT_126,2004,summer_temp,59.6,degF
+VT_126,VT_126,2004,spring_temp,42.1,degF
+VT_126,VT_126,2004,winter_temp,7.6,degF
+VT_126,VT_126,2004,may-august_prec,12.1,in
+VT_126,VT_126,2004,nao_station,-0.07,index
+VT_126,VT_126,2004,nao_annual,0.7,index
+VT_126,VT_126,2004,snow,16.7,cm
+VT_126,VT_126,2005,summer_temp,62.3,degF
+VT_126,VT_126,2005,spring_temp,45.9,degF
+VT_126,VT_126,2005,winter_temp,10.2,degF
+VT_126,VT_126,2005,may-august_prec,13.5,in
+VT_126,VT_126,2005,nao_station,0.12,index
+VT_126,VT_126,2005,nao_annual,-1.35,index
+VT_126,VT_126,2005,snow,27.6,cm
+VT_126,VT_126,2006,summer_temp,62.3,degF
+VT_126,VT_126,2006,spring_temp,48.8,degF
+VT_126,VT_126,2006,winter_temp,15.2,degF
+VT_126,VT_126,2006,may-august_prec,11.9,in
+VT_126,VT_126,2006,nao_station,-1.09,index
+VT_126,VT_126,2006,nao_annual,-0.2,index
+VT_126,VT_126,2006,snow,16.4,cm
+VT_126,VT_126,2007,summer_temp,61.3,degF
+VT_126,VT_126,2007,spring_temp,45.4,degF
+VT_126,VT_126,2007,winter_temp,8,degF
+VT_126,VT_126,2007,may-august_prec,10.1,in
+VT_126,VT_126,2007,nao_station,2.79,index
+VT_126,VT_126,2007,nao_annual,1.35,index
+VT_126,VT_126,2007,snow,7.1,cm
+VT_126,VT_126,2008,summer_temp,60.5,degF
+VT_126,VT_126,2008,spring_temp,41.6,degF
+VT_126,VT_126,2008,winter_temp,7.8,degF
+VT_126,VT_126,2008,may-august_prec,13.5,in
+VT_126,VT_126,2008,nao_station,2.1,index
+VT_126,VT_126,2008,nao_annual,1.72,index
+VT_126,VT_126,2008,snow,14.3,cm
+VT_126,VT_126,2009,summer_temp,60,degF
+VT_126,VT_126,2009,spring_temp,43.6,degF
+VT_126,VT_126,2009,winter_temp,6,degF
+VT_126,VT_126,2009,may-august_prec,11.8,in
+VT_126,VT_126,2009,nao_station,-0.41,index
+VT_126,VT_126,2009,nao_annual,0.72,index
+VT_126,VT_126,2009,snow,23,cm
+VT_126,VT_126,2010,summer_temp,61.4,degF
+VT_126,VT_126,2010,spring_temp,49.2,degF
+VT_126,VT_126,2010,winter_temp,10.7,degF
+VT_126,VT_126,2010,may-august_prec,15.6,in
+VT_126,VT_126,2010,nao_station,-4.64,index
+VT_126,VT_126,2010,nao_annual,-5.96,index
+VT_126,VT_126,2010,snow,12.9,cm
+VT_126,VT_126,2011,summer_temp,62.4,degF
+VT_126,VT_126,2011,spring_temp,43.9,degF
+VT_126,VT_126,2011,winter_temp,6.9,degF
+VT_126,VT_126,2011,may-august_prec,13.2,in
+VT_126,VT_126,2011,nao_station,-1.57,index
+VT_126,VT_126,2011,nao_annual,2.95,index
+VT_126,VT_126,2011,snow,19.3,cm
+VT_126,VT_126,2012,summer_temp,62.1,degF
+VT_126,VT_126,2012,spring_temp,46.5,degF
+VT_126,VT_126,2012,winter_temp,17.2,degF
+VT_126,VT_126,2012,may-august_prec,19.8,in
+VT_126,VT_126,2012,nao_station,3.17,index
+VT_126,VT_126,2012,nao_annual,-0.25,index
+VT_126,VT_126,2012,snow,14.2,cm
+VT_126,VT_126,2013,summer_temp,61.8,degF
+VT_126,VT_126,2013,spring_temp,39.8,degF
+VT_126,VT_126,2013,winter_temp,9,degF
+VT_126,VT_126,2013,may-august_prec,15.1,in
+VT_126,VT_126,2013,nao_station,-1.97,index
+VT_126,VT_126,2013,nao_annual,0.9,index
+VT_126,VT_126,2013,snow,11.7,cm
+VT_126,VT_126,2014,summer_temp,60.2,degF
+VT_126,VT_126,2014,spring_temp,42.1,degF
+VT_126,VT_126,2014,winter_temp,-1.1,degF
+VT_126,VT_126,2014,may-august_prec,16.8,in
+VT_126,VT_126,2014,nao_station,3.1,index
+VT_126,VT_126,2014,nao_annual,2.97,index
+VT_126,VT_126,2014,snow,28.5,cm
+VT_126,VT_126,2015,summer_temp,62.9,degF
+VT_126,VT_126,2015,spring_temp,44.7,degF
+VT_126,VT_126,2015,winter_temp,3.9,degF
+VT_126,VT_126,2015,may-august_prec,15.5,in
+VT_126,VT_126,2015,nao_station,3.56,index
+VT_126,VT_126,2015,nao_annual,4.09,index
+VT_126,VT_126,2015,snow,18.9,cm
+VT_126,VT_126,2016,summer_temp,62.6,degF
+VT_126,VT_126,2016,spring_temp,44.2,degF
+VT_126,VT_126,2016,winter_temp,12,degF
+VT_126,VT_126,2016,may-august_prec,15.6,in
+VT_126,VT_126,2016,nao_station,0.98,index
+VT_126,VT_126,2016,nao_annual,1.7,index
+VT_126,VT_126,2016,snow,26,cm
+VT_126,VT_126,2017,summer_temp,60.6,degF
+VT_126,VT_126,2017,spring_temp,43.9,degF
+VT_126,VT_126,2017,winter_temp,15.4,degF
+VT_126,VT_126,2017,may-august_prec,16.1,in
+VT_126,VT_126,2017,nao_station,1.47,index
+VT_126,VT_126,2017,nao_annual,1.14,index
+VT_126,VT_126,2017,snow,16.2,cm
+VT_126,VT_126,2018,summer_temp,61.8,degF
+VT_126,VT_126,2018,spring_temp,42.7,degF
+VT_126,VT_126,2018,winter_temp,6.1,degF
+VT_126,VT_126,2018,may-august_prec,13.1,in
+VT_126,VT_126,2018,nao_station,0.3,index
+VT_126,VT_126,2018,nao_annual,,index
+VT_126,VT_126,2018,snow,19.2,cm
+VT_126,VT_126,2019,summer_temp,,degF
+VT_126,VT_126,2019,spring_temp,41.7,degF
+VT_126,VT_126,2019,winter_temp,3.5,degF
+VT_126,VT_126,2019,may-august_prec,,in
+VT_126,VT_126,2019,nao_station,,index
+VT_126,VT_126,2019,nao_annual,,index
+VT_126,VT_126,2019,snow,,cm
+VT_131,VT_131,2002,surf_t,21.3,degC
+VT_131,VT_131,2002,bot_t,20.8,degC
+VT_131,VT_131,2003,surf_t,16.7,degC
+VT_131,VT_131,2003,bot_t,16.6,degC
+VT_131,VT_131,2004,surf_t,19.3,degC
+VT_131,VT_131,2004,bot_t,18.7,degC
+VT_131,VT_131,2005,surf_t,19,degC
+VT_131,VT_131,2005,bot_t,18.9,degC
+VT_131,VT_131,2006,surf_t,18.5,degC
+VT_131,VT_131,2006,bot_t,17.8,degC
+VT_131,VT_131,2007,surf_t,19.5,degC
+VT_131,VT_131,2007,bot_t,18.9,degC
+VT_131,VT_131,2008,surf_t,18.1,degC
+VT_131,VT_131,2008,bot_t,17.8,degC
+VT_131,VT_131,2009,surf_t,18,degC
+VT_131,VT_131,2009,bot_t,18.1,degC
+VT_131,VT_131,2010,surf_t,18.3,degC
+VT_131,VT_131,2010,bot_t,18.2,degC
+VT_131,VT_131,2011,surf_t,17.7,degC
+VT_131,VT_131,2011,bot_t,18.1,degC
+VT_131,VT_131,2012,surf_t,18.8,degC
+VT_131,VT_131,2012,bot_t,18.9,degC
+VT_131,VT_131,2013,surf_t,19,degC
+VT_131,VT_131,2013,bot_t,19.2,degC
+VT_131,VT_131,2014,surf_t,9,degC
+VT_131,VT_131,2014,bot_t,11.2,degC

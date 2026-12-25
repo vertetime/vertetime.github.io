@@ -1,0 +1,27 @@
+[
+  {
+    "file": "downloads/VerteTIME_1.0.5.tar.gz",
+    "bytes": 4125523,
+    "sha256": "95cf34c63f9b1d3176642747923319a6c58b03c6cc0ae2b3fd2e7cb599fc8629"
+  },
+  {
+    "file": "downloads/vertetime-1.0.5-csv.zip",
+    "bytes": 850236,
+    "sha256": "b875d519f7893ea40c10f4782cc6e45926b47cb37c62d36cda4783b626c119fa"
+  },
+  {
+    "file": "data/sqlite/vertetime.db",
+    "bytes": 5996544,
+    "sha256": "1d8eaceff29480309fa559133ba07cc714bf45cd340cb57b697434414ed0ec59"
+  },
+  {
+    "file": "data/parquet/master.parquet",
+    "bytes": 244885,
+    "sha256": "5d2af5a0d2e3096634fb9b81bd54f927372af530bf955e9fc5af03dd787eb552"
+  },
+  {
+    "file": "data/datapackage.json",
+    "bytes": 22515,
+    "sha256": "6d66758cdb57a756b364fb41454a8481ff23da63aff836455b351b090ff8ef29"
+  }
+]

@@ -1,0 +1,1055 @@
+{
+  "name": "vertetime",
+  "title": "VerteTIME: a curated repository of world vertebrate community time series",
+  "version": "1.0.5",
+  "description": "A harmonised compilation of vertebrate community time series independently curated from peer-reviewed primary literature and grey literature. Resources are emitted as CSV files alongside this datapackage.json; Apache Parquet and SQLite mirrors live under parquet/ and sqlite/.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/legalcode"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Sergio Picó",
+      "role": "author"
+    },
+    {
+      "title": "Pablo Almaraz",
+      "role": "author",
+      "email": "pablo.almaraz@csic.es"
+    }
+  ],
+  "homepage": "https://robustecologies.github.io/VerteTIME",
+  "resources": [
+    {
+      "name": "datasets",
+      "path": "csv/datasets.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset_id",
+            "type": "string"
+          },
+          {
+            "name": "latitude_dd",
+            "type": "number"
+          },
+          {
+            "name": "longitude_dd",
+            "type": "number"
+          },
+          {
+            "name": "coord_precision_km",
+            "type": "number"
+          },
+          {
+            "name": "country_iso3",
+            "type": "string"
+          },
+          {
+            "name": "realm",
+            "type": "string"
+          },
+          {
+            "name": "biome",
+            "type": "string"
+          },
+          {
+            "name": "ecoregion",
+            "type": "string"
+          },
+          {
+            "name": "year_min",
+            "type": "integer"
+          },
+          {
+            "name": "year_max",
+            "type": "integer"
+          },
+          {
+            "name": "n_years",
+            "type": "integer"
+          },
+          {
+            "name": "n_covariates",
+            "type": "integer"
+          },
+          {
+            "name": "is_community_metric_eligible",
+            "type": "boolean",
+            "trueValues": [
+              "TRUE"
+            ],
+            "falseValues": [
+              "FALSE"
+            ]
+          },
+          {
+            "name": "unit_class",
+            "type": "string"
+          },
+          {
+            "name": "taxonomic_focus",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          },
+          {
+            "name": "n_species",
+            "type": "integer"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "sites",
+      "path": "csv/sites.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "site_id",
+            "type": "string"
+          },
+          {
+            "name": "dataset_id",
+            "type": "string"
+          },
+          {
+            "name": "site_label",
+            "type": "string"
+          },
+          {
+            "name": "latitude_dd",
+            "type": "number"
+          },
+          {
+            "name": "longitude_dd",
+            "type": "number"
+          },
+          {
+            "name": "elevation_m",
+            "type": "number"
+          },
+          {
+            "name": "habitat",
+            "type": "string"
+          },
+          {
+            "name": "coord_precision_km",
+            "type": "number"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "species",
+      "path": "csv/species.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "species_id",
+            "type": "string"
+          },
+          {
+            "name": "genus",
+            "type": "string"
+          },
+          {
+            "name": "species_epithet",
+            "type": "string"
+          },
+          {
+            "name": "class",
+            "type": "string"
+          },
+          {
+            "name": "order",
+            "type": "string"
+          },
+          {
+            "name": "family",
+            "type": "string"
+          },
+          {
+            "name": "is_vertebrate",
+            "type": "boolean",
+            "trueValues": [
+              "TRUE"
+            ],
+            "falseValues": [
+              "FALSE"
+            ]
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "observations",
+      "path": "csv/observations.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset_id",
+            "type": "string"
+          },
+          {
+            "name": "site_id",
+            "type": "string"
+          },
+          {
+            "name": "species_id",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "covariates",
+      "path": "csv/covariates.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset_id",
+            "type": "string"
+          },
+          {
+            "name": "site_id",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "covariate_name",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "data_provenance",
+      "path": "csv/data_provenance.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset_id",
+            "type": "string"
+          },
+          {
+            "name": "primary_reference_citation",
+            "type": "string"
+          },
+          {
+            "name": "primary_reference_doi",
+            "type": "string"
+          },
+          {
+            "name": "primary_reference_kind",
+            "type": "string"
+          },
+          {
+            "name": "partial_overlap_with",
+            "type": "string"
+          },
+          {
+            "name": "re_curation_date",
+            "type": "date"
+          },
+          {
+            "name": "inherited_constraints",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          },
+          {
+            "name": "source_licence",
+            "type": "string"
+          },
+          {
+            "name": "source_licence_url",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "master",
+      "path": "csv/master.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "species_id",
+            "type": "string"
+          },
+          {
+            "name": "dataset_id",
+            "type": "string"
+          },
+          {
+            "name": "site_id",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "latitude_dd_ds",
+            "type": "number"
+          },
+          {
+            "name": "longitude_dd_ds",
+            "type": "number"
+          },
+          {
+            "name": "coord_precision_km_ds",
+            "type": "number"
+          },
+          {
+            "name": "country_iso3",
+            "type": "string"
+          },
+          {
+            "name": "realm",
+            "type": "string"
+          },
+          {
+            "name": "biome",
+            "type": "string"
+          },
+          {
+            "name": "ecoregion",
+            "type": "string"
+          },
+          {
+            "name": "year_min",
+            "type": "integer"
+          },
+          {
+            "name": "year_max",
+            "type": "integer"
+          },
+          {
+            "name": "n_years",
+            "type": "integer"
+          },
+          {
+            "name": "n_covariates",
+            "type": "integer"
+          },
+          {
+            "name": "is_community_metric_eligible",
+            "type": "boolean",
+            "trueValues": [
+              "TRUE"
+            ],
+            "falseValues": [
+              "FALSE"
+            ]
+          },
+          {
+            "name": "unit_class",
+            "type": "string"
+          },
+          {
+            "name": "taxonomic_focus",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          },
+          {
+            "name": "n_species",
+            "type": "integer"
+          },
+          {
+            "name": "site_label",
+            "type": "string"
+          },
+          {
+            "name": "latitude_dd_site",
+            "type": "number"
+          },
+          {
+            "name": "longitude_dd_site",
+            "type": "number"
+          },
+          {
+            "name": "elevation_m",
+            "type": "number"
+          },
+          {
+            "name": "habitat",
+            "type": "string"
+          },
+          {
+            "name": "coord_precision_km_site",
+            "type": "number"
+          },
+          {
+            "name": "genus",
+            "type": "string"
+          },
+          {
+            "name": "species_epithet",
+            "type": "string"
+          },
+          {
+            "name": "class",
+            "type": "string"
+          },
+          {
+            "name": "order",
+            "type": "string"
+          },
+          {
+            "name": "family",
+            "type": "string"
+          },
+          {
+            "name": "is_vertebrate",
+            "type": "boolean",
+            "trueValues": [
+              "TRUE"
+            ],
+            "falseValues": [
+              "FALSE"
+            ]
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "master_wide",
+      "path": "csv/master_wide.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset_id",
+            "type": "string"
+          },
+          {
+            "name": "site_id",
+            "type": "string"
+          },
+          {
+            "name": "species_id",
+            "type": "string"
+          },
+          {
+            "name": "taxonomic_focus",
+            "type": "string"
+          },
+          {
+            "name": "realm",
+            "type": "string"
+          },
+          {
+            "name": "biome",
+            "type": "string"
+          },
+          {
+            "name": "ecoregion",
+            "type": "string"
+          },
+          {
+            "name": "country_iso3",
+            "type": "string"
+          },
+          {
+            "name": "unit_class",
+            "type": "string"
+          },
+          {
+            "name": "is_community_metric_eligible",
+            "type": "boolean",
+            "trueValues": [
+              "TRUE"
+            ],
+            "falseValues": [
+              "FALSE"
+            ]
+          },
+          {
+            "name": "n_species",
+            "type": "integer"
+          },
+          {
+            "name": "n_years",
+            "type": "integer"
+          },
+          {
+            "name": "latitude_dd",
+            "type": "number"
+          },
+          {
+            "name": "longitude_dd",
+            "type": "number"
+          },
+          {
+            "name": "coord_precision_km",
+            "type": "number"
+          },
+          {
+            "name": "habitat",
+            "type": "string"
+          },
+          {
+            "name": "elevation_m",
+            "type": "number"
+          },
+          {
+            "name": "genus",
+            "type": "string"
+          },
+          {
+            "name": "species_epithet",
+            "type": "string"
+          },
+          {
+            "name": "class",
+            "type": "string"
+          },
+          {
+            "name": "order",
+            "type": "string"
+          },
+          {
+            "name": "family",
+            "type": "string"
+          },
+          {
+            "name": "is_vertebrate",
+            "type": "boolean",
+            "trueValues": [
+              "TRUE"
+            ],
+            "falseValues": [
+              "FALSE"
+            ]
+          },
+          {
+            "name": "primary_reference_citation",
+            "type": "string"
+          },
+          {
+            "name": "primary_reference_doi",
+            "type": "string"
+          },
+          {
+            "name": "primary_reference_kind",
+            "type": "string"
+          },
+          {
+            "name": "re_curation_date",
+            "type": "date"
+          },
+          {
+            "name": "inherited_constraints",
+            "type": "string"
+          },
+          {
+            "name": "1912",
+            "type": "number"
+          },
+          {
+            "name": "1913",
+            "type": "number"
+          },
+          {
+            "name": "1914",
+            "type": "number"
+          },
+          {
+            "name": "1915",
+            "type": "number"
+          },
+          {
+            "name": "1916",
+            "type": "number"
+          },
+          {
+            "name": "1917",
+            "type": "number"
+          },
+          {
+            "name": "1918",
+            "type": "number"
+          },
+          {
+            "name": "1919",
+            "type": "number"
+          },
+          {
+            "name": "1920",
+            "type": "number"
+          },
+          {
+            "name": "1921",
+            "type": "number"
+          },
+          {
+            "name": "1922",
+            "type": "number"
+          },
+          {
+            "name": "1923",
+            "type": "number"
+          },
+          {
+            "name": "1924",
+            "type": "number"
+          },
+          {
+            "name": "1925",
+            "type": "number"
+          },
+          {
+            "name": "1926",
+            "type": "number"
+          },
+          {
+            "name": "1927",
+            "type": "number"
+          },
+          {
+            "name": "1928",
+            "type": "number"
+          },
+          {
+            "name": "1929",
+            "type": "number"
+          },
+          {
+            "name": "1930",
+            "type": "number"
+          },
+          {
+            "name": "1931",
+            "type": "number"
+          },
+          {
+            "name": "1932",
+            "type": "number"
+          },
+          {
+            "name": "1933",
+            "type": "number"
+          },
+          {
+            "name": "1934",
+            "type": "number"
+          },
+          {
+            "name": "1935",
+            "type": "number"
+          },
+          {
+            "name": "1936",
+            "type": "number"
+          },
+          {
+            "name": "1937",
+            "type": "number"
+          },
+          {
+            "name": "1938",
+            "type": "number"
+          },
+          {
+            "name": "1939",
+            "type": "number"
+          },
+          {
+            "name": "1940",
+            "type": "number"
+          },
+          {
+            "name": "1941",
+            "type": "number"
+          },
+          {
+            "name": "1942",
+            "type": "number"
+          },
+          {
+            "name": "1943",
+            "type": "number"
+          },
+          {
+            "name": "1944",
+            "type": "number"
+          },
+          {
+            "name": "1945",
+            "type": "number"
+          },
+          {
+            "name": "1946",
+            "type": "number"
+          },
+          {
+            "name": "1947",
+            "type": "number"
+          },
+          {
+            "name": "1948",
+            "type": "number"
+          },
+          {
+            "name": "1949",
+            "type": "number"
+          },
+          {
+            "name": "1950",
+            "type": "number"
+          },
+          {
+            "name": "1951",
+            "type": "number"
+          },
+          {
+            "name": "1952",
+            "type": "number"
+          },
+          {
+            "name": "1953",
+            "type": "number"
+          },
+          {
+            "name": "1954",
+            "type": "number"
+          },
+          {
+            "name": "1955",
+            "type": "number"
+          },
+          {
+            "name": "1956",
+            "type": "number"
+          },
+          {
+            "name": "1957",
+            "type": "number"
+          },
+          {
+            "name": "1958",
+            "type": "number"
+          },
+          {
+            "name": "1959",
+            "type": "number"
+          },
+          {
+            "name": "1960",
+            "type": "number"
+          },
+          {
+            "name": "1961",
+            "type": "number"
+          },
+          {
+            "name": "1962",
+            "type": "number"
+          },
+          {
+            "name": "1963",
+            "type": "number"
+          },
+          {
+            "name": "1964",
+            "type": "number"
+          },
+          {
+            "name": "1965",
+            "type": "number"
+          },
+          {
+            "name": "1966",
+            "type": "number"
+          },
+          {
+            "name": "1967",
+            "type": "number"
+          },
+          {
+            "name": "1968",
+            "type": "number"
+          },
+          {
+            "name": "1969",
+            "type": "number"
+          },
+          {
+            "name": "1970",
+            "type": "number"
+          },
+          {
+            "name": "1971",
+            "type": "number"
+          },
+          {
+            "name": "1972",
+            "type": "number"
+          },
+          {
+            "name": "1973",
+            "type": "number"
+          },
+          {
+            "name": "1974",
+            "type": "number"
+          },
+          {
+            "name": "1975",
+            "type": "number"
+          },
+          {
+            "name": "1976",
+            "type": "number"
+          },
+          {
+            "name": "1977",
+            "type": "number"
+          },
+          {
+            "name": "1978",
+            "type": "number"
+          },
+          {
+            "name": "1979",
+            "type": "number"
+          },
+          {
+            "name": "1980",
+            "type": "number"
+          },
+          {
+            "name": "1981",
+            "type": "number"
+          },
+          {
+            "name": "1982",
+            "type": "number"
+          },
+          {
+            "name": "1983",
+            "type": "number"
+          },
+          {
+            "name": "1984",
+            "type": "number"
+          },
+          {
+            "name": "1985",
+            "type": "number"
+          },
+          {
+            "name": "1986",
+            "type": "number"
+          },
+          {
+            "name": "1987",
+            "type": "number"
+          },
+          {
+            "name": "1988",
+            "type": "number"
+          },
+          {
+            "name": "1989",
+            "type": "number"
+          },
+          {
+            "name": "1990",
+            "type": "number"
+          },
+          {
+            "name": "1991",
+            "type": "number"
+          },
+          {
+            "name": "1992",
+            "type": "number"
+          },
+          {
+            "name": "1993",
+            "type": "number"
+          },
+          {
+            "name": "1994",
+            "type": "number"
+          },
+          {
+            "name": "1995",
+            "type": "number"
+          },
+          {
+            "name": "1996",
+            "type": "number"
+          },
+          {
+            "name": "1997",
+            "type": "number"
+          },
+          {
+            "name": "1998",
+            "type": "number"
+          },
+          {
+            "name": "1999",
+            "type": "number"
+          },
+          {
+            "name": "2000",
+            "type": "number"
+          },
+          {
+            "name": "2001",
+            "type": "number"
+          },
+          {
+            "name": "2002",
+            "type": "number"
+          },
+          {
+            "name": "2003",
+            "type": "number"
+          },
+          {
+            "name": "2004",
+            "type": "number"
+          },
+          {
+            "name": "2005",
+            "type": "number"
+          },
+          {
+            "name": "2006",
+            "type": "number"
+          },
+          {
+            "name": "2007",
+            "type": "number"
+          },
+          {
+            "name": "2008",
+            "type": "number"
+          },
+          {
+            "name": "2009",
+            "type": "number"
+          },
+          {
+            "name": "2010",
+            "type": "number"
+          },
+          {
+            "name": "2011",
+            "type": "number"
+          },
+          {
+            "name": "2012",
+            "type": "number"
+          },
+          {
+            "name": "2013",
+            "type": "number"
+          },
+          {
+            "name": "2014",
+            "type": "number"
+          },
+          {
+            "name": "2015",
+            "type": "number"
+          },
+          {
+            "name": "2016",
+            "type": "number"
+          },
+          {
+            "name": "2017",
+            "type": "number"
+          },
+          {
+            "name": "2018",
+            "type": "number"
+          },
+          {
+            "name": "2019",
+            "type": "number"
+          },
+          {
+            "name": "2020",
+            "type": "number"
+          },
+          {
+            "name": "2021",
+            "type": "number"
+          },
+          {
+            "name": "2022",
+            "type": "number"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

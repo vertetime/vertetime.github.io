@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "VerteTIME: a curated repository of world vertebrate community time series"
+message: "If you use this software or data, please cite it as below."
+type: software
+version: "1.0.5"
+date-released: 2026-12-25
+license: GPL-3.0-or-later
+repository-code: "https://github.com/robustecologies/VerteTIME"
+url: "https://robustecologies.github.io/VerteTIME"
+abstract: >-
+  VerteTIME is a harmonised compilation of the time series of 203 vertebrate communities
+  from 132 studies, independently re-curated from peer-reviewed primary literature and grey
+  literature, packaged with an ingestion and validation pipeline, a
+  community-ecology metrics layer (alpha and beta diversity, temporal
+  turnover, nestedness, rank-abundance), spatial and timeline
+  visualisations, and multi-format export to CSV, Apache Parquet, SQLite
+  and Frictionless Data Package.
+authors:
+  - family-names: "Picó"
+    given-names: "Sergio"
+    email: "spicjor@pm.me"
+    orcid: "https://orcid.org/0000-0002-4016-4670"
+  - family-names: "Almaraz"
+    given-names: "Pablo"
+    orcid: "https://orcid.org/0000-0003-1416-2695"
+    email: "pablo.almaraz@csic.es"
+keywords:
+  - vertebrate communities
+  - time series
+  - biodiversity
+  - alpha diversity
+  - beta diversity
+  - turnover
+  - nestedness
+  - R

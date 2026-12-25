@@ -20,14 +20,14 @@ Route.show=show;
 addEventListener('click',e=>{
   const a=e.target.closest?.('a[href^="#"]');if(!a||a.classList.contains('skip')||e.ctrlKey||e.metaKey||e.shiftKey)return;
   const [path]=a.getAttribute('href').slice(1).split('?'),[v,id]=path.split('/');if(!views[v])return;
-  e.preventDefault();Route.go(v,id?decodeURIComponent(id):'');
+  e.preventDefault();Route.go(v,id?decodeURIComponent(id):'',a.dataset.mark?+a.dataset.mark:null);
 });
 addEventListener('popstate',()=>{readHash();select();strip();fill();show(Route.view,Route.id);});
 function fill(){$('query').value=S.q;$('f-region').value=S.region;$('f-realm').value=S.realm;$('f-unit').value=S.unit;$('f-min').value=String(S.min);}
 function strip(){
   $('groupkeys').replaceChildren(...DB.groups.map((g,i)=>h('button',{'aria-pressed':String(!S.groups.length||S.groups.includes(i)),onclick:()=>toggleGroup(i)},h('i',{class:'swatch',style:'background:'+HUE[i]}),g)));
   const chip=(t,p)=>h('button',{title:'Remove this filter',onclick:()=>{set(p);fill();}},t+' ×'),out=[];
-  if(S.q)out.push(chip('“'+S.q+'”',{q:''}));if(S.country)out.push(chip(S.country,{country:''}));if(S.licence)out.push(chip(S.licence,{licence:''}));
+  if(S.q)out.push(chip('“'+S.q+'”',{q:''}));if(now.taxa?.size===1)out.push(h('a',{href:'#species/'+DB.species[[...now.taxa][0]].name},'Species page'));if(S.country)out.push(chip(S.country,{country:''}));if(S.licence)out.push(chip(S.licence,{licence:''}));
   if(S.from>DB.first||S.to<DB.last)out.push(chip(S.from===S.to?String(S.from):S.from+'–'+S.to,{from:DB.first,to:DB.last}));
   $('chips').replaceChildren(...out);
   $('tally').textContent=fmt(now.communities.length)+(now.communities.length===1?' community, ':' communities, ')+fmt(now.series.length)+' series';
@@ -43,6 +43,6 @@ load().then(()=>{
   $('query').onkeydown=e=>{if(e.key!=='Enter')return;const q=$('query').value.trim().toLowerCase(),p=DB.species.find(s=>s.name.toLowerCase()===q);if(DB.byId.has(q.toUpperCase()))Route.go('community',q.toUpperCase());else if(p)Route.go('species',p.name);};
   /* Reset clears the filters and returns the world map and the present view to their first state. */
   $('reset').onclick=()=>{ready.observatory?.reset();if(current!=='observatory')ready[current]?.reset?.();clear();set({});fill();};
-  onChange(strip);onChange(n=>ready[current]?.update?.(n));strip();fill();
+  onChange(strip);onChange(n=>{ready[current]?.update?.(n);ready[current]?.follow?.(n);});strip();fill();
   document.fonts.ready.then(()=>show(Route.view,Route.id));
 }).catch(e=>{const w=$('wait')||document.querySelector('main').appendChild(h('p',{id:'wait'}));w.textContent='The atlas could not start. '+e.message;console.error(e);});

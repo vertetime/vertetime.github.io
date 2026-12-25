@@ -1,13 +1,13 @@
 [
   {
     "file": "downloads/VerteTIME_1.0.5.tar.gz",
-    "bytes": 4125526,
-    "sha256": "4895fd94a86a605e1728ab9356035074c2b4585f3660f18eeed1955aac366444"
+    "bytes": 4125870,
+    "sha256": "c72d6b2e0ecfdd7a175c990728704ac418b3128cd11f61ae1e3a25bce0f711b5"
   },
   {
     "file": "downloads/vertetime-1.0.5-csv.zip",
     "bytes": 850236,
-    "sha256": "f2bea46cd665ab9a0c459a9030283189f57c0181c7b71d10d74ead46acd3c672"
+    "sha256": "bc885d5948bcd540dc247bb58cbd53b869933b502d73177c13ad05427422c2ac"
   },
   {
     "file": "data/sqlite/vertetime.db",

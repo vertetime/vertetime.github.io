@@ -64,6 +64,8 @@ export const yearTicks=(a,b,width,gap=52)=>{const step=[1,2,5,10,20,50].find(s=>
 export function painter(node,draw){let wait=0;const go=()=>{if(!wait)wait=requestAnimationFrame(()=>{wait=0;if(node.clientWidth)draw();});};new ResizeObserver(go).observe(node);node._draw=go;return go;}
 
 /* ---- Data ---- */
+/* Lower case text without accents, for the search. */
+export const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 export const DB={};
 export async function load(){
   const r=await fetch('data/vertetime.json?'+(document.documentElement.dataset.stamp||''));if(!r.ok)throw Error('The data file did not load (status '+r.status+').');
@@ -80,7 +82,8 @@ export async function load(){
   DB.covariates.forEach(([s,name,unit,y0,v])=>DB.sites[s].cov.push({name,unit,y0,v:[].concat(v)}));
   DB.byId=new Map(DB.datasets.map(d=>[d.id,d]));
   DB.first=Math.min(...DB.series.map(s=>s.a));DB.last=Math.max(...DB.series.map(s=>s.b));
-  for(const d of DB.datasets)d.text=[d.id,d.title,d.country,d.region,d.realm,d.cite,...d.siteList.map(s=>s.label),...new Set(d.seriesList.flatMap(s=>{const p=DB.species[s.p];return [p.name,p.order,p.family];}))].join(' | ').toLowerCase();
+  for(const p of DB.species)p.taxon=[p.name,p.family,p.order].map(fold);
+  for(const s of DB.sites){const d=DB.datasets[s.d];s.text=fold([s.id,s.label,s.title,d.title,d.country,d.region,d.realm,d.cite].join(' | '));}
   /* The community of each site: the fields of its dataset with the title, the years and the counts of the site.
      A community has two species or more. */
   DB.atSite=DB.sites.map(site=>{
@@ -121,13 +124,23 @@ const hooks=[];
 export const onChange=f=>hooks.push(f);
 export function clear(){Object.assign(S,{q:'',groups:[],realm:'',region:'',country:'',unit:'',licence:'',min:0,from:DB.first,to:DB.last});}
 export let now;
+/* The search selects series, not whole studies, because most species of a study are not at all its sites. The name of
+   a genus, a family or an order, or the start of a name of two words, selects the series of that taxon. In all other
+   texts, each word must be in the text of the site and its study, or in the names of the species. */
+function finder(text){
+  const q=fold(text).replace(/\s+/g,' ').trim(),t=q.replace(/_/g,' ');if(!q)return null;
+  const taxa=new Set(DB.species.filter(({taxon:[n,f,o]})=>f===t||o===t||n.split(' ')[0]===t||(t.includes(' ')&&n.startsWith(t))).map(p=>p.i));
+  if(taxa.size)return {taxa,ok:s=>taxa.has(s.p)};
+  const words=q.split(' ');return {ok:s=>words.every(w=>DB.sites[s.s].text.includes(w)||DB.species[s.p].taxon.some(x=>x.includes(w)))};
+}
 export function select(){
-  const words=S.q.toLowerCase().split(/\s+/).filter(Boolean);
-  const ds=DB.datasets.filter(d=>(!S.realm||d.realm===S.realm)&&(!S.region||d.region===S.region)&&(!S.country||d.country===S.country)&&(!S.unit||d.unit===S.unit)&&(!S.licence||d.licence===S.licence)&&d.sampled>=S.min&&words.every(w=>d.text.includes(w)));
-  const ok=new Set(ds.map(d=>d.i)),all=S.from===DB.first&&S.to===DB.last;
-  const series=DB.series.filter(s=>ok.has(s.d)&&(!S.groups.length||S.groups.includes(s.g))&&(all||s.v.some((x,i)=>x!==null&&s.y0+i>=S.from&&s.y0+i<=S.to)));
+  const ds=DB.datasets.filter(d=>(!S.realm||d.realm===S.realm)&&(!S.region||d.region===S.region)&&(!S.country||d.country===S.country)&&(!S.unit||d.unit===S.unit)&&(!S.licence||d.licence===S.licence)&&d.sampled>=S.min);
+  const ok=new Set(ds.map(d=>d.i)),find=finder(S.q),all=S.from===DB.first&&S.to===DB.last;
+  const inside=DB.series.filter(s=>ok.has(s.d)&&(!S.groups.length||S.groups.includes(s.g))&&(!find||find.ok(s)));
+  const series=all?inside:inside.filter(s=>s.v.some((x,i)=>x!==null&&s.y0+i>=S.from&&s.y0+i<=S.to));
   const di=new Set(series.map(s=>s.d)),si=new Set(series.map(s=>s.s));
-  now={series,datasets:DB.datasets.filter(d=>di.has(d.i)),sites:DB.sites.filter(s=>si.has(s.i)),communities:DB.communities.filter(c=>si.has(c.i)),species:new Set(series.map(s=>s.p)),siteSet:si,dataSet:di};
+  /* pool: the series of the selected datasets without the limit of years. taxa: the species that the search names. */
+  now={series,pool:inside.filter(s=>di.has(s.d)),taxa:find?.taxa||null,datasets:DB.datasets.filter(d=>di.has(d.i)),sites:DB.sites.filter(s=>si.has(s.i)),communities:DB.communities.filter(c=>si.has(c.i)),species:new Set(series.map(s=>s.p)),siteSet:si,dataSet:di};
   return now;
 }
 export function set(p,quiet){Object.assign(S,p);select();hooks.forEach(f=>f(now));if(!quiet)writeHash();}
@@ -138,7 +151,8 @@ export const active=(s,y)=>{const x=s.v[y-s.y0];return x!==undefined&&x!==null;}
 export function byYear(series,key,n){const out=Array.from({length:n},()=>new Int32Array(DB.last-DB.first+1));for(const s of series){const k=key(s);s.v.forEach((x,i)=>{if(x!==null)out[k][s.y0+i-DB.first]++;});}return out;}
 
 /* ---- Address: #view/id?filters ---- */
-export const Route={view:'observatory',id:'',go(view,id=''){Route.view=view;Route.id=id;writeHash(true);Route.show?.(view,id);}};
+/* mark: the species that a link to a community selects. */
+export const Route={view:'observatory',id:'',mark:null,go(view,id='',mark=null){Route.view=view;Route.id=id;Route.mark=mark;writeHash(true);Route.show?.(view,id);}};
 let writing=false;
 export function writeHash(push){
   const p=new URLSearchParams();

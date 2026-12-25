@@ -1,10 +1,10 @@
 /* SPDX-License-Identifier: GPL-3.0-or-later */
 /* Communities: every view of one site, linked by the year under the pointer. */
-import {$,DB,h,cap,fmt,nice,clamp,surface,painter,Tip,tone,mix,balance,ticks,yearTicks,community,ring,sparkline,download,csvCell,copy,link,Route,COLORS,HUE,INK,INK2,LINE,SURFACE,ACCENT,SECOND,BALANCE,MATRIX,GHOST,FAINT,SHADE,now} from './core.js';
+import {$,DB,S,h,cap,fmt,nice,clamp,surface,painter,Tip,tone,mix,balance,ticks,yearTicks,community,ring,sparkline,download,csvCell,copy,link,Route,COLORS,HUE,INK,INK2,LINE,SURFACE,ACCENT,SECOND,BALANCE,MATRIX,GHOST,FAINT,SHADE,now} from './core.js';
 let site=null,c=null,year=0,timer=0,paused=null,audio=null,marked=0,painters=[];
 /* Shades for the species of one group, from the ink to the paper of the layout, so that a species keeps its shade in every panel. */
 const shade=j=>{const g=COLORS[DB.species[c.sp[j].p].group];return j<8?mix([SHADE[0],g,SHADE[1]],SHADE[2]+SHADE[3]*((j*3)%8)/7):GHOST;};
-const L=46,R=12,B=22;
+const L=46,R=18,B=22;
 const X=w=>y=>L+(c.a===c.b?.5:(y-c.a)/(c.b-c.a))*(w-L-R);
 const yearOf=(e,cv)=>{const b=cv.getBoundingClientRect();return clamp(Math.round(c.a+(e.clientX-b.left-L)/(cv.clientWidth-L-R)*(c.b-c.a)),c.a,c.b);};
 function axes(x,w,H,lo,hi,o={}){
@@ -25,6 +25,13 @@ function go(y){if(y===year)return;year=y;$('c-year').textContent=y;$('c-range').
 const val=(j,y)=>c.at(c.sp[j],y),name=j=>DB.species[c.sp[j].p].name;
 function values(){const rows=$('c-species')?.querySelectorAll('.sprow[data-j]')||[];for(const r of rows){const v=val(+r.dataset.j,year);r.children[2].textContent=v===null?'–':nice(v);}}
 
+/* Select a species: its row, the axis of its series and its line in the ranks. */
+function choose(j){
+  marked=j;const box=$('c-species');if(!box)return;for(const r of box.querySelectorAll('.sprow[data-j]'))r.setAttribute('aria-pressed',String(+r.dataset.j===j));
+  $('comm').children[1].querySelector('h2 span').textContent=name(j)+' and the other species of the site';painters.forEach(p=>p());
+}
+function showRow(){const box=$('c-species')?.querySelector('.body'),r=box?.querySelector('[aria-pressed=true]');if(r)box.scrollTop+=r.getBoundingClientRect().top-box.getBoundingClientRect().top-box.clientHeight/3;}
+
 function draw(){
   const d=DB.datasets[site.d],n=c.sp.length,top=Math.min(n,8),col=COLORS[d.group],mixed=c.mixed,unit=d.unit==='unknown'?'The source does not state the unit.':cap(d.unitText),out=[];painters=[];
   const order=c.sp.map((_,j)=>j);
@@ -35,7 +42,7 @@ function draw(){
   },{tip:y=>{const v=val(marked,y);return [String(y),[v===null?'No value':nice(v),name(marked),COLORS[c.sp[marked].g]]];},note:n>1?unit+' The axis is for the selected species. Each grey line is another species, drawn from zero to its own maximum.':null}));
   /* Table of species */
   if(n>1){
-    const rows=order.map(j=>{const s=c.sp[j],b=h('button',{class:'sprow','data-j':j,'aria-pressed':String(j===marked),onclick:()=>{marked=j;for(const r of $('c-species').querySelectorAll('.sprow[data-j]'))r.setAttribute('aria-pressed',String(+r.dataset.j===j));out[0].querySelector('h2 span').textContent=name(j)+' and the other species of the site';painters.forEach(p=>p());},ondblclick:()=>Route.go('species',name(j)),title:'Select the species. Double-click for its page.'},h('i',{},name(j)),h('div',{}),h('span',{},''),h('span',{},nice(s.mean)));return b;});
+    const rows=order.map(j=>{const s=c.sp[j],b=h('button',{class:'sprow','data-j':j,'aria-pressed':String(j===marked),onclick:()=>choose(j),ondblclick:()=>Route.go('species',name(j)),title:'Select the species. Double-click for its page.'},h('i',{},name(j)),h('div',{}),h('span',{},''),h('span',{},nice(s.mean)));return b;});
     out.push(h('section',{class:'pane w5',id:'c-species'},h('h2',{},'Species',h('span',{},n+' species')),h('div',{class:'sprow sphead'},'Name',h('div',{},'Series, own scale'),h('span',{},'Year'),h('span',{},'Mean')),h('div',{class:'body',style:'max-height:285px'},rows)));
   }
   if(n>1&&!mixed){
@@ -133,9 +140,18 @@ const seen=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){
 /* The legends of a community have mixed colours, so a change of layout builds the page again, at once or at the next visit. */
 let stale=false;
 addEventListener('layout',()=>{if(!site)return;if($('comm').clientWidth){stop();draw();}else stale=true;});
+/* The first site of a dataset inside the selection, and the site that opens without an address: the longest series of the
+   species of the search, or the dataset with most species and years. */
+const first=d=>d&&(d.siteList.find(q=>now.siteSet.has(q.i))||d.siteList[0]);
+const best=()=>now.taxa&&now.series.length?DB.sites[now.series.reduce((a,b)=>b.n>a.n?b:a).s]:first([...now.datasets].sort((a,b)=>b.species*b.sampled-a.species*a.sampled)[0]);
+/* A search moves the page to a community of its result. */
+export function follow(n){if(!S.q||!site||!n.sites.length)return;const s=n.siteSet.has(site.i)?site:best();Route.id=s.id;open(s.id);}
 export function open(id){
-  const s=DB.sites.find(q=>q.id===id)||DB.byId.get(id)?.siteList[0]||(site&&now.dataSet.has(site.d)?site:null)||[...now.datasets].sort((a,b)=>b.species*b.sampled-a.species*a.sampled)[0]?.siteList[0]||DB.sites[0];
-  stop();if(s===site&&$('c-head')&&!stale)return;stale=false;site=s;c=community(s);marked=0;year=c.a;paused=null;draw();
+  const s=DB.sites.find(q=>q.id===id)||first(DB.byId.get(id))||(site&&now.siteSet.has(site.i)?site:null)||best()||site||DB.sites[0];
+  /* The species of the link, or the most abundant species of the selection. */
+  const mark=Route.mark,all=new Set(now.series),find=()=>Math.max(0,c.sp.findIndex(q=>mark===null?all.has(q):q.p===mark));Route.mark=null;
+  stop();if(s===site&&$('c-head')&&!stale){if(mark!==null||!all.has(c.sp[marked])){choose(find());showRow();}return;}
+  stale=false;site=s;c=community(s);marked=find();year=c.a;paused=null;draw();showRow();
   for(const b of $('list').children){const on=b.dataset.s===String(s.i);on?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current');if(on){const p=$('list');p.scrollTop=b.offsetTop-p.clientHeight/3;}}
 }
 export function hide(){stop();if(audio){audio.close();audio=null;if($('c-sound'))$('c-sound').textContent='Sound off';}}

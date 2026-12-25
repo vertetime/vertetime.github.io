@@ -40,7 +40,7 @@ canvas.onpointermove=e=>{const p=at(e);
   if(drag){fingers.set(e.pointerId,p);if(fingers.size===2){const [a,b]=[...fingers.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(drag.d)zoom(d/drag.d,(a[0]+b[0])/2,(a[1]+b[1])/2);drag.d=d;drag.moved=true;return;}
     const dx=p[0]-drag.p[0],dy=p[1]-drag.p[1];if(Math.hypot(dx,dy)>3)drag.moved=true;if(drag.moved){tx=drag.tx+dx/drag.s;ty=drag.ty+dy/drag.s;paintMap();}return;}
   const m=hit(...p),id=m?m.ids[0]:null;if(id!==over){over=id;paintMap();}canvas.style.cursor=m?'pointer':'grab';if(!m)return Tip.hide();
-  if(m.ids.length===1){const s=DB.sites[m.ids[0]],d=DB.datasets[s.d],q=now.series.filter(x=>x.s===s.i);Tip.show(e,s.label,[String(q.length),q.length===1?'species':'species',COLORS[d.group]],[Math.min(...q.map(x=>x.a))+'–'+Math.max(...q.map(x=>x.b)),d.country],[d.id,d.unitText]);}
+  if(m.ids.length===1){const s=DB.sites[m.ids[0]],d=DB.datasets[s.d],q=now.series.filter(x=>x.s===s.i);Tip.show(e,s.label,[q.length===1?DB.species[q[0].p].name:String(q.length),q.length<s.series.length?'of '+s.series.length+' species':q.length===1?'':'species',COLORS[d.group]],[Math.min(...q.map(x=>x.a))+'–'+Math.max(...q.map(x=>x.b)),d.country],[d.id,d.unitText]);}
   else Tip.show(e,m.ids.length+' sites',[fmt(m.n),'series'],[m.L+' years','longest record']);};
 canvas.onpointerup=canvas.onpointercancel=e=>{const d=drag;fingers.delete(e.pointerId);drag=null;if(d&&!d.moved){const m=hit(...at(e));if(!m)return;if(m.ids.length===1)Route.go('community',DB.sites[m.ids[0]].id);else zoom(3,m.x,m.y);}};
 canvas.onpointerleave=()=>{Tip.hide();if(over!==null){over=null;paintMap();}};
@@ -54,7 +54,7 @@ export function reset(){halt();k=1;tx=ty=0;show('sites');}
 const tl=$('timeline');let geo,sel=null,years;
 const paintTime=painter(tl,()=>{
   const [c,w,H]=surface(tl),n=DB.last-DB.first+1,L=40,R=8,T=8,B=20,bw=(w-L-R)/n;geo={L,bw,n};
-  const S0=S.from,S1=S.to,pool=DB.series.filter(s=>now.dataSet.has(s.d)&&(!S.groups.length||S.groups.includes(s.g)));years=byYear(pool,s=>s.g,5);
+  const S0=S.from,S1=S.to;years=byYear(now.pool,s=>s.g,5);
   const tot=Array.from({length:n},(_,i)=>years.reduce((a,v)=>a+v[i],0)),top=Math.max(1,...tot),Y=v=>v/top*(H-T-B);c.fillStyle=INK2;c.strokeStyle=LINE;c.textAlign='right';
   for(const t of ticks(0,top,3)){const q=Math.round(H-B-Y(t))+.5;c.beginPath();c.moveTo(L,q);c.lineTo(w-R,q);c.stroke();c.fillText(fmt(t),L-6,q+4);}
   const [a,b]=sel?[Math.min(...sel),Math.max(...sel)]:[S0,S1];
@@ -123,7 +123,7 @@ export function update(n){
   $('tl-year').textContent=S.from>DB.first||S.to<DB.last?period():'Drag to select years';paintMap();paintTime();paintLife();paintHeat();
   const best=new Map();for(const s of n.series){const b=best.get(s.d);if(!b||s.n>b.n||(s.n===b.n&&s.mean>b.mean))best.set(s.d,s);}
   const box=$('cards'),list=[...best.values()].sort((a,b)=>b.n-a.n).slice(0,18);
-  box.replaceChildren(...list.map(s=>{const d=D(s);return h('button',{class:'mini',onclick:()=>Route.go('community',DB.sites[s.s].id)},h('b',{class:'taxon'},DB.species[s.p].name),h('small',{},s.a+'–'+s.b+' '+DB.sites[s.s].label),h('div',{}));}));
+  box.replaceChildren(...list.map(s=>{const d=D(s);return h('button',{class:'mini',onclick:()=>Route.go('community',DB.sites[s.s].id,s.p)},h('b',{class:'taxon'},DB.species[s.p].name),h('small',{},s.a+'–'+s.b+' '+DB.sites[s.s].label),h('div',{}));}));
   list.forEach((s,i)=>sparkline(box.children[i].lastChild,s,HUE[s.g],50));
 }
 export function start(){world().then(p=>{paths=p;paintMap();});return {update,reset,hide};}

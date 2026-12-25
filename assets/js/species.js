@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-3.0-or-later */
 /* Species: a taxonomic wheel, and one page for each species with its series in all the sites. */
-import {$,DB,h,cap,fmt,nice,clamp,surface,painter,Tip,bars,sparkline,yearTicks,link,Route,COLORS,HUE,INK,INK2,LINE,SURFACE,SEA,LAND,onto,places,mix} from './core.js';
+import {$,DB,h,cap,fmt,nice,clamp,surface,painter,Tip,bars,sparkline,yearTicks,link,Route,COLORS,HUE,INK,INK2,LINE,SURFACE,SEA,LAND,onto,places,mix,now} from './core.js';
 import {world,equalEarth,WX,WY} from './geo.js';
 const tree=$('tree');let k=1,tx=0,ty=0,leaves=[],arcs=[],pick=null,over=null,drag=null,paths;
 function build(){
@@ -41,17 +41,21 @@ function reset(){k=1;tx=ty=0;paint();}
 tree.onkeydown=e=>{if(e.key==='+')zoom(1.5,tree.clientWidth/2,tree.clientHeight/2);if(e.key==='-')zoom(1/1.5,tree.clientWidth/2,tree.clientHeight/2);};
 function page(){
   const s=pick,box=$('sp-body'),n=new Set(s.series.map(q=>q.s)).size,rel=DB.species.filter(x=>x!==s&&x.family===s.family&&x.group===s.group&&x.series.length),map=h('canvas',{role:'img','aria-label':'Sites with '+s.name}),series=[...s.series].sort((a,b)=>b.n-a.n);
-  const cards=series.map(q=>{const d=DB.datasets[q.d],t=DB.sites[q.s];return h('a',{class:'spcard',href:'#community/'+t.id,style:'text-decoration:none;color:inherit'},h('b',{},t.label),h('small',{},`${d.country}. ${q.a}–${q.b}, ${q.n} values, maximum ${nice(q.max)}. ${d.unit==='unknown'?'Unit not stated.':cap(d.unitText)}`),h('div',{}));});
+  const cards=series.map(q=>{const d=DB.datasets[q.d],t=DB.sites[q.s];return h('a',{class:'spcard',href:'#community/'+t.id,'data-mark':s.i,style:'text-decoration:none;color:inherit'},h('b',{},t.label),h('small',{},`${d.country}. ${q.a}–${q.b}, ${q.n} values, maximum ${nice(q.max)}. ${d.unit==='unknown'?'Unit not stated.':cap(d.unitText)}`),h('div',{}));});
   box.replaceChildren(h('h2',{},h('i',{},s.name)),h('p',{class:'note'},h('i',{class:'swatch',style:'background:'+HUE[s.group]}),`${s.class}, ${s.order}, ${s.family}. ${n} ${n===1?'site':'sites'}, ${fmt(series.reduce((a,q)=>a+q.n,0))} annual values. `,link('https://www.gbif.org/species/search?q='+encodeURIComponent(s.name),'Search in GBIF')),map,
     h('h3',{},'Series'),h('p',{class:'note'},'Each series has its own scale, from zero to its maximum. The units differ between sites.'),...cards,rel.length?h('h3',{},'Other species of '+s.family):null,h('div',{},...rel.map(x=>h('a',{class:'pill',href:'#species/'+x.name,style:'text-decoration:none;color:inherit;font-style:italic'},x.name))));
   cards.forEach((e,i)=>sparkline(e.lastChild,series[i],HUE[s.group],46));box.scrollTop=0;
   world().then(p=>{if(pick!==s)return;painter(map,()=>{const [c,w,H]=surface(map),z=Math.min(w/(2*WX),H/(2*WY));c.save();c.translate(w/2,H/2);c.scale(z,z);c.fillStyle=SEA;c.fill(p.globe);c.fillStyle=LAND;c.fill(p.land,'evenodd');c.restore();for(const i of new Set(s.series.map(q=>q.s))){const q=DB.sites[i];if(q.lat===null)continue;const [x,y]=equalEarth(q.lon,q.lat);c.beginPath();c.arc(w/2+x*z,H/2-y*z,4.5,0,7);c.fillStyle=COLORS[s.group];c.fill();c.strokeStyle=SURFACE;c.lineWidth=1.4;c.stroke();}})();});
 }
+/* A search for one species opens its page. */
+const named=()=>now.taxa?.size===1?DB.species[[...now.taxa][0]].name:'';
+export function follow(){const n=named();if(n){Route.id=n;open(n);}}
 export function open(id){
+  id||=named();
   const s=DB.species.find(x=>x.name.toLowerCase()===(id||'').replace(/_/g,' ').toLowerCase());
   if(s&&s!==pick||!pick){pick=s||[...DB.species].sort((a,b)=>b.series.length-a.series.length)[0];page();paint();}
 }
 export function start(){
   build();const wide=leaves.filter(l=>l.n>1).sort((a,b)=>b.n-a.n||a.s.name.localeCompare(b.s.name)).slice(0,45);
-  bars($('b-wide'),wide.map(l=>[l.s.name,l.n,l.s.name,HUE[l.s.group]]),{pick:n=>{Route.go('species',n);}});return {open};
+  bars($('b-wide'),wide.map(l=>[l.s.name,l.n,l.s.name,HUE[l.s.group]]),{pick:n=>{Route.go('species',n);}});return {open,follow};
 }
